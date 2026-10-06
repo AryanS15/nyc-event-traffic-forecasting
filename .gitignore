@@ -218,3 +218,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project datasets
+
+raw_data/
+
+processed_data/
+
+# Generated audit outputs
+
+audit_reports/
+
+# macOS
+
+.DS_Store
