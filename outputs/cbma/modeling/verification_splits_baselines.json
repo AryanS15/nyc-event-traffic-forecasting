@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "labeled_counts": {
+    "train": 6204383,
+    "validation": 1174138,
+    "test": 1251684
+  },
+  "boundary_straddles": 0,
+  "event_split_violations": 0,
+  "group_ref_violations": 0,
+  "failures": []
+}

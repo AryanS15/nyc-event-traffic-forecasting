@@ -1,0 +1,162 @@
+{
+  "status": "traffic_prepared_provisionally; historical_events_absent",
+  "totals": {
+    "rows": 36960,
+    "speed_zero": 11548,
+    "speed_negative": 0,
+    "speed_invalid": 0,
+    "travel_time_negative": 1,
+    "travel_time_invalid": 0,
+    "zero_speed_zero_travel_time": 11547,
+    "naive_timestamp": 36960,
+    "wrong_local_date": 0,
+    "road_time_bins": 11612,
+    "bins_with_positive_speed": 8090,
+    "bins_without_positive_speed": 3522,
+    "unresolved_dst_timestamp": 2460
+  },
+  "missing_by_column": {
+    "speed": 0,
+    "travel_time": 0,
+    "data_as_of": 0,
+    "link_id": 0,
+    "link_points": 0,
+    "borough": 0,
+    "link_name": 0
+  },
+  "unique_roads": 125,
+  "first_file_date": "2026-10-31",
+  "last_file_date": "2026-11-01",
+  "missing_file_dates_within_range": [],
+  "cadence_top_seconds_within_daily_files": [
+    [
+      300,
+      16931
+    ],
+    [
+      299,
+      5341
+    ],
+    [
+      301,
+      5264
+    ],
+    [
+      298,
+      2638
+    ],
+    [
+      302,
+      2622
+    ],
+    [
+      303,
+      535
+    ],
+    [
+      297,
+      435
+    ],
+    [
+      304,
+      89
+    ],
+    [
+      296,
+      78
+    ],
+    [
+      7501,
+      61
+    ],
+    [
+      295,
+      38
+    ],
+    [
+      7502,
+      35
+    ],
+    [
+      305,
+      35
+    ],
+    [
+      7500,
+      27
+    ],
+    [
+      360,
+      24
+    ],
+    [
+      240,
+      23
+    ],
+    [
+      293,
+      16
+    ],
+    [
+      306,
+      14
+    ],
+    [
+      241,
+      11
+    ],
+    [
+      361,
+      7
+    ]
+  ],
+  "readings_per_bin_distribution": {
+    "3": 11387,
+    "1": 112,
+    "2": 113
+  },
+  "bin_minutes": 15,
+  "geometry_variants": 125,
+  "invalid_geometry_variants": 46,
+  "assumptions": [
+    "Naive source timestamps provisionally interpreted as NYC local time; source confirmation required.",
+    "Ambiguous and nonexistent DST wall times excluded, never guessed.",
+    "Speed units retained as source units; mph certification pending.",
+    "Positive-only means exclude all zero speeds pending sensor review; zero-inclusive means retained for sensitivity.",
+    "Nonfinite/negative speed or travel time excluded; extreme positive speeds retained.",
+    "Bin timestamps are interval starts, not instantaneous observations. Historical features may use a bin only after its end plus publication latency.",
+    "Cadence measured within files, not across midnight boundaries.",
+    "Conflicting road/timestamp readings quarantined within daily files; final uniqueness across files requires confirmation if wrong-date counts are nonzero.",
+    "No train/validation/test splits assigned until complete overlapping event windows are known."
+  ],
+  "source_files": [
+    {
+      "file": "traffic_2026-10-31.csv",
+      "bytes": 4196333,
+      "sha256": "0648a9f1018c3582e97a4534aa0b5b9048e999225be0b04efa0186478d3074d0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-11-01.csv",
+      "bytes": 7187804,
+      "sha256": "3a41df928856822361c005cdc90f08aabaeba7e6d587d6461f432c2109fb32da",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    }
+  ]
+}

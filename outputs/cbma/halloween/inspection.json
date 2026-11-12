@@ -1,0 +1,60 @@
+{
+  "source_file": "DOT_Traffic_Speeds_20261112.csv",
+  "source_sha256": "c80a537d076842cea2da599b501f91ee4e2d67dea7d3c757ea79d86c0b454286",
+  "source_columns": [
+    "ID",
+    "SPEED",
+    "TRAVEL_TIME",
+    "STATUS",
+    "DATA_AS_OF",
+    "LINK_ID",
+    "LINK_POINTS",
+    "ENCODED_POLY_LINE",
+    "ENCODED_POLY_LINE_LVLS",
+    "OWNER",
+    "TRANSCOM_ID",
+    "BOROUGH",
+    "LINK_NAME"
+  ],
+  "pipeline_schema_written": [
+    "speed",
+    "travel_time",
+    "data_as_of",
+    "link_id",
+    "link_points",
+    "borough",
+    "link_name"
+  ],
+  "rows": 36960,
+  "timestamp_local_min": "2026-10-31T14:57:02",
+  "timestamp_local_max": "2026-11-01T14:56:06",
+  "rows_per_local_date": {
+    "2026-10-31": 13612,
+    "2026-11-01": 23348
+  },
+  "covers_oct_31": true,
+  "covers_after_midnight_nov1": true,
+  "distinct_link_ids": 125,
+  "boroughs": {
+    "Manhattan": 7691,
+    "Bronx": 7102,
+    "Staten Island": 7691,
+    "Brooklyn": 3540,
+    "Queens": 10936
+  },
+  "missing_by_column": {},
+  "exact_duplicate_rows": 0,
+  "status_value_counts": {
+    "-101": 13666,
+    "0": 23294
+  },
+  "status_vs_zerozero_crosstab": {
+    "-101|zerozero=False": 2119,
+    "-101|zerozero=True": 11547,
+    "0|zerozero=False": 23294
+  },
+  "status_semantics_note": "STATUS 0 = valid reading; STATUS -101 = sensor error/unreliable (mostly the (0,0) no-reading sentinel). Preserved as quality flag; established positive_only rule already excludes zeros.",
+  "dst_fallback_note": "Nov 1 2026 fall-back: local 01:00-01:59 repeats. 2460 rows fall in that ambiguous local hour and will be flagged unresolved_dst by prepare_raw_traffic.py (not guessed).",
+  "nov1_ambiguous_local_hour_rows": 2460,
+  "units_note": "speed = mph (provisional, source-documented), travel_time = seconds; unchanged from training assumptions."
+}
