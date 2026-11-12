@@ -5,6 +5,11 @@
 /outputs/**/*.csv
 /outputs/**/*.csv.gz
 /outputs/**/*.geojson
+!/outputs/event_forecasting/**/*.csv
+!/outputs/linear_svr_experiment/**/*.csv
+/outputs/event_forecasting/results/examples.parquet
+/outputs/linear_svr_experiment/results/predictions.parquet
+/outputs/raw_data/
 
 # Reviewable coordinate and quality results.
 !/outputs/cbma/all_zero_links.csv

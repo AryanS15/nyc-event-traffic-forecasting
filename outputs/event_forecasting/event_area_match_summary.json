@@ -1,0 +1,7 @@
+{
+  "event_rows": 184136,
+  "fully_matched_rows": 28172,
+  "partly_matched_rows": 1073,
+  "source": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json",
+  "limitation": "Current permit-area geometries; historical geometry stability unverified. Multi-area events require union geometry, not arbitrary first-area selection."
+}

@@ -1,0 +1,6 @@
+{
+  "traffic_rows": 12031569,
+  "empty_daily_files": 10,
+  "event_rows_with_exact_parent_park_name": 156919,
+  "note": "Parent park matches are NOT verified event coordinates. No centroid substitution."
+}

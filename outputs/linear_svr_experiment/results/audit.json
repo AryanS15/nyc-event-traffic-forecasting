@@ -1,0 +1,20 @@
+{
+  "source_hashes": {
+    "examples.parquet": "03d0f29cb5109ed9d5f22809b0b61ac950814adcdb777a433ad24c3e9e1f6f62",
+    "predictions.parquet": "feedc2baca2bb03b8d3bc69b77425fde704858d7e8b5c8c1bb2cea56a089ce03",
+    "event_group_splits.csv": "7929867843e84150d6c8411f881b8a43935a256dd7cbcd28014ad9ba10e85e3a",
+    "preprocessing.pkl": "76f82a9df1d62c380ab05447c9afdf88ff97fbed0c7a0cfbaeebfafa35c06e7d",
+    "mapped_events.parquet": "83dd2d309494fcd4c0dd0fb920e33a04ac0c339bfebcfe6ceb4501ab0632c0c9",
+    "model_training_rows.csv": "251970df17920ff810e51a0207061dc25dd0a4b6adaa8b3cf8797359fb4ad5b8",
+    "model_validation_rows.csv": "c7972ae5c96805970e7188607c7a4544a090953ef078d649f84ace71fb1d06f1"
+  },
+  "sources_unchanged": true,
+  "test_n": 2063819,
+  "training_n": 250147,
+  "added_training_rows_for_event_coverage": 147,
+  "training_events_covered": 3650,
+  "total_training_primary_events": 3650,
+  "sampled_history_normal_verified": true,
+  "sampled_issue_time_features_verified": true,
+  "splits_verified": true
+}

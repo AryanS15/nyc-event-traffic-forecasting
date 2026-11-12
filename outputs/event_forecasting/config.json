@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "radius_m": 1500,
+  "event_padding_hours": 2,
+  "max_event_hours": 12,
+  "train_end": "2026-05-01",
+  "validation_end": "2026-07-01",
+  "purge_hours": 30,
+  "horizons": [
+    30,
+    60,
+    120
+  ],
+  "timezone_assumption": "America/New_York",
+  "speed_unit_assumption": "mph; not explicitly confirmed by downloaded dictionary",
+  "schedule_assumption": "Retrospective scheduled fields treated as known in advance",
+  "geometry_assumption": "Current official permit areas and DOT polylines treated as historically stable",
+  "traffic_rule": "positive speed <=100 and positive travel_time; zero/zero excluded; no imputation of target",
+  "scope": "Single unambiguously matched permit area; valid intervals <=12 hours; no inferred road connectivity",
+  "tuning_depths": [
+    4,
+    6
+  ],
+  "iterations": 350,
+  "model_training_sample": 250000,
+  "model_validation_sample": 100000
+}
