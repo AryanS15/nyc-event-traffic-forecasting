@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "polygon_representative_points_verified_inside": 3087,
+  "event_geometry_associations_verified": 163500,
+  "records_with_coordinates_verified": 154663,
+  "borough_and_exact_cems_joins_verified": true,
+  "source_combined_checksums_verified": true,
+  "unique_recovered_road_links_verified": 118,
+  "association_counts_by_method": {
+    "unique_park_sport_field_number": 61659,
+    "exact_cems_id": 34649,
+    "exact_park_name_and_borough": 67192
+  }
+}

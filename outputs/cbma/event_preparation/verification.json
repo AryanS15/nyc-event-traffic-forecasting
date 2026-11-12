@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "normalized_records": 184136,
+  "valid_provisional_windows": 172807,
+  "source_checksum_matches_supplied_manifest": true,
+  "event_id_and_occurrence_counts_match": true,
+  "location_queue_rows": 9110,
+  "invented_geocodes": 0
+}

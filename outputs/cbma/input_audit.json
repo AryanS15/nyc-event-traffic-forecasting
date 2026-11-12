@@ -1,0 +1,553 @@
+{
+  "status": "blocked_missing_training_inputs",
+  "files": [
+    {
+      "path": "data_set/high_speed_consistency.csv",
+      "sha256": "f7c3b312a4f312bb4612a48c7a7bb62823ecd567a4bd2fe5b8e1dc146159285f",
+      "bytes": 4242979,
+      "rows": 29252,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "borough",
+        "link_name",
+        "implied_distance_miles",
+        "median_distance",
+        "difference_percent"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "borough": 0,
+        "link_name": 0,
+        "implied_distance_miles": 0,
+        "median_distance": 0,
+        "difference_percent": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 0,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 0,
+        "naive_timestamps": 29252,
+        "ny_wall_time_unambiguous": 29250,
+        "ny_wall_time_ambiguous": 2
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 80.15,
+          "max": 119.92
+        },
+        "travel_time": {
+          "min": 12.0,
+          "max": 207.0
+        }
+      },
+      "unique_links": 64,
+      "timestamp_text_min": "2025-10-01T16:43:06",
+      "timestamp_text_max": "2026-09-30T20:43:02",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/high_speed_records.csv",
+      "sha256": "c13f330334fd09ab172bb92ce9221578e5f8ecc16613fa8bf89a8d33f71001a1",
+      "bytes": 9497029,
+      "rows": 29252,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "link_points": 0,
+        "borough": 0,
+        "link_name": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 0,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 0,
+        "naive_timestamps": 29252,
+        "ny_wall_time_unambiguous": 29250,
+        "ny_wall_time_ambiguous": 2
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 80.15,
+          "max": 119.92
+        },
+        "travel_time": {
+          "min": 12.0,
+          "max": 207.0
+        }
+      },
+      "unique_links": 64,
+      "timestamp_text_min": "2025-10-01T16:43:06",
+      "timestamp_text_max": "2026-09-30T20:43:02",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/high_travel_time_by_speed.csv",
+      "sha256": "e62de9c57cb0bd058125c5bef9811d3c22d230f6454b19197166c6ef492ab199",
+      "bytes": 483,
+      "rows": 7,
+      "columns": [
+        "inferred_kmh",
+        "observations",
+        "median_speed_mph",
+        "median_travel_time",
+        "median_error_pct",
+        "error_95th_pct"
+      ],
+      "missing_by_column": {
+        "inferred_kmh": 0,
+        "observations": 0,
+        "median_speed_mph": 0,
+        "median_travel_time": 0,
+        "median_error_pct": 0,
+        "error_95th_pct": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 0,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/high_travel_time_consistency.csv",
+      "sha256": "75533ac48101fe7d0959dd97af5df1160dc628712a37d301b81cf4e08b911fac",
+      "bytes": 6797925,
+      "rows": 45856,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "borough",
+        "link_name",
+        "implied_distance_miles",
+        "median_distance",
+        "difference_percent"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "borough": 0,
+        "link_name": 0,
+        "implied_distance_miles": 0,
+        "median_distance": 0,
+        "difference_percent": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 0,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 0,
+        "naive_timestamps": 45856,
+        "ny_wall_time_unambiguous": 45846,
+        "ny_wall_time_ambiguous": 10
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 0.62,
+          "max": 4.34
+        },
+        "travel_time": {
+          "min": 3600.0,
+          "max": 22660.0
+        }
+      },
+      "unique_links": 60,
+      "timestamp_text_min": "2025-10-01T00:03:06",
+      "timestamp_text_max": "2026-09-30T23:48:03",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/high_travel_time_records.csv",
+      "sha256": "0a936dd7c843a45e1b806a531499b8ba7d7d89ae83e228f43c6852c76d04caab",
+      "bytes": 15661992,
+      "rows": 45793,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "link_points": 0,
+        "borough": 0,
+        "link_name": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 5,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 0,
+        "naive_timestamps": 45793,
+        "ny_wall_time_unambiguous": 45783,
+        "ny_wall_time_ambiguous": 10
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 0.0,
+          "max": 4.34
+        },
+        "travel_time": {
+          "min": 3600.0,
+          "max": 31179.0
+        }
+      },
+      "unique_links": 60,
+      "timestamp_text_min": "2025-10-01T00:03:06",
+      "timestamp_text_max": "2026-09-30T23:48:03",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/high_travel_time_zero_speed.csv",
+      "sha256": "d4610bbee4f35d5417b898113db64cdaee06b5cea37732f9abf0cdda4aea2416",
+      "bytes": 545,
+      "rows": 5,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "borough",
+        "link_name"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "borough": 0,
+        "link_name": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 5,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 0,
+        "naive_timestamps": 5,
+        "ny_wall_time_unambiguous": 5
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "travel_time": {
+          "min": 12300.0,
+          "max": 31179.0
+        }
+      },
+      "unique_links": 2,
+      "timestamp_text_min": "2026-06-20T20:20:16",
+      "timestamp_text_max": "2026-06-21T12:29:06",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/implied_distance_by_link.csv",
+      "sha256": "771c6d5d801d5dffb7e937c6b09e309209b0baec98b7d19a2e3edf19ffde48be",
+      "bytes": 13020,
+      "rows": 111,
+      "columns": [
+        "link_id",
+        "link_name",
+        "borough",
+        "observations",
+        "median_distance",
+        "min_distance",
+        "max_distance"
+      ],
+      "missing_by_column": {
+        "link_id": 0,
+        "link_name": 0,
+        "borough": 0,
+        "observations": 0,
+        "median_distance": 0,
+        "min_distance": 0,
+        "max_distance": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 110,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/negative_travel_times.csv",
+      "sha256": "2fb60f2a1cd98d80a403cf789f9c4bd1d16eb4939eb9ad36e9b62b21c4b9e6c8",
+      "bytes": 27963,
+      "rows": 110,
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ],
+      "missing_by_column": {
+        "speed": 0,
+        "travel_time": 0,
+        "data_as_of": 0,
+        "link_id": 0,
+        "link_points": 0,
+        "borough": 0,
+        "link_name": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0,
+        "speed_zero": 110,
+        "speed_negative": 0,
+        "travel_time_zero": 0,
+        "travel_time_negative": 110,
+        "naive_timestamps": 110,
+        "ny_wall_time_unambiguous": 110
+      },
+      "numeric_ranges": {
+        "speed": {
+          "min": 0.0,
+          "max": 0.0
+        },
+        "travel_time": {
+          "min": -39.0,
+          "max": -1.0
+        }
+      },
+      "unique_links": 13,
+      "timestamp_text_min": "2025-10-02T12:58:03",
+      "timestamp_text_max": "2026-09-27T11:43:01",
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/traffic_daily_audit.csv",
+      "sha256": "37da20f4c11d62782a5117e28d91a8b0b529bd69f41173d92f3421a609cb3181",
+      "bytes": 72523,
+      "rows": 366,
+      "columns": [
+        "date",
+        "file_exists",
+        "row_count",
+        "missing_columns",
+        "duplicate_rows",
+        "invalid_data_as_of",
+        "wrong_date_rows",
+        "min_timestamp",
+        "max_timestamp",
+        "unique_link_ids",
+        "speed_min",
+        "speed_max",
+        "speed_mean",
+        "speed_zero_count",
+        "speed_negative_count",
+        "speed_non_numeric_count",
+        "travel_time_min",
+        "travel_time_max",
+        "travel_time_mean",
+        "travel_time_zero_count",
+        "travel_time_negative_count",
+        "travel_time_non_numeric_count",
+        "missing_speed",
+        "missing_travel_time",
+        "missing_data_as_of",
+        "missing_link_id",
+        "missing_link_points",
+        "missing_borough",
+        "missing_link_name"
+      ],
+      "missing_by_column": {
+        "date": 0,
+        "file_exists": 0,
+        "row_count": 1,
+        "missing_columns": 366,
+        "duplicate_rows": 1,
+        "invalid_data_as_of": 1,
+        "wrong_date_rows": 1,
+        "min_timestamp": 11,
+        "max_timestamp": 11,
+        "unique_link_ids": 1,
+        "speed_min": 11,
+        "speed_max": 11,
+        "speed_mean": 11,
+        "speed_zero_count": 1,
+        "speed_negative_count": 1,
+        "speed_non_numeric_count": 1,
+        "travel_time_min": 11,
+        "travel_time_max": 11,
+        "travel_time_mean": 11,
+        "travel_time_zero_count": 1,
+        "travel_time_negative_count": 1,
+        "travel_time_non_numeric_count": 1,
+        "missing_speed": 1,
+        "missing_travel_time": 1,
+        "missing_data_as_of": 1,
+        "missing_link_id": 1,
+        "missing_link_points": 1,
+        "missing_borough": 1,
+        "missing_link_name": 1
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 0,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/zero_by_link.csv",
+      "sha256": "72c90c718ef4f5c48fb6b21ab5d36638d3d1aa9ab93f457fec140bd21e437fe1",
+      "bytes": 10940,
+      "rows": 125,
+      "columns": [
+        "link_id",
+        "link_name",
+        "borough",
+        "total_observations",
+        "zero_zero_observations",
+        "zero_zero_percentage"
+      ],
+      "missing_by_column": {
+        "link_id": 0,
+        "link_name": 0,
+        "borough": 0,
+        "total_observations": 0,
+        "zero_zero_observations": 0,
+        "zero_zero_percentage": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 125,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/zero_by_link_daily.csv",
+      "sha256": "3a2bd01fd198d880cec51ac139c00edce9a5fb0a58db3769e694df68f136fc3d",
+      "bytes": 1352960,
+      "rows": 43032,
+      "columns": [
+        "date",
+        "link_id",
+        "total_observations",
+        "zero_zero_observations",
+        "all_zero_zero_day"
+      ],
+      "missing_by_column": {
+        "date": 0,
+        "link_id": 0,
+        "total_observations": 0,
+        "zero_zero_observations": 0,
+        "all_zero_zero_day": 0
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 125,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    },
+    {
+      "path": "data_set/zero_link_streaks.csv",
+      "sha256": "17637b46e562b9f0433d49e11b69a9d674949c7a1c8e2fb5dc19f6370bfedd3b",
+      "bytes": 13348,
+      "rows": 125,
+      "columns": [
+        "link_id",
+        "link_name",
+        "borough",
+        "total_observations",
+        "zero_zero_observations",
+        "zero_zero_percentage",
+        "longest_all_zero_streak_days",
+        "streak_start",
+        "streak_end"
+      ],
+      "missing_by_column": {
+        "link_id": 0,
+        "link_name": 0,
+        "borough": 0,
+        "total_observations": 0,
+        "zero_zero_observations": 0,
+        "zero_zero_percentage": 0,
+        "longest_all_zero_streak_days": 0,
+        "streak_start": 37,
+        "streak_end": 37
+      },
+      "counts": {
+        "exact_duplicate_rows": 0
+      },
+      "numeric_ranges": {},
+      "unique_links": 125,
+      "timestamp_text_min": null,
+      "timestamp_text_max": null,
+      "role": "audit_summary_or_selected_exception_extract"
+    }
+  ],
+  "source_audit_totals_not_independently_verified": {
+    "row_count": 12031569.0,
+    "duplicate_rows": 0.0,
+    "invalid_data_as_of": 0.0,
+    "wrong_date_rows": 0.0,
+    "speed_zero_count": 3199872.0,
+    "travel_time_negative_count": 110.0
+  },
+  "source_audit_missing_dates": [
+    "2026-10-01"
+  ],
+  "all_zero_links": 15,
+  "candidate_geometry_variants": 87,
+  "invalid_candidate_geometry_variants": 35,
+  "raw_traffic_files_present": 365,
+  "historical_event_files_present": 1,
+  "blockers": [
+    "Historical permitted events are present; verified geocodes and prediction-time availability evidence require review. See event_preparation/README.md.",
+    "Timestamp time zone and speed/travel-time units require source confirmation; naive timestamps contain no UTC offset.",
+    "Sensor status and zero-value semantics are absent; zero speed with zero travel time must not be interpreted as a closure.",
+    "Road geometry completeness requires verification before spatial matching."
+  ],
+  "models_fitted": 0,
+  "test_metrics": null
+}

@@ -1,0 +1,5250 @@
+{
+  "status": "traffic_prepared_provisionally; historical_events_absent",
+  "totals": {
+    "rows": 12031569,
+    "speed_zero": 3199872,
+    "speed_negative": 0,
+    "speed_invalid": 0,
+    "travel_time_negative": 110,
+    "travel_time_invalid": 0,
+    "zero_speed_zero_travel_time": 3199239,
+    "naive_timestamp": 12031569,
+    "wrong_local_date": 0,
+    "road_time_bins": 4025486,
+    "bins_with_positive_speed": 2999713,
+    "bins_without_positive_speed": 1025773,
+    "unresolved_dst_timestamp": 2468
+  },
+  "missing_by_column": {
+    "speed": 0,
+    "travel_time": 0,
+    "data_as_of": 0,
+    "link_id": 0,
+    "link_points": 0,
+    "borough": 0,
+    "link_name": 0
+  },
+  "unique_roads": 125,
+  "first_file_date": "2025-10-01",
+  "last_file_date": "2026-09-30",
+  "missing_file_dates_within_range": [],
+  "cadence_top_seconds_within_daily_files": [
+    [
+      300,
+      5500401
+    ],
+    [
+      301,
+      1588524
+    ],
+    [
+      299,
+      1580625
+    ],
+    [
+      302,
+      621652
+    ],
+    [
+      298,
+      618988
+    ],
+    [
+      240,
+      421706
+    ],
+    [
+      360,
+      412743
+    ],
+    [
+      297,
+      131449
+    ],
+    [
+      303,
+      130670
+    ],
+    [
+      241,
+      130652
+    ],
+    [
+      359,
+      126615
+    ],
+    [
+      361,
+      119483
+    ],
+    [
+      239,
+      117089
+    ],
+    [
+      358,
+      50736
+    ],
+    [
+      242,
+      50584
+    ],
+    [
+      362,
+      40947
+    ],
+    [
+      238,
+      39672
+    ],
+    [
+      296,
+      28059
+    ],
+    [
+      304,
+      26374
+    ],
+    [
+      180,
+      15908
+    ]
+  ],
+  "readings_per_bin_distribution": {
+    "3": 3877884,
+    "2": 82084,
+    "1": 10465,
+    "4": 54621,
+    "5": 366,
+    "6": 45,
+    "7": 14,
+    "8": 3,
+    "0": 4
+  },
+  "bin_minutes": 15,
+  "geometry_variants": 125,
+  "invalid_geometry_variants": 46,
+  "assumptions": [
+    "Naive source timestamps provisionally interpreted as NYC local time; source confirmation required.",
+    "Ambiguous and nonexistent DST wall times excluded, never guessed.",
+    "Speed units retained as source units; mph certification pending.",
+    "Positive-only means exclude all zero speeds pending sensor review; zero-inclusive means retained for sensitivity.",
+    "Nonfinite/negative speed or travel time excluded; extreme positive speeds retained.",
+    "Bin timestamps are interval starts, not instantaneous observations. Historical features may use a bin only after its end plus publication latency.",
+    "Cadence measured within files, not across midnight boundaries.",
+    "Conflicting road/timestamp readings quarantined within daily files; final uniqueness across files requires confirmation if wrong-date counts are nonzero.",
+    "No train/validation/test splits assigned until complete overlapping event windows are known."
+  ],
+  "source_files": [
+    {
+      "file": "traffic_2025-10-01.csv",
+      "bytes": 10927770,
+      "sha256": "a2f47a4b7ef82c16d31131539f1fdbed3c1c1329cc4038a936c9e7aace526349",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-02.csv",
+      "bytes": 10815745,
+      "sha256": "ee48a8b0134cd2f4582d6a766590f4e598d562c1609e25f6cb258685a614cc4a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-03.csv",
+      "bytes": 10930764,
+      "sha256": "2fe825e04729ad29d450a3c25d110f46ed73b0fa2d38cf2facf9668f71a12fd5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-04.csv",
+      "bytes": 10930549,
+      "sha256": "2d9b7ddd2b9a0b16b61f624cc4cab6b2a6f9af94d74d026d9442d44dd1cd0ec9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-05.csv",
+      "bytes": 11008937,
+      "sha256": "052fc6ada06cea0721ef2a0fd71973c37ba0a8e9eb038fad7445c1625d0ec776",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-06.csv",
+      "bytes": 10814636,
+      "sha256": "21e003825da4402b97f05d61c9bc11b226e8312a0b8e2718f0c19563bed7fa37",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-07.csv",
+      "bytes": 10890110,
+      "sha256": "ec9253cac604cd215402a38223c26464cc581316f2837035928aa67b066b7968",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-08.csv",
+      "bytes": 10851416,
+      "sha256": "c7849b1e2774cc42d69d6f51ae861ad6988affc3356d3b6f60c737bfbd003823",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-09.csv",
+      "bytes": 10898048,
+      "sha256": "991782c90dc5b35e163caa00445298f77e87181fea2a5edfebb9c96dd39e46ae",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-10.csv",
+      "bytes": 10855833,
+      "sha256": "c7c38d6530a5642cc7f3a0ffd386cd1141569dfb43175989494415d4e0a702e5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-11.csv",
+      "bytes": 10738988,
+      "sha256": "9b5898925c3cce59b4ef53992ef418b0a9bcee678a57d31274bdeaf4d18465af",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-12.csv",
+      "bytes": 10968231,
+      "sha256": "b5707b0ca0b9add8e2376fabb50432b305b5c8cffbf2ddd742f25bd8583f4aac",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-13.csv",
+      "bytes": 10931364,
+      "sha256": "38b129a41b12e2e4b1f06c0fe62259f0e88f060488cbcbff989e0c14a84dc039",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-14.csv",
+      "bytes": 10892138,
+      "sha256": "e3883900222d9d06857c7a791b62ae26c20b0a9b8b57bd88ecbb7166cb83dd2d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-15.csv",
+      "bytes": 10930602,
+      "sha256": "7d43c2cdda4c339353b6c0a08002370783da2ca2085bae9601ceab2c6bc98a80",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-16.csv",
+      "bytes": 10928479,
+      "sha256": "f1fcc49c20930bfc60490880b5ddaff4c342e978b0ed6f9b7add919cae3f5a2f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-17.csv",
+      "bytes": 10966452,
+      "sha256": "34aace6b1042730947314fcebfd0d7d5c0387113ca79c0b5f330d2da6d08fa08",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-18.csv",
+      "bytes": 10969787,
+      "sha256": "0d6d3937631d9fe5bfb2b0f0c1fbb6b3d8ecd278b9e9c584c4e7c90faece9923",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-19.csv",
+      "bytes": 10928040,
+      "sha256": "8c39b915867fef1ee34d29a4165c2fc47c1233e88a374de414356f0b81b4bbc5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-20.csv",
+      "bytes": 10891890,
+      "sha256": "ee3c74f957cdde12fb9502fedbb188468c03fb65f065074e2178afd4debb6079",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-21.csv",
+      "bytes": 10891406,
+      "sha256": "d9cb99c4c0d45d882fbcf33d7ad93295ef91d6c7bbdb807aec78b9a434deea69",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-22.csv",
+      "bytes": 10931152,
+      "sha256": "2a1a40b18ff2ef1b3518f482e676aa5438b5fcf5bc3a3d3cde97f00bccfe4b3b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-23.csv",
+      "bytes": 10892864,
+      "sha256": "0232751f4dbd7101a35916e461dfca075faf4838d073fac8c8522b2c89309089",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-24.csv",
+      "bytes": 10818265,
+      "sha256": "786d9f8712706d7537634f6892886dca61fbf1fed24c92e8087a01656fd25912",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-25.csv",
+      "bytes": 10934125,
+      "sha256": "9e94a48e46d096b754c9368e2d673814619b0653e8571e44d93ebe4a17cf609d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-26.csv",
+      "bytes": 10895216,
+      "sha256": "c70e0a8c8024a48446d504f8a1047704f76060b21377e84358cdff1ac24104bd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-27.csv",
+      "bytes": 10817286,
+      "sha256": "33591581f984dc7baa620cd7c78cb9693e25b5083c5c42678c4840e5e69227a2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-28.csv",
+      "bytes": 9670297,
+      "sha256": "7c0d2d5e9d07bdfce94d345d266accbe8efc36128cfb079870a9a4cc53997a02",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-29.csv",
+      "bytes": 6882800,
+      "sha256": "aafd7a87a3261436df351c4ec026baf2f0debd96e6907e56816a3691aaeaa220",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-30.csv",
+      "bytes": 10930941,
+      "sha256": "001d9587146f9935a17256aba51ea9d315e7caf95e8cee6e8a89292e60bba8ff",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-10-31.csv",
+      "bytes": 10780007,
+      "sha256": "c5dbc72d297289ece4dfbec5869e26d76c363a8bc71acf55d119fbf6db7c898c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-01.csv",
+      "bytes": 10934786,
+      "sha256": "6becffc5691756ce13569eb1316f3e53a12b0af216fde2488ab5f4ad4af1f751",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-02.csv",
+      "bytes": 11182206,
+      "sha256": "5040450e2b64187601793c8fee34e6ef5ac1d3db5baa9f738b7d3cfa8b259ee3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-03.csv",
+      "bytes": 10918989,
+      "sha256": "71a5f123785008cde87751c580aacfcbc93f677c40784db83318e04df516f874",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-04.csv",
+      "bytes": 10913112,
+      "sha256": "083ba74f18da8e3950c67b8b3e51a4265b48c16be33ce22ad6bc3e3b262e68f9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-05.csv",
+      "bytes": 10801710,
+      "sha256": "214135579540818390de3f1722b80b6d7a7b0c783768b2e172e76085cf4569e7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-06.csv",
+      "bytes": 10931414,
+      "sha256": "a18b404d657d6e2ede00befe25fbc5c5a24bf678871c6c223557e03d406a9704",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-07.csv",
+      "bytes": 10092255,
+      "sha256": "79c47c829cbbd8a47a481dd24ec5be8db4df27608b9e404de7aa6b33e0d29117",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-08.csv",
+      "bytes": 10810968,
+      "sha256": "f73bc1f3acde5df9867a586a814da070a2aaba54daa33bee4396aada0f3c2b1d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-09.csv",
+      "bytes": 11002247,
+      "sha256": "1f8923a89a2c21d79632eb1c7998d48208bc234523927375d5b1ae8fdf601680",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-10.csv",
+      "bytes": 10928807,
+      "sha256": "53d1ee3b335ee0437f0b07acf16557a53cb198b1dece910e578dd07dce94f83d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-11.csv",
+      "bytes": 10970714,
+      "sha256": "ec441fc1bfb6f35cf716827133352ce66a51bd11e13821864aa1a84dc47bc88d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-12.csv",
+      "bytes": 10968496,
+      "sha256": "36f6229945349dace447802fd5865c13e692cb40eb5a97c29599d51bb6e3ab45",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-13.csv",
+      "bytes": 10966062,
+      "sha256": "f81e9be0c9cb08442710810c7c65140e32aeaedfd74fb530f03c09c2fbe8761e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-14.csv",
+      "bytes": 10944359,
+      "sha256": "ec5a5787dae018f78935e834a83924b06be03eea847c1de75d14f275dc8d5ede",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-15.csv",
+      "bytes": 10813329,
+      "sha256": "b1274bc42c9c8aff61a7db017bb65ee1894ec1b7cf4d2b6d43a3d68d3d2f0511",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-16.csv",
+      "bytes": 10926146,
+      "sha256": "76696d3f9342500d9d45f6ddcd467dbde0237c26875b6bd94af159cfb2681bb5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-17.csv",
+      "bytes": 10966980,
+      "sha256": "769b634df06d4c92857a977c1e9a860b3f05d91528badff51e07793e42562190",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-18.csv",
+      "bytes": 10929474,
+      "sha256": "716a72a9ff7f4183c905aac31a66724ce48db4413d4f150e34f1c275cf51254b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-19.csv",
+      "bytes": 10891072,
+      "sha256": "cc76c5415092b737b5e4c425f5cefde93068e38d65fbcfa69cd57b20dd3e10cf",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-20.csv",
+      "bytes": 11004856,
+      "sha256": "4871ffafbca091b870a2ae4438141259f246875dcdf84ba820c4daaea2477a99",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-21.csv",
+      "bytes": 10949031,
+      "sha256": "79e6c8c2879da05b765a4c0ccf91879858fecc3151e8732fb57920d0d6e991ad",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-22.csv",
+      "bytes": 10995162,
+      "sha256": "8a9eee98c173b9034f448d9379a0788d4c20a6f24315c559bfe8f01cebad12d2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-23.csv",
+      "bytes": 10995537,
+      "sha256": "7c0f75aebe275fc10ff961cbb753d6890e455791e9f6802c4fe5c9f9dd4d3a84",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-24.csv",
+      "bytes": 10093896,
+      "sha256": "c8922020e9eaa7fdfc7bafce3478f62a95c221d787acddd0019e648764dced01",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-25.csv",
+      "bytes": 10974746,
+      "sha256": "4dfb1410c9e4908c6791f093fa955e0130ca3f52072b0c6369722dc626f6bdd8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-26.csv",
+      "bytes": 10973833,
+      "sha256": "557a2a3beb15488b109228ae64e4ccc98641b21adcbf1a3062860e3ccb7bf0a8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-27.csv",
+      "bytes": 10970861,
+      "sha256": "bda300ddf5fd31fcceaf17aad2575d6a76838f3bfa6fd673a73c9474ab26930f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-28.csv",
+      "bytes": 10975730,
+      "sha256": "4259c2429019ea35d67797b60ad1ab8562e5c9093f5563979219aa7f195a16d5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-29.csv",
+      "bytes": 10975117,
+      "sha256": "a39b68db2eaeba1e445b29e4927238205a8ea5defc140db6ebcdc538a7a7cbcb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-11-30.csv",
+      "bytes": 10977396,
+      "sha256": "80da919d9be005568df3cee009dcb5bacc753ea296d7f0bee00d939c09feb2b5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-01.csv",
+      "bytes": 8728634,
+      "sha256": "f70640122bab5150563bbd5095e20aee623361ceecf12e75cc4bafc18128070f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-02.csv",
+      "bytes": 10947007,
+      "sha256": "a4eb00446b6b0aa5d050a726c728fa4cb6980de339c94885371619f501208bc7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-03.csv",
+      "bytes": 10976201,
+      "sha256": "10c59d6f72e8ba39ba925c3456ab9135b0f2d9a104b3b1c84f7171987dff3182",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-04.csv",
+      "bytes": 10968310,
+      "sha256": "0216c06cd761abe93faa149228239c6cc89453b4dbb866211d865642e2c75873",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-05.csv",
+      "bytes": 10977585,
+      "sha256": "bbcb22e5d243ee578c5e944c80a98de345e64ab11ed9e204b97025d20fcda7fe",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-06.csv",
+      "bytes": 10990557,
+      "sha256": "c03dd4f602a7e800594fba068c60600c1a47ac228113aa8fa1d7c2ac2ce07cd1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-07.csv",
+      "bytes": 10989545,
+      "sha256": "f1a4b4f3852640cad7a4bc99108b4e0efd5f118ce268e0910525a3c2661e17b8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-08.csv",
+      "bytes": 10986976,
+      "sha256": "de9e2f837b630ced57633f8583816ad6c9fa0fc606f9cec4c6784340b4dc57f6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-09.csv",
+      "bytes": 10988218,
+      "sha256": "d9e51b5e2f2072d173bdc73126df67a9dc3fbd1bcd79712e9122cfa892d1af49",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-10.csv",
+      "bytes": 10988696,
+      "sha256": "982e8f08c324d2e8803475689d959c81bec3ee2953e46040edad65e6576fc58a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-11.csv",
+      "bytes": 10894186,
+      "sha256": "c331ae092655a2ff0564e5a8d95a90f3e67b40f9d0c2af522e90b23077e76081",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-12.csv",
+      "bytes": 10771613,
+      "sha256": "3ed68fa475a1c341949c5b218207bf8ca59333f4d96d9023a84c25fb134b6d0a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-13.csv",
+      "bytes": 10988881,
+      "sha256": "a70735e3b076f4871ce1e44f7f829c4a185530395dd2302a88e30eb2dce7cd34",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-14.csv",
+      "bytes": 10991244,
+      "sha256": "e8ea70cc846c048237421410707dc724440bf7d30b17ad6d3b43ccc7b1b96577",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-15.csv",
+      "bytes": 10991149,
+      "sha256": "0247f2a1c74dbc736fb40877e6a4292cec2d6b003ffc729a37441de774048e54",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-16.csv",
+      "bytes": 10958272,
+      "sha256": "a36c13db6ac63a70d991b4ba49c3d4b2233da76c28bdb4592801cf0374646d75",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-17.csv",
+      "bytes": 10924584,
+      "sha256": "681c0844391b3b08ddb8b83957feb8eefba0dd67a143650e266bc3a18093708f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-18.csv",
+      "bytes": 10778433,
+      "sha256": "e327c03fb55348255485d3fabaaf70ff7fd6d51c462b3ad8219aa1660c22f8a5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-19.csv",
+      "bytes": 10990110,
+      "sha256": "7abc1ec52ac41d818e0dddcc32a630536973597bec0a96409b5505ac1db3ca23",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-20.csv",
+      "bytes": 10951428,
+      "sha256": "8c9fedf62452361ed91377eccaa22a284b4865ae8ea55b6fe46fd2c154902c7d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-21.csv",
+      "bytes": 10972018,
+      "sha256": "cc085912792903d995d28e1275a5b87019f93298c951f085b516d7ad82b4e408",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-22.csv",
+      "bytes": 10842415,
+      "sha256": "b28bbcb1dffd6eba645a2e0cade7fb5782af73ce797458d9af7710d05ac74d78",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-23.csv",
+      "bytes": 11016256,
+      "sha256": "ed8ca22f2fd7265b003dd61e486f5453e469d08663a08b641ec5f2ab89123598",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-24.csv",
+      "bytes": 10753492,
+      "sha256": "fd5aea516ff4ae657d8daed86c9d7c5c46f477efa5fd7f1ebbdfd7a01d2efe46",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-25.csv",
+      "bytes": 10937305,
+      "sha256": "7179b91ead4e3dcb5e130232fc61c3800567785a8e9dc2b6a61b8e8dcb7ea232",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-26.csv",
+      "bytes": 10950623,
+      "sha256": "038790e358b21d49f224c77ea28a3b6a7621646e4dacf0964243ce1ff67b2d3f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-27.csv",
+      "bytes": 10912328,
+      "sha256": "dbc01af208f6c9306af2e80c2c3111df0e7cf72646daf6f36a25ec88fc11c58f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-28.csv",
+      "bytes": 10820067,
+      "sha256": "4880b6fd2fff68578b309bfef73047fa4dbba0eeb127e0d510e7f9815315b802",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-29.csv",
+      "bytes": 10970817,
+      "sha256": "c773e8b24f749c1d2755119ab8c1462d85e29e3926738f11048219a21242c36e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-30.csv",
+      "bytes": 10988551,
+      "sha256": "99604d4821cbd7c8f922f42cb321929e770aa63f4f680e43b72bb1e06414d8a9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2025-12-31.csv",
+      "bytes": 11006121,
+      "sha256": "17bdc922a80c2ee8383b02743cbf5b0b65357c29d3c3a2e25cf5a0f6a77aa600",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-01.csv",
+      "bytes": 11006637,
+      "sha256": "37722a006e62289951a82f384d0360c74d84a2ce13921f4f7012140eb2f04b7a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-02.csv",
+      "bytes": 11005051,
+      "sha256": "324e31302b52898e299b4e4b7963d673faa192a04c8c26543542734ad9c14c5a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-03.csv",
+      "bytes": 11005978,
+      "sha256": "b883655e7d4e249e3b434d5cdff1ced32149861935075391472d125927fb361d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-04.csv",
+      "bytes": 11005966,
+      "sha256": "8a1eefe1f6fcce61642d2558ec656d5f203cd648292c429c821daa5f2f6f80ea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-05.csv",
+      "bytes": 11007465,
+      "sha256": "ad1f363f717b4b7e9a4f3ae514ee58ad5939b4e6949c1c75a5a884b4cb210a86",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-06.csv",
+      "bytes": 11006802,
+      "sha256": "6e4b0f3f81998f62f3f3570a43bbeb5e3412ec64dcf43e12b4972f338a4c38ea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-07.csv",
+      "bytes": 11007417,
+      "sha256": "d9e47233021d0a2b203001c72cee1d02c2886d325f8efcaaf02d70f8dba1f3f4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-08.csv",
+      "bytes": 11005083,
+      "sha256": "04660c25fc3032e939dc55d0314c9ac11ecc7ac1c4627b07c8c41f9bf770b7f3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-09.csv",
+      "bytes": 11002985,
+      "sha256": "cd153ed3e3979c49f636b6e4cb62edd1673d055949ef87f933bd466ba72e124b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-10.csv",
+      "bytes": 11005543,
+      "sha256": "dd1799d5cd3b41f08972cc952af868ea7e801f6f97401b6e849fd0e2cac3910e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-11.csv",
+      "bytes": 11002553,
+      "sha256": "81c120849314ed809522622909709d3bc2684a9a7dd2962c11a6701738c3245f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-12.csv",
+      "bytes": 11006779,
+      "sha256": "7b781f066f8bae0f1af5ba0b2f6702e0a304f640b1ad46d2146740ae97f6a03e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-13.csv",
+      "bytes": 10778196,
+      "sha256": "eaf0eb9b2a6eace5b53d26244240bebec43fe5158d496c62df3ec70a372b83fd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-14.csv",
+      "bytes": 10856013,
+      "sha256": "c5009c64742df640784865025243e79319c22de175ff4a897152d8b3a6c175e7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-15.csv",
+      "bytes": 11009018,
+      "sha256": "8cb24e324ac97d11a5f22048d5f6aab738cd0619b76279b81603d07b821f61ab",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-16.csv",
+      "bytes": 11007261,
+      "sha256": "7fc8b20fc495491ae0dc7d886415a75c2901301198b90dbff27f86fa6caffae5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-17.csv",
+      "bytes": 11005622,
+      "sha256": "480fad38793d1f64ba77b72a24f019fd8e803ecc4940e31907c30115233ffa6b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-18.csv",
+      "bytes": 11003646,
+      "sha256": "cc0d1bce61483873b6c8c62b8653515d8f71fb3b126819c0c8e47a45f29a0e87",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-19.csv",
+      "bytes": 10998992,
+      "sha256": "e8a8d80b7b0e9137b114484e945752c5201b0706e90f0575b9eb43936dbdacf1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-20.csv",
+      "bytes": 10994872,
+      "sha256": "5a8d66690ec0245b5264f5bab1456f7d3254512c89cd4cb735c3be7b1d4060e3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-21.csv",
+      "bytes": 10960711,
+      "sha256": "96ed6e7dbf6d3db3c972aea55e02973372aa53ac39748eef8793e2de65858708",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-22.csv",
+      "bytes": 10997516,
+      "sha256": "6df295f39e9597b06b99f45e6b2b09ef65290a409503062503682f2179022535",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-23.csv",
+      "bytes": 11001388,
+      "sha256": "cf278c253862167c07e940ef00669e4123377c1204781088223f3d1fb2d4ce93",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-24.csv",
+      "bytes": 11002590,
+      "sha256": "48e48fa9b07731f1fa0a21eda49845f22ac7fe93ed1c24081fa895030218a918",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-25.csv",
+      "bytes": 10995712,
+      "sha256": "f68de6f6bd9f440dcab58f832e4cf8cad1f43c3fc582317bc69f2587d8a077df",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-26.csv",
+      "bytes": 10998308,
+      "sha256": "2f2ddf4e066951c13d5e3edea18bd551e2b79023625983df503dcb741c0faa55",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-27.csv",
+      "bytes": 10999887,
+      "sha256": "be6f2f7e78748465492e065b38f22aa0ba3c06a99eac9614e6caf6983344cb4e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-28.csv",
+      "bytes": 10392646,
+      "sha256": "5d4f019ff467c703f095119a9bce8d518c0eddc75a926e712a5fedaff8fe56ba",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-29.csv",
+      "bytes": 11004216,
+      "sha256": "f203083831345210810ac35f4a584e39f37901c87ff3106c322f3396669b6084",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-30.csv",
+      "bytes": 11003498,
+      "sha256": "b15cdcf1cf5654ee391191eb468f7e53144ee88f6215fc482a8afa2e2ef45f30",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-01-31.csv",
+      "bytes": 11002657,
+      "sha256": "afeb8a571286a4d2b2ec49954ae6aaa5d3948fd0bbc9dca99c80746ae0d5b989",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-01.csv",
+      "bytes": 11002248,
+      "sha256": "f0046377e7bc45c418ab4de10ec0fa17a70011ab4dd46d4c2a3192c126e23aec",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-02.csv",
+      "bytes": 10925463,
+      "sha256": "ca4d8b3b0cde4c4033d12030c8ddef86cfb351a4e1835c57392e28505a348fd9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-03.csv",
+      "bytes": 10931013,
+      "sha256": "2fc1a721da0e5d57522b0f21be9f347fa8e9104d65020508fb2693259a7add32",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-04.csv",
+      "bytes": 10813369,
+      "sha256": "e114c56e96672f52d65d5ba7b553ac655d1b1a25ae6afdd0fc46c9f3dee85316",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-05.csv",
+      "bytes": 10776110,
+      "sha256": "344418390f2b71a85dc620b516a893bdff5fb805c8c7f5a4f723c7e0e9517afa",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-06.csv",
+      "bytes": 10813049,
+      "sha256": "257a1fc0bc3fc59eec3c8ba3d56b20c846c6d4433c75411200474ea32be6f182",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-07.csv",
+      "bytes": 10816207,
+      "sha256": "86ddc5a7037c8bc3b85d88afeaacbc854f94a00949958e5b6d27eeb98dde9baa",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-08.csv",
+      "bytes": 10815503,
+      "sha256": "4e0ba7731ec5cfc7c029bf91b42bd550051f155672b731fb87a94afc43ba6383",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-09.csv",
+      "bytes": 10813721,
+      "sha256": "eace99a469b26dcfb01d90326b4a67caf05de34ec39f0b533e96339050481c40",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-10.csv",
+      "bytes": 10813181,
+      "sha256": "7323af1ca51e4b89e05f9c9f4526b43fa089c9786edae08ded1daeafb1153d06",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-11.csv",
+      "bytes": 10816078,
+      "sha256": "d0a6600f6c0ee23180df1fe7d2fcf3ed1ab9b19bb2e3b9c89ea6e8b4ff780fc7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-12.csv",
+      "bytes": 10734043,
+      "sha256": "af0c645c68192f0658b1e9c94d246c0f8b9b3265fd9e061d08d03f238d3d1e48",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-13.csv",
+      "bytes": 10816551,
+      "sha256": "2eb856a59507ae01bb2f08d43a2abd70bd91b97806cf237256dd368200bb65b5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-14.csv",
+      "bytes": 10816221,
+      "sha256": "c0edde2df511acf5f1b6e3ae0d98ee6a33f5dff0752e6c9fc90235e667c02756",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-15.csv",
+      "bytes": 10815972,
+      "sha256": "46d93d934fcc069a81b450fe14545eb8659522d72b192e92d037a744e054b82b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-16.csv",
+      "bytes": 10815878,
+      "sha256": "da611d55f2e8d19733ea857991646ef0dc99261c6ebb6448a8a46cf9e22c0076",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-17.csv",
+      "bytes": 10813263,
+      "sha256": "7945f3b2c7d60e0c73db6ed2e92979f1d7acad20fcce4914bcb3129ccc5b2f5d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-18.csv",
+      "bytes": 10473581,
+      "sha256": "8635fb4c783fd7f6f4bc22b5dc96b6ded77fd33815ca5edb87e9331f54a07c4d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-19.csv",
+      "bytes": 10810465,
+      "sha256": "7263c140b3593bfdc09af17605a929eea291d1d152fc3b77fd0577192cebf5c9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-20.csv",
+      "bytes": 10808065,
+      "sha256": "d9b89f174dba4391785a702a4fbfe52807f33e4b92660b77bfa3c3f0d52776c6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-21.csv",
+      "bytes": 10802654,
+      "sha256": "9d36d221edf72a2055d5bb47f3ab98e6d727475f6bcd8d3d8e8d1575c1ad7365",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-22.csv",
+      "bytes": 10805710,
+      "sha256": "111e189b82efe8263d8597c219458c01b24a95ae7945b2d8c11d7e243a70fcfe",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-23.csv",
+      "bytes": 10796021,
+      "sha256": "83f092d2489463e94dd8433ed9e90c5febf90dcd8b67ded26ca194509324720e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-24.csv",
+      "bytes": 10807539,
+      "sha256": "454640b0addca725ce2495420018591a12c1f3c1b5d609acd56e6ee15178bb1d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-25.csv",
+      "bytes": 10807236,
+      "sha256": "70beb2d9172f34373b1408aedbfe56c0f3bc11b830febe6239a3d7d78501078b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-26.csv",
+      "bytes": 10804435,
+      "sha256": "4d7c76bfdfb0db1b47ace5b1827f56318546af775df3e7366e66aeda45e3b0dd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-27.csv",
+      "bytes": 10802562,
+      "sha256": "d4410d80b030004e5c8e6592589e52603635602b9a33895c131543379bdd677a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-02-28.csv",
+      "bytes": 10730305,
+      "sha256": "f5d9fe7e5d487aa45fe16c8165da78e85c64266c8ca525b1ab26f7a1b1321c83",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-01.csv",
+      "bytes": 10805348,
+      "sha256": "988af42f55a9c68d4143df69f216290aa7239e94c9c1d9d40b17ea9bff2841a4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-02.csv",
+      "bytes": 10807944,
+      "sha256": "3334ca882b9e4200abe6c2f22663f1bd25b3941f5ab20e92491e0fe98c2d8afb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-03.csv",
+      "bytes": 10810311,
+      "sha256": "16d79952ca62d17c64d48651c0e755c1261999b7d09970f063f51d9cda590d4f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-04.csv",
+      "bytes": 10767770,
+      "sha256": "fd2f33be53f39f2bc43349bacfdb7c9e170739ce96d0bb86eadc37213a34665c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-05.csv",
+      "bytes": 10767110,
+      "sha256": "65e4ec6b8029e1f49194f0524f6c083bf40bdbbb700d7f2e08e9dfd2bc3fd829",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-06.csv",
+      "bytes": 10861400,
+      "sha256": "ff046a7d42269cfb04906a1d1d4faec755c530ab0fcf313b80834e9d2b303cea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-07.csv",
+      "bytes": 10887238,
+      "sha256": "f65a45e4db6929e2c60205d71b8d9029474078db9cb414164d8706ab32fc4ab9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-08.csv",
+      "bytes": 10432611,
+      "sha256": "6dd8ab47821366e52c9a16b1800a2b22685069d997132fc24255d2299c654c5e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-09.csv",
+      "bytes": 10875329,
+      "sha256": "36981e7390cfb2a13d0a638733b77c370b527bffd2412d6b4d499847db6a22ea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-10.csv",
+      "bytes": 9212010,
+      "sha256": "79ce90b36ce794285d85cdd0f724c43446f4f6fb7dfe2b61faef08ac9346ace2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-11.csv",
+      "bytes": 8805194,
+      "sha256": "b06c2dff0db0c59b2b8ba78715035d434f82390e01822f2c4fc2b59837dec472",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-12.csv",
+      "bytes": 8649734,
+      "sha256": "af9f34c6a3eca72d4cbc8f1cd1f388a6b64c766a0d7b50ac862b86809eae432c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-13.csv",
+      "bytes": 8778052,
+      "sha256": "11cc1b64747fcb3ddf2598534751dbf8495f11ea299e7ff4ed0bc4359907095e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-14.csv",
+      "bytes": 8813157,
+      "sha256": "efe65cb92c7e587af49fa13ece2b884f1abf65dd52b8e0a05bdea73f45ff1a55",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-15.csv",
+      "bytes": 8836110,
+      "sha256": "e858ed49e5742731f5a8569a8b3a4353cc0cb25841f50a30b4d1dd70be8f1913",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-16.csv",
+      "bytes": 8836818,
+      "sha256": "d1b289c6944f64b84dd94d905d0d6719df0fc8fe83709678516f85d38d3ce3e0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-17.csv",
+      "bytes": 8836455,
+      "sha256": "afcf6d85ef67a537ce86f5ad7a84ee7fc72d17243dbbb8b0000197c5e5a3b3dd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-18.csv",
+      "bytes": 8838303,
+      "sha256": "b3772eccda05c536b9c89697142ed4010fa69f593353a9179d39cfeeed09a0d6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-19.csv",
+      "bytes": 8839899,
+      "sha256": "3858763492e47aefaa44645d1d35c79b528ba7f0aff291dd7f411e8eca167016",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-20.csv",
+      "bytes": 8880118,
+      "sha256": "aa464d92a4f4289048d5a7bf67dd2b5e7389a8018d0b711a43810426deab7ab0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-21.csv",
+      "bytes": 8948344,
+      "sha256": "30dd01abb52346071dc3b8cbb02e495133dce37c5d4870f105b362ef79738e7f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-22.csv",
+      "bytes": 8947922,
+      "sha256": "6c441ac063b41ecdd2deee8a942bcef2d79f3769e3133e22eae2785d321f8c8b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-23.csv",
+      "bytes": 8945000,
+      "sha256": "040150df7c28cd475b4c06e22bb6666bf8b63962f39c75097dcd33705d64668a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-24.csv",
+      "bytes": 8940780,
+      "sha256": "acd9a3be5cf3b7027f40007b29821a8ab4177b6ed98517339a8dd7f138aa35e2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-25.csv",
+      "bytes": 8595700,
+      "sha256": "ad116958e1fe1ae2d078e18c340b0743b759e765940c45bf52bf910a195e3e2a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-26.csv",
+      "bytes": 8946647,
+      "sha256": "b01c0c8ea466b1d7907f8d588ab9b82d4fce889e8f264ff8419cc6af42aaf313",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-27.csv",
+      "bytes": 10149938,
+      "sha256": "cf5d500d5e332b5cc9a304f7868622ebdeefd756b58f8b59039c42815b3b2617",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-28.csv",
+      "bytes": 10990109,
+      "sha256": "568885b9c5f9c27dedc6e7459a6cff527c886a586b80a0d8e036846783cfa4aa",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-29.csv",
+      "bytes": 10989581,
+      "sha256": "9bbfd5694caf56d68c3145f3a5ae0574573f6a5458507d01ed10318ecd3eb096",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-30.csv",
+      "bytes": 10989021,
+      "sha256": "af07d67a1044588725cd03b6b62308962125d199b0da04b67f583e2ef002b73a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-03-31.csv",
+      "bytes": 10998572,
+      "sha256": "a1169a8f065f593a63a89f5f1ac50b9b1e242288e17fa3965b735793ea26a81a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-01.csv",
+      "bytes": 10897101,
+      "sha256": "c997863ddd54694912e39061b7fdf6f7ddb73f713a729a410a236b65eefb3c46",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-02.csv",
+      "bytes": 10998236,
+      "sha256": "184d95e2893a52d94cf527e6b9c0efc85ba5be2cd3a534d813c943f59339f5a2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-03.csv",
+      "bytes": 10996315,
+      "sha256": "b883de74c5412b6ba0db764434263e52b0c18857f4aaa86255832b6ddd3a090c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-04.csv",
+      "bytes": 10999647,
+      "sha256": "76247b506d86d8a7158ddc0565d47230a48a0bc41d8cfa403b8493f25c2eec47",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-05.csv",
+      "bytes": 10998145,
+      "sha256": "db0145e4e50b63db1f6533e1320e8f3f81fe84fb64651c36d3ee911eaf73f25b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-06.csv",
+      "bytes": 10998053,
+      "sha256": "8a7901704fe5f531eba31d75dc3b8d7af7a22dbf78bad2e75c4ad8c0cfc29ac9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-07.csv",
+      "bytes": 10999753,
+      "sha256": "0af10b8eea756a005a1b393943901d593ed5a4ad8f4e012e942a3df410ac17b2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-08.csv",
+      "bytes": 10998824,
+      "sha256": "3222487a7ada0df46f7a50fe6eeb5d0fe50a5207a49e961ef00d2abe9a9326ca",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-09.csv",
+      "bytes": 10958773,
+      "sha256": "a9d3b11f21ec91b33ff3a1f77917cef837b5988803ad421bc180f25a9688b5ea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-10.csv",
+      "bytes": 11003145,
+      "sha256": "9ab75174ce261796a67b608c20d748878d5855cdafcb69740051e36b00110511",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-11.csv",
+      "bytes": 11000576,
+      "sha256": "c9dc66a90d1cc6dd924aa8d2e06bd6bba98d02a17559dfc20c16c1c055b7c0a0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-12.csv",
+      "bytes": 11000139,
+      "sha256": "486192de9c47fd2ddb4d7f5d34e7a7f1a00de40d766c51269165c0234f9af63f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-13.csv",
+      "bytes": 10780295,
+      "sha256": "b203448a7af5dcc8adc7c3a5440cf1dc9e91af55e18d98b216fd8c45a8a636cf",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-14.csv",
+      "bytes": 10997783,
+      "sha256": "c8da2f50dd3b67ac9241369504699c314fd6468c17de50efe7b37ff2934a729f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-15.csv",
+      "bytes": 10730532,
+      "sha256": "38a5a21516dacec48a554ba6de266b7c17dc39538d190a689bea762c99610633",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-16.csv",
+      "bytes": 10997454,
+      "sha256": "65fb9197f1c6353181f911d0c73a8c253c0dbb60ddaf6bf9a831f2f8d6be68b3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-17.csv",
+      "bytes": 4047909,
+      "sha256": "ec40f8aad1ac9e972f59de61fa4d8a24dad5d80d263fb71e00d04675e04b127b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-18.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-19.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-20.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-21.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-22.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-23.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-24.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-25.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-26.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-27.csv",
+      "bytes": 6267467,
+      "sha256": "1f2c0055531ab20d6e90ea31c44040df1ed5ba11117902a39c849e9f17091796",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-28.csv",
+      "bytes": 11002192,
+      "sha256": "cfc8d645989ecc1ad2f1c8fa0a63f26fe60fcd3efe81483e1a96dc2ad2611653",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-29.csv",
+      "bytes": 11055451,
+      "sha256": "fc14089a7bfddb58fcd91bf4de99b215cdf5374fa4b9710564091e5639425018",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-04-30.csv",
+      "bytes": 10195036,
+      "sha256": "3da2dcf2dcd29b9d72fc65fea33234904feabf82fb6bbf9edbf71ac2bbba30c7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-01.csv",
+      "bytes": 7792538,
+      "sha256": "27b3c2d3f9eb60d5810521b2bf923505bc81b479d8f3a4e80b0090f4d386a374",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-02.csv",
+      "bytes": 11110528,
+      "sha256": "7f24a25ece99ac6b98af1618dfbd9fb0cc182fcb3c21576df57e220a5a98e4fa",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-03.csv",
+      "bytes": 11105761,
+      "sha256": "f4475a058a92f470f1a2bceaa6c224d9b6c3b31a065c8d346738008259507b3c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-04.csv",
+      "bytes": 11109464,
+      "sha256": "8a9503ce13be75bdf23a16619c8f4b1a910e44a443e7fb64930d145a3209d966",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-05.csv",
+      "bytes": 11108542,
+      "sha256": "718ef3aed9a8502abe7b3a84c8b589373426a5d64bfeb131cc1fc2334ed1907d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-06.csv",
+      "bytes": 11028502,
+      "sha256": "c350b1563c9139b1e2d91903a0cf43c7987c9d9532c9aaaf20a5fed8d3dad2c5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-07.csv",
+      "bytes": 9642292,
+      "sha256": "2fb4ac8300e68df3606806f7dc71db5066fcedbdb15f7c312075387615885285",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-08.csv",
+      "bytes": 8956833,
+      "sha256": "1326b600848a1f47eb194ecf1a36068d40d6634e056cc5afb0503c669242c141",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-09.csv",
+      "bytes": 8956702,
+      "sha256": "99b08760df7e6f2c466c4c825ef95e6b0d562feb5e2e20bc4dd4984565bad911",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-10.csv",
+      "bytes": 8955712,
+      "sha256": "c49e1f8276f6b7d36182e3c85fd43983606112299f5d1d4f02a9519ce119fecf",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-11.csv",
+      "bytes": 8957088,
+      "sha256": "ebb6a08c3cfef98685feffe5e7ca57a45a655ae83b9b6ff2266bcd3e7f5c0e97",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-12.csv",
+      "bytes": 8949799,
+      "sha256": "729aaaa56a8d5879a6664750d31639729f30d0d6ecd924d73d5c1a171e9925a8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-13.csv",
+      "bytes": 8919203,
+      "sha256": "fcc6f714bae28b749b1d4fd017ba91afb6386e239455bc82336e6f29d7a20e35",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-14.csv",
+      "bytes": 8954407,
+      "sha256": "f917f805c016e2604c36d7bd6b6f711027d0559c44f896d697c294db5f99eba4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-15.csv",
+      "bytes": 9090370,
+      "sha256": "8756372710f7f320190f0c8e4551e2c5e130e3dd7b742a3659452357260ea892",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-16.csv",
+      "bytes": 8959784,
+      "sha256": "34d2f0b3bf223c65187244e0ca7cb6a1e56555f3dc384137736e4aab2c5f0eb6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-17.csv",
+      "bytes": 8959754,
+      "sha256": "244af891985e982046c8dc47fbfb62c17296a1be6f585d8203ad028822fcfcbd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-18.csv",
+      "bytes": 8957124,
+      "sha256": "9810a7de5345119413051fa6b8243455fd8dafc51ac94f196502dab05ce1bfa5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-19.csv",
+      "bytes": 8931699,
+      "sha256": "c9d121c3b4d9c4458a930494e735922b57499ae8044b2f1ac8fbc45fdcfd2176",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-20.csv",
+      "bytes": 8970303,
+      "sha256": "b8bae240eb1fc3e60315b8d82353dfc1a737f3225091048a7cb60ca322262e64",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-21.csv",
+      "bytes": 8959986,
+      "sha256": "597555fb163594f4a26694f9eaaf698151e78733cb377d47e650908d6988d95d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-22.csv",
+      "bytes": 8959259,
+      "sha256": "ea8827bb3e3bbeee84c6a05e1b0a92a40212e940afe4cb76111af38bb7019c1e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-23.csv",
+      "bytes": 8951953,
+      "sha256": "3d8c18446f2310f89edc1d84183e08ff4ce4d62d49894f3bad82b11b4b0e39f6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-24.csv",
+      "bytes": 8957712,
+      "sha256": "22e1f50d5dceb77fadf3e58e532b751ec22d60aa7f65ac674a1484fae29ec6e9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-25.csv",
+      "bytes": 8955247,
+      "sha256": "14c12a7f80bf9713895c352b49220ebf30c58a03dab8a90f57762a8a136eccd0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-26.csv",
+      "bytes": 8918585,
+      "sha256": "53b2b2df0bf8c5059267710bf521c30d6ce1090d635f33e574c79b1b9e115a8d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-27.csv",
+      "bytes": 8348564,
+      "sha256": "546d0f23bbf58985f8a01b9b6b9802ba7635bea254dd354893e91a1c12f812cf",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-28.csv",
+      "bytes": 9986348,
+      "sha256": "770fc80f0eae15b59576c06b6d8bdd2686fb5a3d4fec398386ef8ecd2367e27e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-29.csv",
+      "bytes": 10992663,
+      "sha256": "f8aa3d32eb12a1402f29f4e569207099b15546d149d1bc9eb9e1ead383313b58",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-30.csv",
+      "bytes": 8950636,
+      "sha256": "da38206b95c93102e091695799c36d20f0ab94df742f4cc0190cde14484e6dfb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-05-31.csv",
+      "bytes": 7193731,
+      "sha256": "adeb6e44ef66730e33d3ac9ad6031a938c60740c3335287b832c9fe2cea8d399",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-01.csv",
+      "bytes": 7306914,
+      "sha256": "1fdc210db7ebd397665213ce4b10c54f8189452a7a3c673ddf4a2e1321711603",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-02.csv",
+      "bytes": 8941233,
+      "sha256": "c56212a8eeb8d7d4cb2064ffcfe041f2c75083707409350f30ba23353d226f83",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-03.csv",
+      "bytes": 8941935,
+      "sha256": "820d7f539b5a579e294747a215ae70126c5b6a016dc59d588b9cf7c0d56ae7d4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-04.csv",
+      "bytes": 8942483,
+      "sha256": "db85d84eba73455d117ea0d957393748df835cbd85deb73af84207ce5f575434",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-05.csv",
+      "bytes": 8945848,
+      "sha256": "9d2cee9ed3d0af77f6aa85bdb4ae00b008436e5beb3091a4c1d6a5a4529d3202",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-06.csv",
+      "bytes": 8941364,
+      "sha256": "0fc011f77930b801e534b5a2efef468bfa5ca4da073b4b9ccf3614d4aa88c6e1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-07.csv",
+      "bytes": 8943133,
+      "sha256": "fe96c191b76cc0b6c51446210cec67631a5db001c4a770ac00f1a920fee56483",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-08.csv",
+      "bytes": 8939228,
+      "sha256": "51d8e22a6a0b9b918c76c737384c8b409c5a7106eb60c316390a07d524a22d7d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-09.csv",
+      "bytes": 10113182,
+      "sha256": "23cc5ba21338c1f4126e7ef36d4ed9965791157a9f3c2c5f90726aec10a59dc3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-10.csv",
+      "bytes": 11012994,
+      "sha256": "3d069200f5b13fe28fd582f9c3b5da216ad76866f6fed93a647f0cdf06a6f214",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-11.csv",
+      "bytes": 11079837,
+      "sha256": "5d5f26a5ad4ea6e0fc721db0b0cdd3241001a3ecae48a98aca56d1055ca19b4b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-12.csv",
+      "bytes": 11061929,
+      "sha256": "2463cbbcc15f9c23c4e7095b83b0a9abeda77f0842516a30fc9f6517f0749f69",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-13.csv",
+      "bytes": 11089937,
+      "sha256": "da50d48fe529915b8d35261cc1e2d046c106d9aba016951bbc4daa6a55288969",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-14.csv",
+      "bytes": 1709010,
+      "sha256": "ecc55c082ceac20d0a76770e249efb2cf1216c6f57d31ee396be04a7540313b7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-15.csv",
+      "bytes": 68,
+      "sha256": "31a09c8fe755011c0a0bf4da3634f9380d43d1dbba2c272ee6931797716bb18c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-16.csv",
+      "bytes": 4478143,
+      "sha256": "5503c91464eb18d8104a738d6c08c8792fcf5222feb9b6a63c74e548455823b7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-17.csv",
+      "bytes": 11090547,
+      "sha256": "9f796d204dc3d3c90c06495161bed58f17cf86f411ff082e71fc06d9c066c0f4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-18.csv",
+      "bytes": 10838886,
+      "sha256": "36fdb24a5fb815dde7482dbf875853fb387fea6fffadc0a8200e56f8570f5ace",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-19.csv",
+      "bytes": 10507734,
+      "sha256": "a25fbc3c69c0ea3e5ff04da11f48f5c17d8eb044f9b0bf78c7dc2e49d5dfef26",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-20.csv",
+      "bytes": 7377395,
+      "sha256": "60dd1df8339480c2768b44620c77e60db341a9e36308d73006b1e58538da4b31",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-21.csv",
+      "bytes": 6229812,
+      "sha256": "e4340319c94146d0b7fa49f686c1ae7fe14b03f149609732dc8517a328494300",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-22.csv",
+      "bytes": 10221049,
+      "sha256": "c6d49c43184b8b8b5ecd236b96ec4ae8710edd397e212a7cd0b34c5734b1a4f5",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-23.csv",
+      "bytes": 11091695,
+      "sha256": "87ca8f5264d8f63774ec841309074c9983463fc06825602a2c9ce44826639c01",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-24.csv",
+      "bytes": 11019520,
+      "sha256": "6bcf4abd99ba0ad7c1f6b900e45882490b4e8b5fc3cef6ee810068d8cf718a3e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-25.csv",
+      "bytes": 11089459,
+      "sha256": "1f476e30aff9f26b2bde70113f008c992f4b70c66391587a7bb403ddf896a2d0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-26.csv",
+      "bytes": 11093446,
+      "sha256": "75f0bbc0aadf1ce2921296852b993a79f7f64d01a6c01538c6711ab9fc43f03a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-27.csv",
+      "bytes": 11092429,
+      "sha256": "a25cbc0e55c037ca38141a00ffce1780f6f5ca9def3deaca754e63013c953a5b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-28.csv",
+      "bytes": 10331711,
+      "sha256": "787712edd8c23b5d9134f669082e205643484ee89f88f20e17c0c647be65c988",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-29.csv",
+      "bytes": 9518027,
+      "sha256": "9d6ad2b5a0cc91e4b1ea9bcfde4b49725c502a2dd5cdbda29c96ce18e2fa0ae2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-06-30.csv",
+      "bytes": 11092669,
+      "sha256": "0660d511d96cab7ab4890adad11ee37e1649d4c965e163d5933ba1625d106f06",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-01.csv",
+      "bytes": 11093514,
+      "sha256": "f809d85da66b749fce45c46c2a896ba232d9f3801a8670063978dcabd5a7ce1b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-02.csv",
+      "bytes": 11092509,
+      "sha256": "0d472a07359da4f6ef94ad13844910ba41522262b3740554e96ba7bc418aadab",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-03.csv",
+      "bytes": 11087878,
+      "sha256": "6ca6333413aea577ff886560a031160d94f19e76fad1eeeaba55ef6a2bedd3ea",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-04.csv",
+      "bytes": 11071561,
+      "sha256": "f9ae2ca789c7411d1be4bfeb54474f29e11cfa54f36377309c8aae482d62ac2e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-05.csv",
+      "bytes": 10992095,
+      "sha256": "0810c4f72871781c343e56e0b2ccc1dc267a4b373dd8f48e698ae91b0761c908",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-06.csv",
+      "bytes": 11044645,
+      "sha256": "1495afe5527bc1d966d611ee3ba07b6d57c050918a161b0b1b903f471171d2e3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-07.csv",
+      "bytes": 11099261,
+      "sha256": "1dd21501c517a0ebc0eca5c6bbc6b51c12069857c87a5426c72d18d49f7e9811",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-08.csv",
+      "bytes": 11118434,
+      "sha256": "a6776338a3beb159d023f5dbaddfccddb4c67c5a9384e2ced392d322513b4652",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-09.csv",
+      "bytes": 11095374,
+      "sha256": "c51d8a3fe5a7d1473228ddb9894037f08575ba8e876d414cda67a12d4a2cd84b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-10.csv",
+      "bytes": 6903877,
+      "sha256": "06110c09ea2dc05d15a7ae1fead2960ddcc82d12b748fbff4971a3123015d1d3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-11.csv",
+      "bytes": 11088064,
+      "sha256": "e9b8197e5e966e8eb339f63bcc375bf292c2220f6c5d0b5bffe72c65782e4cd7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-12.csv",
+      "bytes": 10791667,
+      "sha256": "afc892d9ea1d2f6fb6d563d2e2765ddf9919453e7d4a10a221f287bdd5cfcde6",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-13.csv",
+      "bytes": 10566302,
+      "sha256": "36f8f1c6e5224d25019d4f6cc80032295dc78ec9e5a7c3dd1fcc935f6e249569",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-14.csv",
+      "bytes": 11089914,
+      "sha256": "8c88c745ec9490015e3fa34fe496e5a71b5b00a53800a35e0ea09d4166405283",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-15.csv",
+      "bytes": 11097776,
+      "sha256": "6e95354c6b4a4aa955c8d5a5b78e7afb9e1959753684ceefeaed9b65f0f96817",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-16.csv",
+      "bytes": 11083357,
+      "sha256": "ebd1810c9467a84eb45d0588945e92a1a6d1789e1ee4d866a7eb2378cfd8c7a4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-17.csv",
+      "bytes": 11095400,
+      "sha256": "cabb6cffc5d14ccd30c8e958259ff27e08c9cce0c0b28bfd4dfc2b469ecfc36e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-18.csv",
+      "bytes": 386339,
+      "sha256": "b0259ecf6daa22240fa0ebe92bacda526afbacdc7de8ed3cc2ad8b7f6f8a5216",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-19.csv",
+      "bytes": 5835331,
+      "sha256": "49e056f857329127a8ab19d87cf29dfef0150fb8f1d19b1fbbb710e0246631bd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-20.csv",
+      "bytes": 9865433,
+      "sha256": "d792a03672984458bef51730ef436b4146179f46f21cab40025c198523ebbe2a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-21.csv",
+      "bytes": 11056218,
+      "sha256": "76df5d696aa3cc38c12ba72a66b853f9601bc05e943e7528fd5f648e992a6dee",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-22.csv",
+      "bytes": 11118107,
+      "sha256": "7632422aacb2580a78b379589b4e0614d5c317c600ed01de14917baa3b331ce0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-23.csv",
+      "bytes": 11095438,
+      "sha256": "5571036929196f64b969335ea5f9900a83efc62806bcac94399925640f8e30cb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-24.csv",
+      "bytes": 11094472,
+      "sha256": "1f49053cefd09b477dc9b794b3492b368ab73e208e2577479c8f2f7ee83fda85",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-25.csv",
+      "bytes": 11015812,
+      "sha256": "694fcd64a688e6271e474173fbc2e076432d83042cae018b4559582bf50d8ea7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-26.csv",
+      "bytes": 11094030,
+      "sha256": "043142e7bf3bcff9e6bf811f8ddd3269a50377c89acef931f2c1364ebcf7f355",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-27.csv",
+      "bytes": 11094342,
+      "sha256": "b08de1bbdaebbc791a0459e47b0d927903ad0b787c2e4bc5726f8aba50b7d75b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-28.csv",
+      "bytes": 11076106,
+      "sha256": "03dd8818cb77fa95e41942f754c0a3e213d9d87390eb834b189b528f7c75328c",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-29.csv",
+      "bytes": 11093845,
+      "sha256": "aac9bf7021bee7f61630db53b91d828c392d73cfd99d09f790b57191bdd0e5c3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-30.csv",
+      "bytes": 7369710,
+      "sha256": "9bbf9f7b160f5abe619eda74c450b97e27aebb4b595c81ea92e9991aaab0769a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-07-31.csv",
+      "bytes": 11073911,
+      "sha256": "6b7127320de692e58d112848299dcb1f0cdda6511a386e31a9c85693bd608de1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-01.csv",
+      "bytes": 10947377,
+      "sha256": "78f2775d617f1189bbd27ed546d259b2d66ed1ec7d17a08622742ddab4f62c79",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-02.csv",
+      "bytes": 11091828,
+      "sha256": "df4434b4168a84e8d2b195d47a159ac870788c4d49798461bea05c6d0472fb97",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-03.csv",
+      "bytes": 10368305,
+      "sha256": "44fd52a3db70e605fa606390047d5e777828c74e3bea9a16008d2acad4456ea9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-04.csv",
+      "bytes": 11099316,
+      "sha256": "14f5c20341ae6b91167354a43b006a05bccf2ba8c38a290122810110bd0bd5a3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-05.csv",
+      "bytes": 11095863,
+      "sha256": "497fcaf630fff20615baed8648cbf8ac4ae436a79b9469850dd09310c86560f3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-06.csv",
+      "bytes": 11097630,
+      "sha256": "859ca69477b0c575dccb640dcea54016d1810c0f5499e5a5605c52801b6041af",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-07.csv",
+      "bytes": 10592994,
+      "sha256": "f31e249dcaa35a77b481f5d7bb281d282ee51be1f50fd7dc4e4c82e649cfdd3b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-08.csv",
+      "bytes": 11089812,
+      "sha256": "0e02c3b00f7824eb1828922aa366daa3b5f8198a831a8495ebb64bc8a08a55cd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-09.csv",
+      "bytes": 11055444,
+      "sha256": "7c69e04c9cf7f5607b35287c8496cffaf0e12866c4ff1ba4a0c52d879d724491",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-10.csv",
+      "bytes": 11063813,
+      "sha256": "b0eec28b35b52e2a7f49202eaf1b07d85b81259cf24517b083a9c19f1cee8ca3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-11.csv",
+      "bytes": 11093226,
+      "sha256": "415ebfe5d3193bacb51189b3120b2e326ef5d7f825e9d166a4b0a0bc660cbde8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-12.csv",
+      "bytes": 11092318,
+      "sha256": "a6dbcf92580b43071bfd8bdefe97f8976a867852d06a241bda7663a7da5139f3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-13.csv",
+      "bytes": 11091789,
+      "sha256": "58cca31d9a9c23e206f755e06a145bce62e8ca191c35f5d5086ddea65a91e89b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-14.csv",
+      "bytes": 11092050,
+      "sha256": "7a68de648fee5bc079f227d72138ab8e8159cde61f201077a4ce9d4955aa608d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-15.csv",
+      "bytes": 11093411,
+      "sha256": "1ca5f4dc46cd483303b5694e3a3456bf906e71e4d879b8159bfbb1c684f48643",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-16.csv",
+      "bytes": 11095453,
+      "sha256": "981ec4ef09d318b64456064db914a3035e9b67a6f42c9e116759f8ba1a9fe1ff",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-17.csv",
+      "bytes": 11028284,
+      "sha256": "2631d6e8767c998cc7bf2d1abc5c35d2998a2ab0d2bb65b9064afded84a94c71",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-18.csv",
+      "bytes": 11098063,
+      "sha256": "fe5b6e23ded8b558af6fdc0d3ad14615f99f5d9b9f79f8efcbf85278465fd02b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-19.csv",
+      "bytes": 11095335,
+      "sha256": "fea7d9a6e5a1f5d2ac9dd5bb0b75081ddf62ed5cb18e9eb4353916c372cd2651",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-20.csv",
+      "bytes": 11095259,
+      "sha256": "d1482a819af8d137a869d061ca3a3cc3d601c6ee427da69ecff8afc72acc5786",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-21.csv",
+      "bytes": 11092084,
+      "sha256": "107bd96b866f983be04e033b251d79e8215ca1550bb19150aa58f122917c80ef",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-22.csv",
+      "bytes": 11097603,
+      "sha256": "da40428b8a4a1cbce8da9fcbd7f2a5f24e5d2fdbc421f1184fdbc1782c9e5fac",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-23.csv",
+      "bytes": 11096627,
+      "sha256": "a135ea1b7904e16cc7734149ddb4bd569ab6e1aeb0c8a65e2d0ed01ef8e81376",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-24.csv",
+      "bytes": 11055370,
+      "sha256": "4993a0fab453450e33a4972c6aec536a856391092da8b7e777fd99e8298531e0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-25.csv",
+      "bytes": 11092819,
+      "sha256": "6b799da144f43701a6eb8687fa4a210aab0e7cdbaeefa2832ed1acd1b7bd15ca",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-26.csv",
+      "bytes": 11094152,
+      "sha256": "0cf693263f3e5d54743204ef6d4d7310dd18d5a3d314331207c1bef07af656f2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-27.csv",
+      "bytes": 10801025,
+      "sha256": "025fdc42a437509edbf562424eb6cc944a8b5f83c6eeca3b826652313ec55ea1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-28.csv",
+      "bytes": 11086521,
+      "sha256": "a4f8ed0af725f7f99003561e24855fcf7512a9159dc04c05c0426e91b5cae3a3",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-29.csv",
+      "bytes": 11082592,
+      "sha256": "c54cfd5c99ea9581a7274b7e5d40967edf8b49ed8474fb21449782efa6020ce1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-30.csv",
+      "bytes": 11081862,
+      "sha256": "441782eb7c8fc37fe0dbca5bf4b29be7d84536f661ec8d907302448dff004ae2",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-08-31.csv",
+      "bytes": 11075240,
+      "sha256": "b23f73963388538203570537610ae18279dba46cbf6d365ef48242e091f04ca1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-01.csv",
+      "bytes": 8033846,
+      "sha256": "d39043fabd1ba017d54713f50293e2a25a91a4307f5e6fb6338e189782d9c636",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-02.csv",
+      "bytes": 7107826,
+      "sha256": "4c5b6e2826f58c326f2a7f0e1c39743fc4ca15fc3c9a6b466e6e98c332ad8eb0",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-03.csv",
+      "bytes": 11074780,
+      "sha256": "308830afa9a9936c4013e863b10e58a91146723dcf8cf6c61e6a07638c79aac4",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-04.csv",
+      "bytes": 11075897,
+      "sha256": "20749110d0d386700885a46dd22ffeba752ef97968d98fcde69bf4d1b1f6f130",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-05.csv",
+      "bytes": 11076581,
+      "sha256": "461e37607cba8df5b1fcd16bdaed7d477ef4a9a173fea00ce7f0c0061699d497",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-06.csv",
+      "bytes": 11077728,
+      "sha256": "0a25d228f602819f2e07535e01fcb8d875dc07e06ef7e16cafd2fd6ed4a350a7",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-07.csv",
+      "bytes": 11059648,
+      "sha256": "55dd5343e8610767cd1535070f46346f1389edc5f8ea61c597560c811fba0c9d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-08.csv",
+      "bytes": 11075205,
+      "sha256": "533c84f352ad5d419f89d166c92290b9d3273ad544db67787c9b592c8134eacd",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-09.csv",
+      "bytes": 11076647,
+      "sha256": "cfd3e7b37488666e23a4dce89dceaeee04a304905939f4f2b9ec01d2c4c43874",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-10.csv",
+      "bytes": 11074989,
+      "sha256": "6b92f4ca21a88f465cb7c52c7a8133694752770a7728c33d62b5a865db89c311",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-11.csv",
+      "bytes": 11075974,
+      "sha256": "79990e0e91816879d985ab7eaca13a1ab95f90e44423da8e8351d25d47679dcc",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-12.csv",
+      "bytes": 11080369,
+      "sha256": "78cec82c640e0ca15afad6400ed4e62ae1504d2aa97978fc516cda040f136b7a",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-13.csv",
+      "bytes": 11077730,
+      "sha256": "4c5a0fe4e33f2942da48a2d26da3ebb9628e66377fc85154cd478d2eaacd283e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-14.csv",
+      "bytes": 11076251,
+      "sha256": "d6ebf12779e13e0a3b3ce6a618cc0e2d82889118863c8dd207aa1c62c785a8e8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-15.csv",
+      "bytes": 11073400,
+      "sha256": "c1938d3b0f9d26c5e9f45961ea83f852e2cd454af855e31e778e5fb1c4c7d11f",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-16.csv",
+      "bytes": 10804960,
+      "sha256": "a1f7bd05f7132576937a67228c6a907659e295e5e1dad9fb3673ad90c0adbbf9",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-17.csv",
+      "bytes": 11072973,
+      "sha256": "9cd30b8a286526a2580894145106188af9f1c71f8842dfe24de5e9c6fa5d7b43",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-18.csv",
+      "bytes": 11066972,
+      "sha256": "ace1fae1c21a45b52b8d6eb928d16c1224733076ced24ed6f8db56556e8a90fa",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-19.csv",
+      "bytes": 11074764,
+      "sha256": "272240110efbe0cbf54b210a7442248610e4b737f35ec6a31882675bdd991256",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-20.csv",
+      "bytes": 11077518,
+      "sha256": "7f9eb1c2c7db60dc5b784da33c71c0429458ff8a91b010570900213578376b66",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-21.csv",
+      "bytes": 11071517,
+      "sha256": "6ab99647912b09504852a8c267b10aa91d8105ed0ce28d4a7eea5205f065a7ad",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-22.csv",
+      "bytes": 11069697,
+      "sha256": "f29ebe3f30e60a026d455d28cea99a678f5ddeb0399146cd53ccf4f17aab23fb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-23.csv",
+      "bytes": 11069002,
+      "sha256": "c817552f46f3d8dee56618d367344fe33e2117b1ab61d0d5c9a9b8f598215996",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-24.csv",
+      "bytes": 11071621,
+      "sha256": "71eef41bf85e1f1ed0da8c127e254ab85f68bf3d309ed16819b2a5e38f8d666d",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-25.csv",
+      "bytes": 11073450,
+      "sha256": "44281d86e8ec520471f226efe154b167cc63cd0630f6c3cf765f5742459cf34e",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-26.csv",
+      "bytes": 11075932,
+      "sha256": "8f478f1dccb0d9d5630d31aec816ae0b5d463489bfb21acc1daa191d03310cd8",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-27.csv",
+      "bytes": 11073714,
+      "sha256": "889b914aaccd6293ec3907165148535bdfd0f6616957b155c7af29aa806bb0cb",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-28.csv",
+      "bytes": 11076403,
+      "sha256": "1245fc8696d047a9914ffbe1d466f4a753607533df00603d0b2b2068291e5379",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-29.csv",
+      "bytes": 11076025,
+      "sha256": "a4d23ff18fe6386f341c28e863840a2c2050f1eaa48152e6f9f293944e894da1",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    },
+    {
+      "file": "traffic_2026-09-30.csv",
+      "bytes": 11076632,
+      "sha256": "71f60b3ed6d596384992936fabbcefc89d116a75577eb6e5659b693bc0d1b79b",
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ]
+    }
+  ]
+}
