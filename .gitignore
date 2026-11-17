@@ -52,3 +52,6 @@ venv/
 *.key
 credentials.json
 token.json
+
+# Local release-staging zips (uploaded as GitHub Release assets, not tracked).
+/dist/
