@@ -1,0 +1,137 @@
+{
+  "Q1_training_groups": [
+    {
+      "group_id": "G015136",
+      "link_id": "4616247",
+      "split": "train",
+      "window_lo_utc": "2025-10-05T12:00:00+00:00",
+      "window_hi_utc": "2025-10-05T23:00:00+00:00",
+      "train_examples": 135,
+      "event_ids": "884562"
+    },
+    {
+      "group_id": "G015137",
+      "link_id": "4616250",
+      "split": "train",
+      "window_lo_utc": "2025-10-05T12:00:00+00:00",
+      "window_hi_utc": "2025-10-05T23:00:00+00:00",
+      "train_examples": 48,
+      "event_ids": "884562"
+    },
+    {
+      "group_id": "G015169",
+      "link_id": "4616261",
+      "split": "train",
+      "window_lo_utc": "2025-10-05T12:00:00+00:00",
+      "window_hi_utc": "2025-10-05T23:00:00+00:00",
+      "train_examples": 135,
+      "event_ids": "884562"
+    },
+    {
+      "group_id": "G015170",
+      "link_id": "4616297",
+      "split": "train",
+      "window_lo_utc": "2025-10-05T12:00:00+00:00",
+      "window_hi_utc": "2025-10-05T23:00:00+00:00",
+      "train_examples": 135,
+      "event_ids": "884562"
+    }
+  ],
+  "Q2_marathon_trace": {
+    "event_id": "823664",
+    "event_name": "2025 TCS NYC Marathon",
+    "event_type": "Athletic Race / Tour",
+    "date": "2025-11-02",
+    "normalized": true,
+    "geocoded_geometry_associations": 1,
+    "geocoded_to": [
+      "permit_area:B088-EVENTAREA-8"
+    ],
+    "reached_road_match_within_150m": false,
+    "nearest_monitored_road": "4616257",
+    "nearest_monitored_road_distance_m": 1576.9,
+    "excluded_stage": "road_matching (R2 no spatial match: nearest road 1577 m > 150 m)",
+    "in_training_profiles": false
+  },
+  "Q3_nov2_2025_coverage": {
+    "4616220": {
+      "bins": 92,
+      "pos": 64,
+      "before": 25,
+      "during": 11,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616226": {
+      "bins": 92,
+      "pos": 78,
+      "before": 28,
+      "during": 22,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616257": {
+      "bins": 92,
+      "pos": 92,
+      "before": 28,
+      "during": 36,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616271": {
+      "bins": 92,
+      "pos": 92,
+      "before": 28,
+      "during": 36,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616318": {
+      "bins": 92,
+      "pos": 92,
+      "before": 28,
+      "during": 36,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616319": {
+      "bins": 92,
+      "pos": 78,
+      "before": 28,
+      "during": 22,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616329": {
+      "bins": 92,
+      "pos": 92,
+      "before": 28,
+      "during": 36,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    },
+    "4616332": {
+      "bins": 92,
+      "pos": 92,
+      "before": 28,
+      "during": 36,
+      "after": 28,
+      "min_local": "00:00",
+      "max_local": "23:45"
+    }
+  },
+  "Q4_min_support": {
+    "threshold": 5,
+    "counts": "distinct event_window_group IDs in the TRAINING split whose examples carry the exact event_types label, for a (road,label) cell (road_type) or a (label) cell (type).",
+    "event_window_group_is": "a ROAD-SCOPED set of time-overlapping event occurrences on one link (connected window).",
+    "athletic_race_tour_type_cell_distinct_groups": 4,
+    "why_marathon_zero": "The marathon never reached a road match (Q2, R2), so it contributed 0 groups. The only Athletic Race / Tour training groups came from one event (Tour de Bronx, 2025-10-05) on 4 roads = 4 distinct groups < 5. Even if the marathon had matched, the frozen fallback would still need >=5 distinct groups."
+  }
+}

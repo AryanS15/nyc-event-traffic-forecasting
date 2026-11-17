@@ -1,0 +1,99 @@
+{
+  "status": "marathon_case_study_v3_event_supplied",
+  "route": "official NYRR KML (42.37 km)",
+  "frozen_radius_m": 150,
+  "candidates_used": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "candidate_count": 8,
+  "event_supplied": true,
+  "event_type": "Athletic Race / Tour",
+  "spatially_matched_links_within_150m": 20,
+  "roads_receiving_NONZERO_adjustment": 0,
+  "all_adjustments_zero_reason": "R3_no_supported_learned_adjustment: Athletic Race / Tour category has only 4 distinct training event groups (< min_support 5); frozen fallback -> 0. Radius NOT widened; min_support NOT lowered.",
+  "genuine_event_aware_vs_fallback": "event WAS matched + looked up (event-aware), but the learned adjustment is 0 via the frozen fallback; this is distinct from an unmatched event or a pure normal-speed baseline.",
+  "window_local": [
+    "2026-11-01T00:00",
+    "2026-11-01T14:45"
+  ],
+  "window_caveat": "Data ends ~14:56 local; afternoon/evening UNCOVERED. Missing: 2026-11-01 15:00 -> 2026-11-02 00:00 local.",
+  "overall": [
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "scope": "all",
+      "mae_mph": 9.1661,
+      "rmse_mph": 11.9362,
+      "n": 831
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "scope": "all",
+      "mae_mph": 9.1661,
+      "rmse_mph": 11.9362,
+      "n": 831
+    }
+  ],
+  "by_horizon": [
+    {
+      "model": "cbma",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 9.4954,
+      "rmse_mph": 12.0539,
+      "n": 247
+    },
+    {
+      "model": "cbma",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 8.933,
+      "rmse_mph": 11.7935,
+      "n": 300
+    },
+    {
+      "model": "cbma",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 9.126,
+      "rmse_mph": 11.983,
+      "n": 284
+    },
+    {
+      "model": "normal",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 9.4954,
+      "rmse_mph": 12.0539,
+      "n": 247
+    },
+    {
+      "model": "normal",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 8.933,
+      "rmse_mph": 11.7935,
+      "n": 300
+    },
+    {
+      "model": "normal",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 9.126,
+      "rmse_mph": 11.983,
+      "n": 284
+    }
+  ],
+  "forecast_rows": 831,
+  "caveats": [
+    "CBMA == normal here because adjustment is 0 (R3), not because the event was ignored. Do NOT attribute deviations to the marathon; one event, no race-day baseline; adjacent OPEN highways, not the closed deck; closure status unknown."
+  ]
+}

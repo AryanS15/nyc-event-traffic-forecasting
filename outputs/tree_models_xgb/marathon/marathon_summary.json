@@ -1,0 +1,206 @@
+{
+  "experiment": "tree-model marathon case (EXPLORATORY, retrospective)",
+  "models_predate_event": true,
+  "tree_test_max_target": "2026-10-01",
+  "models_learned_from_2025_marathon_race": false,
+  "note_2025_learning": "Trees used 1.5km park-staging matching; the actual race (eid 823664) is absent from mapped_events. Only its Special-Event viewing permits matched some roads. Corrected route NOT in tree training.",
+  "frozen_radius_m": 1500,
+  "event_category_supplied": "Athletic Race / Tour",
+  "candidate_roads": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "marathon_matched_roads_within_1500m": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "road_distances_m": {
+    "4616220": 5.4,
+    "4616226": 2.6,
+    "4616257": 0.0,
+    "4616271": 0.0,
+    "4616318": 0.0,
+    "4616319": 0.0,
+    "4616329": 0.0,
+    "4616332": 0.0
+  },
+  "window_local": "2026-11-01 targets <= 14:45 (export ends ~14:56)",
+  "metrics_by_horizon": [
+    {
+      "horizon": 30,
+      "model": "normal",
+      "n": 300,
+      "mae": 9.503708333333334,
+      "rmse": 13.004530051261625
+    },
+    {
+      "horizon": 30,
+      "model": "analogue_ref",
+      "n": 300,
+      "mae": 9.061780555555556,
+      "rmse": 12.149894015016024
+    },
+    {
+      "horizon": 30,
+      "model": "analogue",
+      "n": 300,
+      "mae": 8.29137688888889,
+      "rmse": 11.792075533971484
+    },
+    {
+      "horizon": 30,
+      "model": "catboost_no_event",
+      "n": 300,
+      "mae": 5.283487928706913,
+      "rmse": 7.403745149951614
+    },
+    {
+      "horizon": 30,
+      "model": "xgboost_no_event",
+      "n": 300,
+      "mae": 6.094587917360664,
+      "rmse": 8.435157404535762
+    },
+    {
+      "horizon": 30,
+      "model": "catboost_event",
+      "n": 300,
+      "mae": 5.560143868704774,
+      "rmse": 7.599564108334814
+    },
+    {
+      "horizon": 30,
+      "model": "xgboost_event",
+      "n": 300,
+      "mae": 6.587066510053642,
+      "rmse": 8.960876948867892
+    },
+    {
+      "horizon": 60,
+      "model": "normal",
+      "n": 284,
+      "mae": 9.716411384976526,
+      "rmse": 13.204712627528341
+    },
+    {
+      "horizon": 60,
+      "model": "analogue_ref",
+      "n": 284,
+      "mae": 9.263736384976527,
+      "rmse": 12.34285828713
+    },
+    {
+      "horizon": 60,
+      "model": "analogue",
+      "n": 284,
+      "mae": 8.387703051643193,
+      "rmse": 12.041386909799005
+    },
+    {
+      "horizon": 60,
+      "model": "catboost_no_event",
+      "n": 284,
+      "mae": 6.111637933730756,
+      "rmse": 8.291274416177254
+    },
+    {
+      "horizon": 60,
+      "model": "xgboost_no_event",
+      "n": 284,
+      "mae": 6.6564903068895775,
+      "rmse": 9.01108959074163
+    },
+    {
+      "horizon": 60,
+      "model": "catboost_event",
+      "n": 284,
+      "mae": 6.3274463494209705,
+      "rmse": 8.456763200696967
+    },
+    {
+      "horizon": 60,
+      "model": "xgboost_event",
+      "n": 284,
+      "mae": 7.031978512601533,
+      "rmse": 9.415737194826505
+    },
+    {
+      "horizon": 120,
+      "model": "normal",
+      "n": 255,
+      "mae": 9.78900980392157,
+      "rmse": 12.963561132071138
+    },
+    {
+      "horizon": 120,
+      "model": "analogue_ref",
+      "n": 255,
+      "mae": 9.401763660130719,
+      "rmse": 12.203150055448422
+    },
+    {
+      "horizon": 120,
+      "model": "analogue",
+      "n": 255,
+      "mae": 8.216028496732026,
+      "rmse": 11.8176866749612
+    },
+    {
+      "horizon": 120,
+      "model": "catboost_no_event",
+      "n": 255,
+      "mae": 7.288241631667755,
+      "rmse": 9.582501529054216
+    },
+    {
+      "horizon": 120,
+      "model": "xgboost_no_event",
+      "n": 255,
+      "mae": 7.4979372420813535,
+      "rmse": 10.014984366953387
+    },
+    {
+      "horizon": 120,
+      "model": "catboost_event",
+      "n": 255,
+      "mae": 7.567610768316637,
+      "rmse": 9.816026531187076
+    },
+    {
+      "horizon": 120,
+      "model": "xgboost_event",
+      "n": 255,
+      "mae": 7.569055604003808,
+      "rmse": 10.085672933619211
+    }
+  ],
+  "event_minus_noevent_by_family": {
+    "catboost": {
+      "30": 0.2767,
+      "60": 0.2158,
+      "120": 0.2794
+    },
+    "xgboost": {
+      "30": 0.4925,
+      "60": 0.3755,
+      "120": 0.0711
+    }
+  },
+  "caveats": [
+    "Exploratory; 2026 already inspected. One event -> no generalization. Associations not causal. Adjacent OPEN highways, not the closed deck. Radius/matching unchanged; no accuracy-driven tuning. Analogue/schedule use NO recent traffic, unlike the recent-traffic tree variants."
+  ],
+  "metric_space": "predicted speed (mph) vs actual speed; identical observations",
+  "analogue_note": "analogue uses its own 2026-Sunday reference (no recent traffic); speed_analogue_ref = that reference only, speed_analogue = reference + 2025 transferred deviation."
+}

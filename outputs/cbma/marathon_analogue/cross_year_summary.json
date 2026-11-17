@@ -1,0 +1,23 @@
+{
+  "frozen_radius_m": 150,
+  "links_total": 118,
+  "within_150m_2025": 20,
+  "within_150m_2026": 20,
+  "exposure_changed_between_years": 0,
+  "comparable_both_years_nondead": 14,
+  "eligible_candidates": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "eligible_count": 8,
+  "min_pos_bins_each_day": 20,
+  "dst_note_2025": "2025-11-02 was a DST fall-back day; 01:00-01:59 ambiguous bins excluded upstream (unresolved_dst), not the whole day.",
+  "status_note": "No link labeled open/closed; all highway links are grade-separated and adjacent to the surface course (status not asserted).",
+  "coverage_caveat_2026": "2026-11-01 export ends ~14:56 local; 2026 evaluation is restricted to complete observed target intervals <= 14:45."
+}

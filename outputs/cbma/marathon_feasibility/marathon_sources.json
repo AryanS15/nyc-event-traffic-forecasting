@@ -1,0 +1,40 @@
+{
+  "event": "2026 TCS New York City Marathon",
+  "race_date": "2026-11-01 (first Sunday of November; confirmed a Sunday)",
+  "organizer": "New York Road Runners (NYRR)",
+  "route_provenance": {
+    "type": "MANUALLY APPROXIMATED corridor",
+    "basis": "Standard published five-borough TCS NYC Marathon course landmarks. The course has been unchanged since 1976 (all-five-boroughs route introduced for the US bicentennial), so the 2026 course follows the same landmarks.",
+    "landmarks_used": [
+      "Start: Fort Wadsworth, Staten Island",
+      "Verrazzano-Narrows Bridge (upper level) -> Brooklyn",
+      "4th Avenue, Brooklyn (Bay Ridge -> Downtown)",
+      "Lafayette/Bedford Ave -> Greenpoint (Manhattan Ave)",
+      "Pulaski Bridge -> Long Island City, Queens",
+      "Queensboro (Ed Koch 59th St) Bridge -> Manhattan",
+      "1st Avenue, Manhattan (up to ~125th St)",
+      "Willis Avenue Bridge -> Bronx (brief)",
+      "Madison Avenue Bridge -> Manhattan (5th Ave, Harlem)",
+      "5th Avenue along Central Park East",
+      "Finish: Central Park, near Tavern on the Green"
+    ],
+    "NOT": "This is NOT an official NYRR/DOT GIS route file and NOT an official street-closure polygon. Coordinates are hand-placed at documented turns; distances are to this approximate centerline.",
+    "why_approximated": "The official course page (tcsnycmarathon.org/about-the-race/course) returned HTTP 403 to automated fetch; Wikipedia confirms the race, date and historic five-borough course but has no machine-readable geometry. No older/alternate route was substituted."
+  },
+  "sources_consulted": [
+    {"url": "https://en.wikipedia.org/wiki/New_York_City_Marathon",
+     "fetched": true,
+     "used_for": "race existence, first-Sunday-of-November date, stable five-borough course since 1976"},
+    {"url": "https://www.tcsnycmarathon.org/about-the-race/course",
+     "fetched": false, "http_status": 403,
+     "used_for": "intended official course geometry (blocked)"}
+  ],
+  "closure_information": {
+    "status": "NOT obtained as machine-readable data",
+    "note": "Official NYC DOT marathon-day street-closure lists exist (published annually) but were not available as a geometry file here. Closures broadly follow the route plus staging/dispersal areas and bridge approaches. Treated qualitatively; closed roads are distinguished from open roads in the candidate table only by inference from the route, not from an official closure polygon.",
+    "needed": "Official 2026 NYC DOT marathon street-closure schedule (times + segments) to firmly classify each monitored link as closed vs open on race day."
+  },
+  "coordinate_system": "Comparison done in EPSG:2263 (NAD83 / NY Long Island, US survey feet); distances converted to meters.",
+  "monitored_geometry_source": "outputs/cbma/geocoding/road_links_recovered.geojson (DOT speed feed i4gi-tjb9; historical-prefix-validated polylines, reference-only caveat).",
+  "raceday_traffic_source": "outputs/cbma/halloween/prepared/road_time_provisional.csv.gz (the newly downloaded DOT_Traffic_Speeds_20261112 export spans 2026-10-31..2026-11-01, so it DOES include race day 2026-11-01)."
+}

@@ -1,0 +1,103 @@
+{
+  "experiment": "2025->2026 historical analogue (EXPLORATORY, retrospective)",
+  "separate_from": "frozen CBMA and CatBoost/SVR model-comparison results",
+  "eligible_roads": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "n_roads": 8,
+  "alignment": "local clock time (both race days Sunday); no schedule-shift applied",
+  "2025_normal_basis": "pre-event 2025 Sundays (Oct 5/12/19/26) = up to 4 days -> LIMITED support",
+  "2026_normal_basis": "pre-event 2026 Sundays excluding 2025-11-02 (~50 days)",
+  "roads_with_nonzero_transferred_adjustment": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "deviation_support_counts": {
+    "ok": 819,
+    "no_2025_marathon_obs": 20
+  },
+  "overall_A_reference": {
+    "model": "A_reference",
+    "horizon": "all",
+    "scope": "all",
+    "mae_mph": 9.2335,
+    "rmse_mph": 12.2317,
+    "n": 839
+  },
+  "overall_B_analogue": {
+    "model": "B_analogue",
+    "horizon": "all",
+    "scope": "all",
+    "mae_mph": 8.3011,
+    "rmse_mph": 11.8848,
+    "n": 839
+  },
+  "by_horizon": [
+    {
+      "model": "A_reference",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 9.4018,
+      "rmse_mph": 12.2031,
+      "n": 255
+    },
+    {
+      "model": "A_reference",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 9.0618,
+      "rmse_mph": 12.1499,
+      "n": 300
+    },
+    {
+      "model": "A_reference",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 9.2637,
+      "rmse_mph": 12.3429,
+      "n": 284
+    },
+    {
+      "model": "B_analogue",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 8.216,
+      "rmse_mph": 11.8177,
+      "n": 255
+    },
+    {
+      "model": "B_analogue",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 8.2914,
+      "rmse_mph": 11.7921,
+      "n": 300
+    },
+    {
+      "model": "B_analogue",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 8.3877,
+      "rmse_mph": 12.0414,
+      "n": 284
+    }
+  ],
+  "horizons_identical_per_target": "YES by construction (no recent-traffic input); repeated targets are NOT independent evidence.",
+  "window": "2026-11-01 local targets <= 14:45 (export ends ~14:56)",
+  "caveats": [
+    "Exploratory/retrospective; 2026 already inspected. One marathon/year cannot establish generalization or event-level significance. Deviations are ASSOCIATED with marathon day, not proven causal. Adjacent OPEN highways near the course; closure status not asserted. Limited 2025 reference support (<=4 Sundays)."
+  ]
+}

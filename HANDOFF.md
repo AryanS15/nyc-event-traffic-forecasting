@@ -5,6 +5,321 @@ Repo: https://github.com/sulabhmittal/PA_Project — branch `main`.
 
 ---
 
+## SESSION 9 UPDATE — XGBoost (new) + CatBoost (reused) + marathon case
+
+Separate experiment `outputs/tree_models_xgb/`; reuses `outputs/event_forecasting/`
+(CatBoost). Does NOT touch frozen CBMA / prior comparison / analogue. Full report:
+`TREE_MODELS_REPORT.md`. Nothing committed. Installed catboost 1.2.10, xgboost
+2.1.4 (+ brew libomp for OpenMP).
+
+### Scripts
+xgb_matched.py, tree_marathon_case.py, tree_plots.py.
+
+### Commands
+```sh
+python3 outputs/restore_experiment_parts.py     # reassemble examples.parquet
+python3 scripts/xgb_matched.py
+python3 scripts/tree_marathon_case.py
+python3 scripts/tree_plots.py
+```
+
+### Already run / reused
+- CatBoost DONE (event_forecasting): no_event/event/schedule, 8.36M examples,
+  test 2.06M on 93 roads/1864 events, 1.5km radius, May/Jul splits. VERIFIED:
+  saved .cbm reload reproduces recorded MAE exactly (no_event 4.73/5.49/6.38,
+  event 4.79/5.51/6.37). Not retrained.
+- XGBoost did NOT exist; linear SVR exists (not re-run). No prior marathon eval.
+
+### Newly trained
+- Matched XGBoost (no_event/event/schedule) on IDENTICAL examples/splits/sample
+  rows/features/budget as CatBoost. All-period MAE: no_event 5.72/6.28/7.04,
+  event 6.10/6.47/7.05 (30/60/120); both >> normal/CBMA (~8.1). depth 4 selected.
+
+### Did event info help? NO (both)
+- General test event-cluster bootstrap (resample eid), event-noevent MAE: CatBoost
+  +0.11/+0.07/+0.04, XGBoost +0.48/+0.33/+0.18 — all CIs EXCLUDE 0 => event worse.
+- SHAP/gain: recent-traffic + historical dominate; event tiny.
+
+### Marathon case (EXPLORATORY)
+- Trees trained thru 2026-10-01 => predate 2026-11-01. Trees did NOT learn the
+  2025 race (eid 823664 absent from mapped_events; only its Special-Event viewing
+  permits matched; corrected route NOT in tree training).
+- 8 geography/coverage-selected roads, all 0-5.4m from official 2026 route =>
+  marathon MATCHES under frozen 1.5km; event-aware trees got real event features
+  (radius unchanged). Targets <=14:45.
+- Marathon-day speed MAE: Cat no_event 5.28/6.11/7.29 (BEST) < Cat event < XGB
+  no_event < XGB event; analogue(ref+2025dev) 8.29/8.39/8.22 beats normal
+  9.50/9.72/9.79. Event features HURT here too. Recent traffic carries the skill;
+  analogue/schedule use NO recent traffic (different info class).
+
+### FINAL ANSWERS
+- Already run/reused: CatBoost (3 variants, verified). Newly trained: XGBoost
+  (3 variants). 
+- Used marathon info? Both event-aware variants DID receive marathon features
+  (matched at 1.5km) — unlike frozen CBMA which fell back to zero.
+- Best under predeclared validation MAE by horizon: CatBoost no_event (lowest val
+  RMSE/test MAE every horizon); XGBoost second.
+- Marathon adjustments (event features): HURT, not helped, both families.
+- Blockers: trees not trained on corrected marathon geometry (separate versioned
+  rebuild needed, not a patch); 2026 window morning-only; one event != generalization.
+
+### Artifacts
+outputs/tree_models_xgb/results/ (xgb models, predictions, metrics, importance,
+plots, summary) + outputs/tree_models_xgb/marathon/ (predictions, metrics, plot).
+
+---
+
+## SESSION 8 UPDATE — 2025->2026 marathon historical-analogue experiment
+
+A SEPARATE, EXPLORATORY experiment in `outputs/cbma/marathon_analogue/`. Does NOT
+touch frozen CBMA or CatBoost/SVR models/reports. Full writeup:
+`MARATHON_ANALOGUE_2025_TO_2026.md`. Nothing committed.
+
+### New scripts (untracked)
+analogue_route_2025.py, analogue_candidates.py, analogue_forecast.py,
+analogue_plots.py.
+
+### Commands
+```sh
+python3 scripts/analogue_route_2025.py
+python3 scripts/analogue_candidates.py
+python3 scripts/analogue_forecast.py
+python3 scripts/analogue_plots.py
+```
+
+### 1. Corrected 2025 geometry
+- Verified: 2025 race (eid 823664) DOES carry a full permit street-text route;
+  geocoder had collapsed it to one staging polygon (preserved on disk).
+- 2026 KML re-fetched byte-identical (42.37 km). 2025 route built from the verified
+  2026 line with ONLY the Bronx splice replaced by 2025 permit routing (old Bronx:
+  E135->Alexander->E138->Madison Ave Bridge; NO 2026 E141/Third detour). 2025
+  route = 42.36 km, shared sections identical to official, validated beyond length.
+
+### 2. Comparable roads
+- Both routes matched at frozen 150 m. Exposure changed between years: 0 links
+  (Bronx reroute touches no monitored road). 8 eligible candidates (Brooklyn/
+  Manhattan GOW/BQE/FDR), comparable both years + >=20 pos bins both race days.
+  No link labeled open/closed. Coverage: 2025-11-02 64-92 bins; 2026-11-01 42-56
+  (export ends ~14:56). DST fall-back hour excluded, not the whole day.
+
+### 3-4. Analogue forecast + eval (A=reference, B=reference+2025 deviation)
+- 2025 normal = pre-event 2025 Sundays (ONLY 4: Oct 5/12/19/26 -> LIMITED).
+  2026 normal = ~50 pre-event Sundays excluding 2025-11-02. Clock-time alignment.
+  Fallback to 0 where no 2025 support (20/839 slots). No 2026-accuracy tuning.
+- Horizons identical per target (no recent-traffic feature) -> not independent.
+- RESULTS (839 forecasts, targets <=14:45): A MAE 9.23/RMSE 12.23;
+  B MAE 8.30/RMSE 11.88. All 8 roads got nonzero adjustments. MIXED per-road:
+  4 improved (4616318 -6.61, 4616271 -4.18, 4616226, 4616319), 4 worsened
+  (4616220 +4.05, 4616329, 4616332, 4616257). Overall win driven by 2 Gowanus/BQE
+  links where 2025 afternoon slowdown recurred.
+
+### Distinctions / limits
+EXPLORATORY + retrospective (2026 already inspected); one marathon/year => no
+generalization or significance; deviations ASSOCIATED with marathon day, not
+causal; adjacent OPEN highways not the closed deck; 2025 reference <=4 Sundays.
+DISTINCT from frozen CBMA (which never used the 2025 marathon, R3 zero) and from
+CatBoost/SVR comparisons.
+
+### Artifacts (outputs/cbma/marathon_analogue/)
+route_2025.geojson, route_2026_verified.geojson, route_correction_v1.json,
+cross_year_candidates.csv, cross_year_summary.json, normal_ref_profiles.csv,
+deviations_2025.csv, predictions.csv.gz, metrics.json, metrics_by_road.csv,
+analogue_road_forecasts.png, routes_2025_2026_map.png.
+
+### Next steps
+More pre-event same-weekday history would strengthen the 2025 reference; obtain
+official DOT closure schedule; a full 2026 race-day+evening export for the
+afternoon/evening window. Still do NOT merge this into frozen CBMA.
+
+---
+
+## SESSION 7 UPDATE — forensic audit: was the 2025 marathon used to train CBMA?
+
+Read-only audit (no threshold change, no relabel, no refit, no 2026 tuning).
+Full report: `AUDIT_2025_MARATHON.md`. Script: `scripts/audit_2025_marathon.py`.
+
+### ANSWER: NO — the 2025 NYC Marathon was NOT used to train CBMA.
+- **Q1:** the 4 "Athletic Race / Tour" training groups (G015136/137/169/170) are
+  ALL one event — **Tour de Bronx - 25 Mile Route (eid 884562), 2025-10-05**, on
+  4 Bronx roads. The marathon is not among them.
+- **Q2:** the 2025 TCS NYC Marathon (eid **823664**, Athletic Race / Tour,
+  2025-11-02) was normalized and geocoded, but geocoded to ONE Brooklyn permit
+  staging polygon ~**1,577 m** from the nearest monitored link => **excluded at
+  road-matching (R2, >150 m)** => never in any training group/profile. (Distinct
+  from ~50 ceremony/viewing/staging records typed Special/Street/Production.)
+- **Q3:** Nov-2-2025 traffic EXISTS and is fully usable on the 8 case-study roads:
+  92/96 bins each (4 missing = DST fall-back 01:00-01:59, excluded, not the whole
+  day), full before/during/after coverage, geometry recovered.
+- **Q4:** min_support=5 counts distinct TRAINING `event_window_group` IDs
+  (ROAD-SCOPED connected windows) carrying the exact event_types label. Marathon
+  added 0 groups (never matched); the type cell has only 4 (all Tour de Bronx) < 5.
+
+### Four-way blocker classification
+- Missing historical traffic: NO (Nov-2-2025 present).
+- Missing/unresolved event geometry: PARTIAL — geocoded only to a staging polygon,
+  not the route (the actual failure).
+- Excluded from training split: YES (consequence of no road match).
+- Observations rejected by support threshold: NO marathon obs existed to reject;
+  separately the Tour-de-Bronx-only category (4 groups) is < 5.
+
+### Historical-analogue experiment: data-FEASIBLE (not yet run)
+2025-11-02 traffic exists on the 8 roads => could compute 2025 deviations from the
+training-only normal reference and transfer to a 2026 pre-event forecast. Must be
+labeled a one-event analogue, kept independent of 2026-11-01, and NOT presented as
+the frozen CBMA model (which does not use the 2025 marathon). Not executed this
+session (audit only).
+
+### Artifacts (outputs/cbma/marathon_feasibility/)
+audit_2025_marathon.json, q1_athletic_race_tour_training_groups.csv,
+q3_nov2_2025_coverage.csv; AUDIT_2025_MARATHON.md.
+
+---
+
+## SESSION 6 UPDATE — official marathon route + event-as-input + CBMA compat audit
+
+Fixed the route properly, supplied the marathon as a prediction-time event, and
+audited whether the frozen CBMA model applies an adjustment. v1/v2 preserved;
+nothing committed. Details in `MARATHON_CASE_STUDY.md` (v3 section).
+
+### New scripts (untracked)
+- `scripts/marathon_route_official.py` — extract+validate OFFICIAL route from KML.
+- `scripts/marathon_feasibility_v3.py` — recompute distances + corrected statuses.
+- `scripts/marathon_event_input.py` — prediction-time event record + CBMA compat audit.
+- `scripts/marathon_case_study_v3.py` — event-aware forecasts + metrics.
+- `scripts/marathon_plots_v3.py` — official map + broken-line per-road plots.
+
+### Commands run
+```sh
+curl -A Mozilla/5.0 -o /tmp/marathon.kml \
+  "https://www.google.com/maps/d/kml?mid=1pHIR8TGIl2liF3A2oR52Z1RPPi_una0&forcekml=1"
+python3 scripts/marathon_route_official.py
+python3 scripts/marathon_feasibility_v3.py
+python3 scripts/marathon_event_input.py
+python3 scripts/marathon_case_study_v3.py
+python3 scripts/marathon_plots_v3.py
+```
+
+### 1. Route repair (DONE properly)
+- v1 route was 36.4 km (vs 42.195 km) => it cut corners; "no shortcuts" was NOT
+  justified. Replaced with the OFFICIAL NYRR My-Maps KML `Course (BLUE)`:
+  **42.372 km, 210 vertices** (0.42% of official). Saved
+  `marathon_route_official.geojson`. Validated beyond max-segment (length within
+  2%, median spacing 34.6 m, the 11 long segments are bridges, 5-borough envelope).
+
+### 2. Road-status labels corrected
+- No link called "confirmed open". Race deck = inferred closed (Verrazzano, all
+  dead). 14 adjacent highways (GOW/BQE/FDR/TBB) = `status_UNKNOWN`. No official
+  closure schedule obtained -> closure UNKNOWN for all non-deck links.
+
+### 3. Event supplied as prediction-time input (NOT training)
+- `marathon_event_record.json`: event_type `Athletic Race / Tour` (documented NYC
+  permitted-events category, not chosen by accuracy); runner-on-course hours
+  08:00-17:00 kept distinct from segment closure times; official geometry source.
+
+### 4. Frozen CBMA compatibility (KEY RESULT)
+- Event maps to the schema and **spatially matches 20 links within the FROZEN
+  150 m rule** (real match). Category exists in training profiles BUT its type
+  cell has only **4 distinct event groups < min_support 5** => every matched road
+  falls back to **adjustment 0, reason R3 (no supported learned adjustment)**.
+  Distinguished from R1 (no record) and R2 (no match). Radius NOT widened,
+  min_support NOT lowered, training untouched. Window feature = membership only
+  (no setup/duration sub-windows invented).
+
+### 5. Evaluation (restricted window)
+- 8 roads by geography+coverage; 831 forecasts; targets <= Nov-1 14:45 local.
+- All rows `event_aware_zero_fallback(R3)` => CBMA == normal: overall MAE 9.17 /
+  RMSE 11.94; by horizon 8.93 / 9.13 / 9.50 MAE. Per-road MAE 2.94..17.40.
+- Plots break lines across missing bins. Deviations NOT attributed to marathon.
+
+### FINAL ANSWER
+Did the model use marathon info? YES (matched 20 links). Which roads got
+adjustments? NONE (all R3 zero). Did adjustments improve predictions? No change
+(CBMA==normal); the frozen model has no supported learned adjustment for the
+marathon category. Blocker = missing learned event support (R3), not geometry /
+coverage / spatial matching.
+
+### Artifacts (outputs/cbma/marathon_feasibility/, v3 alongside v1/v2)
+marathon_route_official.geojson, route_validation_v3.json, candidate_links_v3.csv,
+coverage_summary_v3.json, marathon_event_record.json, cbma_compatibility_audit.json,
+marathon_case_study_v3.json, marathon_predictions_v3.csv.gz, marathon_metrics_v3.csv,
+overview_map_v3.png, marathon_road_forecasts_v3.png.
+
+### Exact next steps
+1. To get a nonzero marathon adjustment WITHOUT breaking the frozen experiment:
+   needs more training events of category `Athletic Race / Tour` near monitored
+   roads (raise its distinct-group support >=5), or a documented model revision.
+2. Obtain official 2026 DOT closure schedule to replace UNKNOWN statuses.
+3. Full race-day + evening DOT export (through Nov-2 00:00) + matched Sundays
+   before any effect claim.
+
+---
+
+## SESSION 5 UPDATE — marathon route CORRECTED + retrospective case study
+
+Corrected the v1 marathon feasibility (which wrongly claimed the course was
+unchanged since 1976) and ran a restricted retrospective CBMA case study.
+Full writeup: `MARATHON_CASE_STUDY.md`. v1 outputs preserved; not committed.
+
+### Correction
+- Authoritative source fetched: https://prod.nyrr.org/tcsnycmarathon/the-course.
+  The 2026 course has a **Bronx change** (first change in 15 years): after Willis
+  Ave Bridge -> L E135 St -> R Alexander Ave -> L E141 St -> L Third Ave ->
+  R E138 St -> Madison Ave Bridge. Official PDF map URL recorded. Route rebuilt
+  as a denser MANUAL approximation (33 vertices), VALIDATED: 36.4 km, no
+  straight-line shortcuts (max seg 3.2 km), start/finish placed correctly.
+  Whole route re-checked, not just the Bronx.
+
+### New scripts (untracked)
+- `scripts/marathon_feasibility_v2.py` — corrected route + coverage reassessment.
+- `scripts/marathon_case_study.py` — frozen normal/CBMA forecasts, restricted window.
+- `scripts/marathon_plots.py` — corrected map + per-road actual/normal/CBMA plots.
+
+### Commands run
+```sh
+python3 scripts/marathon_feasibility_v2.py
+python3 scripts/marathon_case_study.py
+python3 scripts/marathon_plots.py
+```
+
+### Coverage recheck (actual)
+- Race-deck monitored links = 2 Verrazzano (VNB), both DEAD all-zero (0 valid).
+- The ≤50 m "on-route" links are grade-separated highways (GOW/BQE/FDR), marked
+  status-uncertain (grade separation NOT assumed open; no official closure polygon).
+- Nov-1 data ends ~14:56 local => only targets <=14:45 evaluable (morning-early
+  afternoon). Missing period to obtain: 2026-11-01 15:00 -> 2026-11-02 00:00 local.
+- 9 candidates pass geography+coverage (>=20 Nov-1 valid bins, usable>=50%,
+  recovered geometry): Gowanus/BQE/FDR Brooklyn+Manhattan. QMT excluded (sparse).
+
+### Case study (actual)
+- Frozen model predates Nov 1 (train boundary 2026-06-13); reused, not refit.
+- **Event match NONE** (no 2026-11-01 marathon geometry in frozen event data;
+  150 m rule unchanged) -> CBMA adjustment 0 -> **CBMA == normal**. Reported, not
+  hidden; radius not changed, no adjustment invented.
+- 964 forecasts (30/60/120 min). Overall MAE 10.42 / RMSE 13.76 mph (normal=cbma).
+  By horizon: 30->10.07, 60->10.34, 120->10.93 MAE. Per-road MAE 2.94..18.25.
+- Suggestive (NOT causal): some Brooklyn/Manhattan highways show large negative
+  deviations during race hours; cannot be attributed to the marathon with one
+  partial day and no race-day baseline. Nearby OPEN highways, not the race deck.
+
+### GO/NO-GO
+GO (restricted): nearby OPEN-highway speeds, covered morning-early-afternoon only.
+NOT a closed-route/closure test (deck unmonitored) and NOT a full-day study.
+
+### Artifacts (outputs/cbma/marathon_feasibility/, v2 alongside preserved v1)
+coverage_summary_v2.json, candidate_links_v2.csv, marathon_sources.json (updated
+in v1 dir), marathon_case_study.json, marathon_predictions.csv.gz,
+marathon_metrics_by_road_horizon.csv, overview_map_v2.png, marathon_road_forecasts.png.
+
+### Exact next steps
+1. Obtain official 2026 NYC DOT marathon closure schedule (segments+times) to
+   firmly classify closed vs open links.
+2. Obtain full race-day + evening DOT export (through Nov-2 00:00 local) and
+   matched comparison Sundays before any effect claim.
+3. Marathon is not in the frozen event data; to CBMA-adjust it, it must be added
+   as an event with geometry on/near a monitored road (none currently qualify).
+
+---
+
 ## SESSION 4 UPDATE — Halloween Parade retrospective case study
 
 Ran a backtest of the frozen CBMA baseline on the NYC Halloween Parade with the

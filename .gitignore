@@ -26,6 +26,14 @@
 !/outputs/cbma/halloween/metrics_by_road.csv
 /outputs/cbma/halloween/raw_daily/
 
+# Tree models (XGBoost) + marathon experiments: exclude the large reproducible
+# prediction table (regenerate via scripts/xgb_matched.py); keep fitted model
+# JSONs, small metrics/summary CSVs, plots and reports.
+/outputs/tree_models_xgb/results/predictions.parquet
+!/outputs/tree_models_xgb/**/*.csv
+!/outputs/cbma/marathon_feasibility/**/*.csv
+!/outputs/cbma/marathon_analogue/**/*.csv
+
 # Python and local environment files.
 .pycache/
 __pycache__/
