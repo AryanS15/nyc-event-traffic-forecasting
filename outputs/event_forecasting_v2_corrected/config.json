@@ -1,0 +1,51 @@
+{
+  "experiment": "catboost_v2_corrected (geometry-only 2025-marathon-route correction)",
+  "radius_m": 1500,
+  "rule_source": "event_forecasting/config.json (1.5 km, not 150 m CBMA)",
+  "route_2025_source": "outputs/cbma/marathon_analogue/route_2025.geojson",
+  "window_local": [
+    "2025-11-02T08:00",
+    "2025-11-02T18:00"
+  ],
+  "padding_hours": 2,
+  "window_rows_matched": 3155,
+  "rows_set_to_race": 2320,
+  "train_examples_with_race": 2320,
+  "race_roads": [
+    "4456450",
+    "4456452",
+    "4456476",
+    "4456479",
+    "4456481",
+    "4616192",
+    "4616206",
+    "4616220",
+    "4616226",
+    "4616229",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332",
+    "4616340"
+  ],
+  "n_race_roads": 17,
+  "seed": 42,
+  "horizons": [
+    30,
+    60,
+    120
+  ],
+  "tuning_depths": [
+    4,
+    6
+  ],
+  "iterations": 350,
+  "reused_sample_rows": "same model_training_rows.csv / model_validation_rows.csv as original",
+  "notes": [
+    "2026 marathon absent from data (after 2026-09-30) -> cannot leak into train/val.",
+    "nearest-venue-supplies-features rule preserved; viewing-permit provenance kept.",
+    "geometry-only correction; no new feature families; no tuning on test or 2026."
+  ]
+}

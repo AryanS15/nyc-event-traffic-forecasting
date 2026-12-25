@@ -1,0 +1,22 @@
+horizon,model,n_forecasts,n_roads,mae_mph,rmse_mph,pct_vs_normal_mae,event_minus_noevent_mae,note
+30,normal_speed,300,8,9.5037,13.0045,0.0,,
+30,cbma,300,8,,,,,"not available: CBMA baseline exists only on the general test set (ends 2026-10-01), not on 2026-11-01"
+30,historical_analogue,300,8,8.2914,11.7921,12.76,,
+30,catboost_no_event,300,8,5.2835,7.4037,44.41,,
+30,catboost_event,300,8,5.5601,7.5996,41.5,0.2767,
+30,xgboost_no_event,300,8,6.0946,8.4352,35.87,,
+30,xgboost_event,300,8,6.5871,8.9609,30.69,0.4925,
+60,normal_speed,284,8,9.7164,13.2047,0.0,,
+60,cbma,284,8,,,,,"not available: CBMA baseline exists only on the general test set (ends 2026-10-01), not on 2026-11-01"
+60,historical_analogue,284,8,8.3877,12.0414,13.67,,
+60,catboost_no_event,284,8,6.1116,8.2913,37.1,,
+60,catboost_event,284,8,6.3274,8.4568,34.88,0.2158,
+60,xgboost_no_event,284,8,6.6565,9.0111,31.49,,
+60,xgboost_event,284,8,7.032,9.4157,27.63,0.3755,
+120,normal_speed,255,8,9.789,12.9636,0.0,,
+120,cbma,255,8,,,,,"not available: CBMA baseline exists only on the general test set (ends 2026-10-01), not on 2026-11-01"
+120,historical_analogue,255,8,8.216,11.8177,16.07,,
+120,catboost_no_event,255,8,7.2882,9.5825,25.55,,
+120,catboost_event,255,8,7.5676,9.816,22.69,0.2794,
+120,xgboost_no_event,255,8,7.4979,10.015,23.4,,
+120,xgboost_event,255,8,7.5691,10.0857,22.68,0.0711,

@@ -1,0 +1,11 @@
+{
+  "statistic": "median duration diff_pct, course-exposed pairs, race window",
+  "cluster_unit": "marathon year/day",
+  "n_clusters": 15,
+  "point": -5.83,
+  "ci95": [
+    -7.31,
+    -4.23
+  ],
+  "note": "Bootstrap over marathon DAYS (clusters), not trips."
+}

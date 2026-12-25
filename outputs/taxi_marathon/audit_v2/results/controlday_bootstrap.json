@@ -1,0 +1,12 @@
+{
+  "statistic": "course-exposed race-window median duration diff %, equal-year",
+  "design": "resample YEARS, then resample CONTROL DAYS within each year; rebuild each pair baseline from the resampled control days",
+  "n_years": 15,
+  "point_equal_year": -5.89,
+  "ci95": [
+    -7.69,
+    -4.3
+  ],
+  "captures": "between-year variation AND control-day choice (shared days reused across pairs)",
+  "cannot_capture": "single marathon day/yr (no race-day replication); weather/holiday confounders; zone-sharing dependence not fully modelled"
+}

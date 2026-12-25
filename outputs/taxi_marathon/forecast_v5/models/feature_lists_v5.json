@@ -1,0 +1,59 @@
+{
+  "A_noevent": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "month",
+    "day_of_month",
+    "is_first_sun_nov",
+    "ref_dur",
+    "ref_n"
+  ],
+  "B_flag": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "month",
+    "day_of_month",
+    "is_first_sun_nov",
+    "ref_dur",
+    "ref_n",
+    "is_marathon"
+  ],
+  "C_flag_course": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "month",
+    "day_of_month",
+    "is_first_sun_nov",
+    "ref_dur",
+    "ref_n",
+    "is_marathon",
+    "pu_exp",
+    "do_exp",
+    "pu_on_course",
+    "do_on_course",
+    "course_pair",
+    "min_course_rank",
+    "min_dist_course_m",
+    "mar_course"
+  ],
+  "cats": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "pu_exp",
+    "do_exp"
+  ],
+  "seed": 42,
+  "note": "A has NO is_marathon/course; B adds flag; C adds course+interaction. Shared reference has no marathon adjustment."
+}

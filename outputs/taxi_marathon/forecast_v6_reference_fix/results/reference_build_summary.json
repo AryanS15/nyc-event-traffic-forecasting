@@ -1,0 +1,22 @@
+{
+  "n_rows": 185823,
+  "supported": 183772,
+  "unsupported": 2051,
+  "ref_src_counts": {
+    "pair_prior": 182326,
+    "unsupported": 2051,
+    "boro_prior": 1423,
+    "window_prior": 23
+  },
+  "unsupported_by_split": {
+    "train": 2051
+  },
+  "supported_by_split": {
+    "eval": 21512,
+    "train": 141566,
+    "val": 20694
+  },
+  "eval_marathon_supported": 2508,
+  "eval_marathon_total": 2508,
+  "note": "Every reference level uses ONLY cells with date < issue. No target self-contribution, no post-issue/future/val/eval contribution. Unsupported rows (no eligible prior history) excluded from fitting."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "min_trips": 20,
+    "marathon_dur": 14.88,
+    "comp_dur_med": 4.66,
+    "comp_days": 3,
+    "diff_min": 10.22,
+    "diff_pct": 219.5
+  },
+  {
+    "min_trips": 30,
+    "marathon_dur": 14.88,
+    "comp_dur_med": 4.66,
+    "comp_days": 3,
+    "diff_min": 10.22,
+    "diff_pct": 219.5
+  }
+]

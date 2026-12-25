@@ -1,0 +1,210 @@
+{
+  "experiment": "forecast_v4 zone-to-zone Marathon duration (leakage-safe)",
+  "inputs": [
+    {
+      "role": "sundays_2009-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2009-11.parquet",
+      "sha256_16": "147f941ac716f312"
+    },
+    {
+      "role": "sundays_oct_2009-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2009-10.parquet",
+      "sha256_16": "d7f0e210e5093673"
+    },
+    {
+      "role": "sundays_2010-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2010-11.parquet",
+      "sha256_16": "f75693cd03c0f3f3"
+    },
+    {
+      "role": "sundays_oct_2010-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2010-10.parquet",
+      "sha256_16": "ba456f95fa4e3e59"
+    },
+    {
+      "role": "sundays_2011-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2011-11.parquet",
+      "sha256_16": "7fedcd86c37f3595"
+    },
+    {
+      "role": "sundays_oct_2011-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2011-10.parquet",
+      "sha256_16": "1b3328fcf039cae3"
+    },
+    {
+      "role": "sundays_2012-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2012-11.parquet",
+      "sha256_16": "e380d4867521323f"
+    },
+    {
+      "role": "sundays_oct_2012-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2012-10.parquet",
+      "sha256_16": "d34d5ba4a592259c"
+    },
+    {
+      "role": "sundays_2013-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2013-11.parquet",
+      "sha256_16": "fe71c57349dfac46"
+    },
+    {
+      "role": "sundays_oct_2013-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2013-10.parquet",
+      "sha256_16": "8531166db6eccda2"
+    },
+    {
+      "role": "sundays_2014-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2014-11.parquet",
+      "sha256_16": "c7384f54b136ec69"
+    },
+    {
+      "role": "sundays_oct_2014-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2014-10.parquet",
+      "sha256_16": "69dcfaa5e609134c"
+    },
+    {
+      "role": "sundays_2015-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2015-11.parquet",
+      "sha256_16": "993576c0b6fa6e7d"
+    },
+    {
+      "role": "sundays_oct_2015-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2015-10.parquet",
+      "sha256_16": "cd8e1e8957aff7f4"
+    },
+    {
+      "role": "sundays_2016-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2016-11.parquet",
+      "sha256_16": "1739011347cd2656"
+    },
+    {
+      "role": "sundays_oct_2016-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2016-10.parquet",
+      "sha256_16": "4716eaf5383de05e"
+    },
+    {
+      "role": "sundays_2017-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2017-11.parquet",
+      "sha256_16": "8ec76d808a81091c"
+    },
+    {
+      "role": "sundays_oct_2017-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2017-10.parquet",
+      "sha256_16": "18078d143ddd664a"
+    },
+    {
+      "role": "sundays_2018-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2018-11.parquet",
+      "sha256_16": "c38bfe27e01c4ca7"
+    },
+    {
+      "role": "sundays_oct_2018-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2018-10.parquet",
+      "sha256_16": "73a7e726fed08901"
+    },
+    {
+      "role": "sundays_2019-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2019-11.parquet",
+      "sha256_16": "614b88a04b201a6b"
+    },
+    {
+      "role": "sundays_oct_2019-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2019-10.parquet",
+      "sha256_16": "ecd24c9400d06c4d"
+    },
+    {
+      "role": "sundays_2020-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2020-11.parquet",
+      "sha256_16": "624aa69e0526587f"
+    },
+    {
+      "role": "sundays_oct_2020-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2020-10.parquet",
+      "sha256_16": "828211f65be4b94e"
+    },
+    {
+      "role": "sundays_2021-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2021-11.parquet",
+      "sha256_16": "4668857720b11157"
+    },
+    {
+      "role": "sundays_oct_2021-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2021-10.parquet",
+      "sha256_16": "17ae30c3537f88b0"
+    },
+    {
+      "role": "sundays_2022-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2022-11.parquet",
+      "sha256_16": "96f89216fe604095"
+    },
+    {
+      "role": "sundays_oct_2022-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2022-10.parquet",
+      "sha256_16": "c5478b8c27dc3432"
+    },
+    {
+      "role": "sundays_2023-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2023-11.parquet",
+      "sha256_16": "03cbd9f7379c9d99"
+    },
+    {
+      "role": "sundays_oct_2023-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2023-10.parquet",
+      "sha256_16": "645ce24bbe0b59ea"
+    },
+    {
+      "role": "sundays_2024-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2024-11.parquet",
+      "sha256_16": "d3639e091d39d8ec"
+    },
+    {
+      "role": "sundays_oct_2024-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2024-10.parquet",
+      "sha256_16": "cf68d4ef4001927c"
+    },
+    {
+      "role": "sundays_2025-11.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/sundays_2025-11.parquet",
+      "sha256_16": "1a02160bd485ac64"
+    },
+    {
+      "role": "sundays_oct_2025-10.parquet",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/october_controls_v3/results/sundays_oct_2025-10.parquet",
+      "sha256_16": "28ebaafe6a397855"
+    },
+    {
+      "role": "zone_exposure",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/taxi_marathon/results/zone_exposure.csv",
+      "sha256_16": "1d9d3636fc235860"
+    },
+    {
+      "role": "taxi_zone_lookup",
+      "path": "/Users/aryansharma/Downloads/taxi_zone_lookup.csv",
+      "sha256_16": "1a99e105092230f8"
+    }
+  ],
+  "saved_artifacts": {
+    "models": [
+      "feature_lists.json",
+      "frozen_cat_event.cbm",
+      "frozen_cat_noevent.cbm",
+      "frozen_xgb_event.json",
+      "frozen_xgb_noevent.json",
+      "operational_cat_event.cbm",
+      "operational_cat_noevent.cbm",
+      "operational_xgb_event.json",
+      "operational_xgb_noevent.json",
+      "selection_frozen.json",
+      "selection_operational.json"
+    ],
+    "predictions": [
+      "predictions_frozen.parquet",
+      "predictions_operational.parquet"
+    ],
+    "metrics": [
+      "metrics_overall.csv",
+      "metrics_per_year.csv",
+      "metrics_strata.csv"
+    ]
+  },
+  "note": "Harmonized Sunday extracts reused read-only; raw TLC files untouched."
+}

@@ -1,0 +1,8 @@
+{
+  "reference_construction": "v4 operational = all-October median (leaky for ordinary rows); v5 rolling = strictly-prior Sundays only. CHANGED.",
+  "event_feature_definition": "v4 \"no-event\" INCLUDED is_marathon; v5 A excludes it, B adds flag, C adds course. CHANGED.",
+  "added_ordinary_november": "v5 added ordinary November Sundays as non-marathon rows. ADDED.",
+  "sample_eligibility": "both require target-day n>=30; v5 has MORE rows (Nov ordinary). CHANGED.",
+  "hyperparameters": "same grid depth{4,6}, 400 iters, MAE loss, seed 42, early stop 40. SAME.",
+  "attribution_note": "The v4->v5 headline change (v4 cat-noevent 1.422 vs v5 A 1.478 on identical eval keys) CANNOT be attributed solely to the leakage fix: the reference, the feature set (is_marathon moved out of A), AND the training data (ordinary-Nov rows) all changed together. The saved common-key comparison matches EVAL targets but NOT training inputs, so it does not isolate any single cause. Reported as unresolved attribution; no new ablation run (per instructions)."
+}

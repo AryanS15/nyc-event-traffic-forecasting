@@ -1,3 +1,12 @@
+> **SUPERSEDED (final audit, session 12).** The marathon `event`-variant
+> numbers in this file were produced with three defects in
+> `scripts/tree_marathon_case.py`: the in_window year-1900 datetime bug (the
+> marathon was never encoded), a wrong no-event sentinel (`''`/`9e9` vs
+> train.py `'none'`/`2000`), and duration in hours instead of minutes; plus 8
+> DST-crossing rows (839 vs 831). `no_event`, `normal`, and analogue numbers
+> here remain valid. For definitive, corrected results see
+> `outputs/final_results_audit/FINAL_RESULTS.md`.
+
 # 2026 NYC Marathon — corrected feasibility + retrospective case study
 
 > **v3 UPDATE (current).** Replaced the manual 36.4 km route with the OFFICIAL

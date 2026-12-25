@@ -1,0 +1,49 @@
+{
+  "rule": "reference = median of same-group cells with date < issue (pre-issue only)",
+  "checks_by_split": {
+    "train": {
+      "checked": 19485,
+      "self_contrib": 0,
+      "post_issue": 0,
+      "train_pulls_valeval": 0
+    },
+    "val": {
+      "checked": 19985,
+      "self_contrib": 0,
+      "post_issue": 0,
+      "train_pulls_valeval": 0
+    },
+    "eval": {
+      "checked": 21509,
+      "self_contrib": 0,
+      "post_issue": 0,
+      "train_pulls_valeval": 0
+    }
+  },
+  "unsupported_rows": 2051,
+  "unsupported_by_split": {
+    "train": 2051
+  },
+  "ref_src_by_split": {
+    "train": {
+      "pair_prior": 140138,
+      "unsupported": 2051,
+      "boro_prior": 1405,
+      "window_prior": 23
+    },
+    "val": {
+      "pair_prior": 20679,
+      "boro_prior": 15
+    },
+    "eval": {
+      "pair_prior": 21509,
+      "boro_prior": 3
+    }
+  },
+  "target_derived_features_remaining": {
+    "ref_dur": "prior-cell median of PAST days only (no self/future) -> safe",
+    "ref_n": "prior-cell median trip count (past only) -> safe",
+    "note": "No target-derived category/zone summary uses the row own/future target."
+  },
+  "conclusion": "zero self-contribution, zero post-issue contribution, and no train row pulls a val/eval cell (val/eval years are later than train and only pre-issue cells contribute)."
+}

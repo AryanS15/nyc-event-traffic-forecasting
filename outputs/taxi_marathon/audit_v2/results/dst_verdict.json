@@ -1,0 +1,8 @@
+{
+  "dst_contamination_daytime": {
+    "total_ambiguous_in_daytime": 0,
+    "total_span_in_daytime": 0,
+    "conclusion": "Zero ambiguous or clock-span trips fall in 07:00-16:xx; DST cannot contaminate the retained daytime comparison windows."
+  },
+  "note_span": "Trips spanning the 02:00 fall-back have naive elapsed overstated ~60 min; they are pre-dawn and excluded from daytime windows. We do NOT impute their true elapsed time."
+}

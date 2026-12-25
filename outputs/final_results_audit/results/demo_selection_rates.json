@@ -1,0 +1,16 @@
+{
+  "n_eligible": 631,
+  "event_beats_no_event_overall": 0.6434,
+  "event_beats_no_event_by_horizon": {
+    "30": 0.5755,
+    "60": 0.684,
+    "120": 0.6715
+  },
+  "n_by_horizon": {
+    "30": 212,
+    "60": 212,
+    "120": 207
+  },
+  "n_slowdown_event_closer": 65,
+  "n_preferred_stable": 22
+}

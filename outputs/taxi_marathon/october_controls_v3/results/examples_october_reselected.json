@@ -1,0 +1,66 @@
+{
+  "rule": "2025, race window, OCTOBER pre-race controls, marathon_n>=100 & ctrl_days>=3, baseline>=2 min; rank by dur_diff_pct; p90/p50/p10.",
+  "n_candidates": 46,
+  "examples": [
+    {
+      "selection": "increase_p90",
+      "pu": 141,
+      "pu_name": "Lenox Hill West",
+      "do": 141,
+      "do_name": "Lenox Hill West",
+      "course_pair": true,
+      "marathon_n": 141,
+      "control_days": 4,
+      "marathon_dur_min": 3.93,
+      "control_dur_min": 3.33,
+      "control_dur_range": [
+        2.92,
+        3.95
+      ],
+      "diff_min": 0.6,
+      "diff_pct": 18.0,
+      "marathon_dist_mi": 0.57,
+      "control_dist_mi": 0.6
+    },
+    {
+      "selection": "small_change_p50",
+      "pu": 239,
+      "pu_name": "Upper West Side South",
+      "do": 239,
+      "do_name": "Upper West Side South",
+      "course_pair": true,
+      "marathon_n": 105,
+      "control_days": 4,
+      "marathon_dur_min": 4.0,
+      "control_dur_min": 4.03,
+      "control_dur_range": [
+        3.81,
+        4.08
+      ],
+      "diff_min": -0.03,
+      "diff_pct": -0.6,
+      "marathon_dist_mi": 0.48,
+      "control_dist_mi": 0.5
+    },
+    {
+      "selection": "decrease_p10",
+      "pu": 170,
+      "pu_name": "Murray Hill",
+      "do": 237,
+      "do_name": "Upper East Side South",
+      "course_pair": true,
+      "marathon_n": 119,
+      "control_days": 4,
+      "marathon_dur_min": 8.92,
+      "control_dur_min": 10.31,
+      "control_dur_range": [
+        10.17,
+        12.0
+      ],
+      "diff_min": -1.4,
+      "diff_pct": -13.5,
+      "marathon_dist_mi": 1.53,
+      "control_dist_mi": 1.64
+    }
+  ]
+}

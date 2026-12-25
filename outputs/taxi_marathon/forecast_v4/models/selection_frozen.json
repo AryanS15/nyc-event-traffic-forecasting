@@ -1,0 +1,18 @@
+{
+  "cat_noevent": {
+    "depth": 6,
+    "val_mae": 1.8619317451089041
+  },
+  "cat_event": {
+    "depth": 6,
+    "val_mae": 1.8635588627981676
+  },
+  "xgb_noevent": {
+    "depth": 4,
+    "val_mae": 2.092782671788079
+  },
+  "xgb_event": {
+    "depth": 4,
+    "val_mae": 2.092782671788079
+  }
+}

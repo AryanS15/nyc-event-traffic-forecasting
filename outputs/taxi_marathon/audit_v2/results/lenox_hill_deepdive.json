@@ -1,0 +1,128 @@
+{
+  "pair": "Lenox Hill West (141) -> Lenox Hill East (140)",
+  "original_example_year": 2023,
+  "findings_text_year_label": "2025 (ERROR \u2014 actual year is 2023)",
+  "window": "race_window 07:00-16:59",
+  "direction": "West->East (crosstown)",
+  "both_on_course": true,
+  "per_day_2023": {
+    "marathon": [
+      {
+        "pickup_date": "2023-11-05",
+        "n": 113,
+        "dur_med": 14.88,
+        "dur_mean": 15.15,
+        "dist_med": 1.7,
+        "dist_p90": 2.2
+      }
+    ],
+    "nov_control": [
+      {
+        "pickup_date": "2023-11-12",
+        "n": 50,
+        "dur_med": 4.66,
+        "dur_mean": 4.91,
+        "dist_med": 0.71,
+        "dist_p90": 1.06
+      },
+      {
+        "pickup_date": "2023-11-19",
+        "n": 49,
+        "dur_med": 3.83,
+        "dur_mean": 4.83,
+        "dist_med": 0.56,
+        "dist_p90": 1.02
+      },
+      {
+        "pickup_date": "2023-11-26",
+        "n": 43,
+        "dur_med": 4.83,
+        "dur_mean": 5.22,
+        "dist_med": 0.72,
+        "dist_p90": 1.15
+      }
+    ]
+  },
+  "per_day_2025": {
+    "marathon": [
+      {
+        "pickup_date": "2025-11-02",
+        "n": 37,
+        "dur_med": 12.5,
+        "dur_mean": 13.16,
+        "dist_med": 1.74,
+        "dist_p90": 2.19
+      }
+    ],
+    "nov_control": [
+      {
+        "pickup_date": "2025-11-09",
+        "n": 59,
+        "dur_med": 4.42,
+        "dur_mean": 4.53,
+        "dist_med": 0.6,
+        "dist_p90": 0.95
+      },
+      {
+        "pickup_date": "2025-11-16",
+        "n": 39,
+        "dur_med": 4.7,
+        "dur_mean": 5.44,
+        "dist_med": 0.7,
+        "dist_p90": 1.16
+      },
+      {
+        "pickup_date": "2025-11-23",
+        "n": 45,
+        "dur_med": 4.1,
+        "dur_mean": 4.22,
+        "dist_med": 0.61,
+        "dist_p90": 1.15
+      },
+      {
+        "pickup_date": "2025-11-30",
+        "n": 54,
+        "dur_med": 4.37,
+        "dur_mean": 5.29,
+        "dist_med": 0.77,
+        "dist_p90": 1.01
+      }
+    ],
+    "oct_control": [
+      {
+        "pickup_date": "2025-10-05",
+        "n": 43,
+        "dur_med": 4.45,
+        "dur_mean": 4.82,
+        "dist_med": 0.67,
+        "dist_p90": 1.12
+      },
+      {
+        "pickup_date": "2025-10-12",
+        "n": 44,
+        "dur_med": 4.34,
+        "dur_mean": 4.54,
+        "dist_med": 0.62,
+        "dist_p90": 1.1
+      },
+      {
+        "pickup_date": "2025-10-19",
+        "n": 51,
+        "dur_med": 4.87,
+        "dur_mean": 5.5,
+        "dist_med": 0.7,
+        "dist_p90": 1.1
+      },
+      {
+        "pickup_date": "2025-10-26",
+        "n": 51,
+        "dur_med": 4.9,
+        "dur_mean": 5.67,
+        "dist_med": 0.8,
+        "dist_p90": 1.09
+      }
+    ]
+  },
+  "control_days_are_post_race": true,
+  "selection_caveat": "The original FINDINGS picked this pair as the MAX-% course-exposed slowdown among 2023-2025 \u2014 an outcome-dependent selection. It is illustrative, not typical."
+}

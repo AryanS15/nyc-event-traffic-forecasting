@@ -1,0 +1,254 @@
+{
+  "route_source": "route_2026_verified.geojson (official NYRR KML, official_v3, 42.37 km)",
+  "approximation_note": "Only the 2026 course geometry is available; applied to all years as an approximation. Zone-level exposure only. A zone pair being exposed does NOT imply the taxi used the course.",
+  "buffers_m": [
+    0,
+    400,
+    800,
+    1600
+  ],
+  "n_zones": 263,
+  "n_on_course": 26,
+  "n_within_400m": 18,
+  "n_within_800m": 12,
+  "n_within_1600m": 31,
+  "on_course_zones": [
+    {
+      "LocationID": 263,
+      "zone": "Yorkville West",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 42,
+      "zone": "Central Harlem North",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 43,
+      "zone": "Central Park",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 255,
+      "zone": "Williamsburg (North Side)",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 202,
+      "zone": "Roosevelt Island",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 49,
+      "zone": "Clinton Hill",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 193,
+      "zone": "Queensbridge/Ravenswood",
+      "borough": "Queens"
+    },
+    {
+      "LocationID": 181,
+      "zone": "Park Slope",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 217,
+      "zone": "South Williamsburg",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 168,
+      "zone": "Mott Haven/Port Morris",
+      "borough": "Bronx"
+    },
+    {
+      "LocationID": 25,
+      "zone": "Boerum Hill",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 41,
+      "zone": "Central Harlem",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 75,
+      "zone": "East Harlem South",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 17,
+      "zone": "Bedford",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 146,
+      "zone": "Long Island City/Queens Plaza",
+      "borough": "Queens"
+    },
+    {
+      "LocationID": 74,
+      "zone": "East Harlem North",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 14,
+      "zone": "Bay Ridge",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 112,
+      "zone": "Greenpoint",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 97,
+      "zone": "Fort Greene",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 247,
+      "zone": "West Concourse",
+      "borough": "Bronx"
+    },
+    {
+      "LocationID": 6,
+      "zone": "Arrochar/Fort Wadsworth",
+      "borough": "Staten Island"
+    },
+    {
+      "LocationID": 140,
+      "zone": "Lenox Hill East",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 145,
+      "zone": "Long Island City/Hunters Point",
+      "borough": "Queens"
+    },
+    {
+      "LocationID": 141,
+      "zone": "Lenox Hill West",
+      "borough": "Manhattan"
+    },
+    {
+      "LocationID": 256,
+      "zone": "Williamsburg (South Side)",
+      "borough": "Brooklyn"
+    },
+    {
+      "LocationID": 228,
+      "zone": "Sunset Park West",
+      "borough": "Brooklyn"
+    }
+  ],
+  "nearest_15": [
+    {
+      "LocationID": 263,
+      "zone": "Yorkville West",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 42,
+      "zone": "Central Harlem North",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 43,
+      "zone": "Central Park",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 255,
+      "zone": "Williamsburg (North Side)",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 202,
+      "zone": "Roosevelt Island",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 49,
+      "zone": "Clinton Hill",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 193,
+      "zone": "Queensbridge/Ravenswood",
+      "borough": "Queens",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 181,
+      "zone": "Park Slope",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 217,
+      "zone": "South Williamsburg",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 168,
+      "zone": "Mott Haven/Port Morris",
+      "borough": "Bronx",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 25,
+      "zone": "Boerum Hill",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 41,
+      "zone": "Central Harlem",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 75,
+      "zone": "East Harlem South",
+      "borough": "Manhattan",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 17,
+      "zone": "Bedford",
+      "borough": "Brooklyn",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    },
+    {
+      "LocationID": 146,
+      "zone": "Long Island City/Queens Plaza",
+      "borough": "Queens",
+      "dist_to_course_m": 0.0,
+      "exposure": "on_course"
+    }
+  ]
+}

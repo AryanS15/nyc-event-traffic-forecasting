@@ -1,0 +1,351 @@
+[
+  {
+    "year": 2009,
+    "month": 10,
+    "file": "yellow_tripdata_2009-10.parquet",
+    "present": true,
+    "bytes": 527529176,
+    "sha256": "b9fc7e48c04c0fccf16677f06104290598fe3503d3427764bce470f77b36fdf6",
+    "schema_family": "coords2009",
+    "rows": 15604551,
+    "parsed": 15604551,
+    "min_pickup": "2009-10-01 00:00:00",
+    "max_pickup": "2009-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2009-10-04": 436158,
+      "2009-10-11": 463646,
+      "2009-10-18": 472394,
+      "2009-10-25": 447544
+    }
+  },
+  {
+    "year": 2010,
+    "month": 10,
+    "file": "yellow_tripdata_2010-10.parquet",
+    "present": true,
+    "bytes": 474631312,
+    "sha256": "da408e48d0ca60f1ec54b90cda30f348e889eeecf2e356d89df5671ad6b9cfec",
+    "schema_family": "coords2010",
+    "rows": 14199607,
+    "parsed": 14199607,
+    "min_pickup": "2010-10-01 00:00:00",
+    "max_pickup": "2010-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2010-10-03": 210638,
+      "2010-10-10": 450096,
+      "2010-10-17": 458957,
+      "2010-10-24": 449067,
+      "2010-10-31": 476203
+    }
+  },
+  {
+    "year": 2011,
+    "month": 10,
+    "file": "yellow_tripdata_2011-10.parquet",
+    "present": true,
+    "bytes": 196273077,
+    "sha256": "b73e20bea2b2e1b250ef8cf4de09a4fa478c3131486f05aecb37aaeedeef2485",
+    "schema_family": "zoneid",
+    "rows": 15697804,
+    "parsed": 15697804,
+    "min_pickup": "2011-10-01 00:00:00",
+    "max_pickup": "2011-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2011-10-02": 456650,
+      "2011-10-09": 472749,
+      "2011-10-16": 486136,
+      "2011-10-23": 476839,
+      "2011-10-30": 487256
+    }
+  },
+  {
+    "year": 2012,
+    "month": 10,
+    "file": "yellow_tripdata_2012-10.parquet",
+    "present": true,
+    "bytes": 181506517,
+    "sha256": "7165d31bad1ffd061719fe1509e0f2d0b03bcf5a9d9d739188540e0410566a1c",
+    "schema_family": "zoneid",
+    "rows": 14522315,
+    "parsed": 14522315,
+    "min_pickup": "2012-10-01 00:00:00",
+    "max_pickup": "2012-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2012-10-07": 475409,
+      "2012-10-14": 462850,
+      "2012-10-21": 472616,
+      "2012-10-28": 430478
+    },
+    "note": "Hurricane Sandy (race cancelled)"
+  },
+  {
+    "year": 2013,
+    "month": 10,
+    "file": "yellow_tripdata_2013-10.parquet",
+    "present": true,
+    "bytes": 188241576,
+    "sha256": "51889dba019a85de8ff9feb048c13cfb927d63ed7b956a9584f5d333611d0383",
+    "schema_family": "zoneid",
+    "rows": 15004556,
+    "parsed": 15004556,
+    "min_pickup": "2013-10-01 00:00:00",
+    "max_pickup": "2013-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2013-10-06": 457691,
+      "2013-10-13": 462766,
+      "2013-10-20": 473864,
+      "2013-10-27": 468421
+    }
+  },
+  {
+    "year": 2014,
+    "month": 10,
+    "file": "yellow_tripdata_2014-10.parquet",
+    "present": true,
+    "bytes": 195654699,
+    "sha256": "b60555a787a578a2cc16202621a502e1accb53a1060f6b85ad9496245c0c8038",
+    "schema_family": "zoneid",
+    "rows": 14317774,
+    "parsed": 14317774,
+    "min_pickup": "2014-10-01 00:00:00",
+    "max_pickup": "2014-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2014-10-05": 418569,
+      "2014-10-12": 440311,
+      "2014-10-19": 465503,
+      "2014-10-26": 444680
+    }
+  },
+  {
+    "year": 2015,
+    "month": 10,
+    "file": "yellow_tripdata_2015-10.parquet",
+    "present": true,
+    "bytes": 171091467,
+    "sha256": "4428f45c11f98a970bda3d8ad0f67544cbb104997cc9f5b17aea5101732c915e",
+    "schema_family": "zoneid",
+    "rows": 12307333,
+    "parsed": 12307333,
+    "min_pickup": "2015-10-01 00:00:00",
+    "max_pickup": "2015-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2015-10-04": 365074,
+      "2015-10-11": 378149,
+      "2015-10-18": 400033,
+      "2015-10-25": 390249
+    }
+  },
+  {
+    "year": 2016,
+    "month": 10,
+    "file": "yellow_tripdata_2016-10.parquet",
+    "present": true,
+    "bytes": 152579388,
+    "sha256": "b211a3ad58cb74cba458dc7a35ac0621ea53c39c6265bb8e561602411ebaf582",
+    "schema_family": "zoneid",
+    "rows": 10854626,
+    "parsed": 10854626,
+    "min_pickup": "2016-10-01 00:00:00",
+    "max_pickup": "2016-10-31 23:59:59",
+    "out_of_month": 0,
+    "october_sundays": {
+      "2016-10-02": 324835,
+      "2016-10-09": 333626,
+      "2016-10-16": 335589,
+      "2016-10-23": 343516,
+      "2016-10-30": 344633
+    }
+  },
+  {
+    "year": 2017,
+    "month": 10,
+    "file": "yellow_tripdata_2017-10.parquet",
+    "present": true,
+    "bytes": 136742510,
+    "sha256": "202444e5b9df58f4b3ef4e674330cb8f3fd8f9061476a5da25e116a42da07341",
+    "schema_family": "zoneid",
+    "rows": 9768672,
+    "parsed": 9768672,
+    "min_pickup": "2017-10-01 00:00:00",
+    "max_pickup": "2017-10-31 23:59:59",
+    "out_of_month": 391,
+    "october_sundays": {
+      "2017-10-01": 273128,
+      "2017-10-08": 281170,
+      "2017-10-15": 293954,
+      "2017-10-22": 287876,
+      "2017-10-29": 307496
+    }
+  },
+  {
+    "year": 2018,
+    "month": 10,
+    "file": "yellow_tripdata_2018-10.parquet",
+    "present": true,
+    "bytes": 126899602,
+    "sha256": "2f7ed29b35e82065a04331280c3280d0f53218e24f07047d8c15c68e7008a785",
+    "schema_family": "zoneid",
+    "rows": 8834520,
+    "parsed": 8834520,
+    "min_pickup": "2018-10-01 00:00:00",
+    "max_pickup": "2018-10-31 23:59:58",
+    "out_of_month": 369,
+    "october_sundays": {
+      "2018-10-07": 246882,
+      "2018-10-14": 255591,
+      "2018-10-21": 272139,
+      "2018-10-28": 262877
+    }
+  },
+  {
+    "year": 2019,
+    "month": 10,
+    "file": "yellow_tripdata_2019-10.parquet",
+    "present": true,
+    "bytes": 106293373,
+    "sha256": "7a29ec212d73381398ef94d1ad3ba3963d157e57d2373dad0345981223c248fd",
+    "schema_family": "zoneid",
+    "rows": 7213891,
+    "parsed": 7213891,
+    "min_pickup": "2019-10-01 00:00:00",
+    "max_pickup": "2019-10-31 23:59:59",
+    "out_of_month": 303,
+    "october_sundays": {
+      "2019-10-06": 195663,
+      "2019-10-13": 197596,
+      "2019-10-20": 213849,
+      "2019-10-27": 207475
+    }
+  },
+  {
+    "year": 2020,
+    "month": 10,
+    "file": "yellow_tripdata_2020-10.parquet",
+    "present": true,
+    "bytes": 26306876,
+    "sha256": "4e447b9c7cc6c48f6c0bf62ca93ef0051ff89b06d3d039a3c3489cf64a9c7e41",
+    "schema_family": "zoneid",
+    "rows": 1681132,
+    "parsed": 1681132,
+    "min_pickup": "2020-10-01 00:00:00",
+    "max_pickup": "2020-10-31 23:59:59",
+    "out_of_month": 32,
+    "october_sundays": {
+      "2020-10-04": 34482,
+      "2020-10-11": 34442,
+      "2020-10-18": 38795,
+      "2020-10-25": 39439
+    },
+    "note": "COVID-19 (virtual; no in-person race)"
+  },
+  {
+    "year": 2021,
+    "month": 10,
+    "file": "yellow_tripdata_2021-10.parquet",
+    "present": true,
+    "bytes": 53286464,
+    "sha256": "41f0f91ef3749ca467bb89b433fd82259e3527b8ade275a289c4960b39cc1ff6",
+    "schema_family": "zoneid",
+    "rows": 3463504,
+    "parsed": 3463504,
+    "min_pickup": "2021-10-01 00:00:02",
+    "max_pickup": "2021-10-31 23:59:59",
+    "out_of_month": 111,
+    "october_sundays": {
+      "2021-10-03": 91230,
+      "2021-10-10": 93850,
+      "2021-10-17": 100790,
+      "2021-10-24": 98929,
+      "2021-10-31": 102263
+    }
+  },
+  {
+    "year": 2022,
+    "month": 10,
+    "file": "yellow_tripdata_2022-10.parquet",
+    "present": true,
+    "bytes": 57061938,
+    "sha256": "3f3cab00e7d236735d3ab227e54ffe48fd28b0afbb30ae90d843d7a065a3ae69",
+    "schema_family": "zoneid",
+    "rows": 3675411,
+    "parsed": 3675411,
+    "min_pickup": "2022-10-01 00:00:00",
+    "max_pickup": "2022-10-31 23:59:58",
+    "out_of_month": 91,
+    "october_sundays": {
+      "2022-10-02": 95806,
+      "2022-10-09": 98213,
+      "2022-10-16": 108571,
+      "2022-10-23": 105866,
+      "2022-10-30": 108386
+    }
+  },
+  {
+    "year": 2023,
+    "month": 10,
+    "file": "yellow_tripdata_2023-10.parquet",
+    "present": true,
+    "bytes": 59009059,
+    "sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+    "schema_family": "zoneid",
+    "rows": 3522285,
+    "parsed": 3522285,
+    "min_pickup": "2023-10-01 00:00:00",
+    "max_pickup": "2023-10-31 23:59:58",
+    "out_of_month": 53,
+    "october_sundays": {
+      "2023-10-01": 102958,
+      "2023-10-08": 98326,
+      "2023-10-15": 103475,
+      "2023-10-22": 107336,
+      "2023-10-29": 109643
+    }
+  },
+  {
+    "year": 2024,
+    "month": 10,
+    "file": "yellow_tripdata_2024-10.parquet",
+    "present": true,
+    "bytes": 64346071,
+    "sha256": "d19fe05aa0b259af24eb47051735293287f1e6dc263ba04030ec1ab4c6ec2650",
+    "schema_family": "zoneid",
+    "rows": 3833771,
+    "parsed": 3833771,
+    "min_pickup": "2024-10-01 00:00:00",
+    "max_pickup": "2024-10-31 23:59:59",
+    "out_of_month": 40,
+    "october_sundays": {
+      "2024-10-06": 103627,
+      "2024-10-13": 109969,
+      "2024-10-20": 117129,
+      "2024-10-27": 119822
+    }
+  },
+  {
+    "year": 2025,
+    "month": 10,
+    "file": "yellow_tripdata_2025-10.parquet",
+    "present": true,
+    "bytes": 75267589,
+    "sha256": "e1f63caf331bc6230d9c6f757cb88e55fdc2bddde185fb414d2c947abdc773c3",
+    "schema_family": "zoneid",
+    "rows": 4428699,
+    "parsed": 4428699,
+    "min_pickup": "2025-10-01 00:00:00",
+    "max_pickup": "2025-10-31 23:59:59",
+    "out_of_month": 13,
+    "october_sundays": {
+      "2025-10-05": 126963,
+      "2025-10-12": 129982,
+      "2025-10-19": 138473,
+      "2025-10-26": 126484
+    }
+  }
+]

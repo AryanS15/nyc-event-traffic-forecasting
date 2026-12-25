@@ -1,0 +1,86 @@
+{
+  "selection_rule": "Well-supported (marathon_n>=100, comp_days>=3), 2023-2025, race window, course-exposed pairs; one speedup, one slowdown, one near-zero. NOT chosen by largest delay.",
+  "examples": [
+    {
+      "selection": "clear_speedup",
+      "year": 2024,
+      "window": "race_window_0700_1700",
+      "pu_zone": 186,
+      "pu_name": "Penn Station/Madison Sq West",
+      "do_zone": 230,
+      "do_name": "Times Sq/Theatre District",
+      "pu_exposure": "far",
+      "do_exposure": "within_800m",
+      "marathon_n": 103,
+      "comp_days": 3,
+      "comp_n_med": 148.0,
+      "marathon_dur_med": 8.38,
+      "comp_dur_med": 14.61,
+      "comp_dur_range": [
+        13.4,
+        16.7
+      ],
+      "dur_diff_min": -6.23,
+      "dur_diff_pct": -42.6,
+      "marathon_dist_med": 0.97,
+      "comp_dist_med": 1.02,
+      "dist_diff_pct": -4.4,
+      "tripcount_pct": -30.4,
+      "beyond_comp_day_range": true
+    },
+    {
+      "selection": "clear_slowdown",
+      "year": 2023,
+      "window": "race_window_0700_1700",
+      "pu_zone": 141,
+      "pu_name": "Lenox Hill West",
+      "do_zone": 140,
+      "do_name": "Lenox Hill East",
+      "pu_exposure": "on_course",
+      "do_exposure": "on_course",
+      "marathon_n": 113,
+      "comp_days": 3,
+      "comp_n_med": 49.0,
+      "marathon_dur_med": 14.88,
+      "comp_dur_med": 4.66,
+      "comp_dur_range": [
+        3.83,
+        4.83
+      ],
+      "dur_diff_min": 10.22,
+      "dur_diff_pct": 219.5,
+      "marathon_dist_med": 1.7,
+      "comp_dist_med": 0.71,
+      "dist_diff_pct": 139.4,
+      "tripcount_pct": 130.6,
+      "beyond_comp_day_range": true
+    },
+    {
+      "selection": "little_or_no_change",
+      "year": 2025,
+      "window": "race_window_0700_1700",
+      "pu_zone": 236,
+      "pu_name": "Upper East Side North",
+      "do_zone": 75,
+      "do_name": "East Harlem South",
+      "pu_exposure": "within_400m",
+      "do_exposure": "on_course",
+      "marathon_n": 254,
+      "comp_days": 8,
+      "comp_n_med": 70.0,
+      "marathon_dur_med": 4.91,
+      "comp_dur_med": 4.91,
+      "comp_dur_range": [
+        4.48,
+        5.33
+      ],
+      "dur_diff_min": 0.0,
+      "dur_diff_pct": 0.0,
+      "marathon_dist_med": 0.95,
+      "comp_dist_med": 0.93,
+      "dist_diff_pct": 2.2,
+      "tripcount_pct": 260.3,
+      "beyond_comp_day_range": false
+    }
+  ]
+}

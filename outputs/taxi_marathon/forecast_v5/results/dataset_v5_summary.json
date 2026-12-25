@@ -1,0 +1,19 @@
+{
+  "n_rows": 185823,
+  "by_split": {
+    "eval": 21512,
+    "train": 143617,
+    "val": 20694
+  },
+  "marathon_rows": {
+    "eval": 2508,
+    "train": 15584,
+    "val": 2448
+  },
+  "ordinary_nov_rows": 70776,
+  "ordinary_oct_rows": 94507,
+  "rolling_ref_fallback_rows": 30135,
+  "rolling_ref_fallback_frac": 0.162,
+  "n_pairs": 2255,
+  "note": "is_marathon varies within November (ordinary Nov Sundays added)."
+}

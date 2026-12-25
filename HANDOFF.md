@@ -5,6 +5,223 @@ Repo: https://github.com/sulabhmittal/PA_Project — branch `main`.
 
 ---
 
+## SESSION 13 UPDATE — documentation/verification addendum
+
+New file `outputs/final_results_audit/ADDENDUM_session13.md` (+ script
+`scripts/addendum_verification.py`, results `addendum_*.csv`). No training,
+retuning, or new model selection. Originals preserved; not committed/pushed.
+FINAL_RESULTS.md got an addendum banner + corrected wording (did not rewrite
+numbers). Resolved five issues:
+
+1. **Selection criterion is NOT uniform.** Trees (CatBoost v1/v2, XGBoost)
+   selected hyperparameters by validation **RMSE** (code: `if rmse<score`);
+   the SVR experiment by validation **MAE** (`if converged and mae<score`).
+   That is the source of the "MAE vs RMSE" discrepancy. Reproduced rankings on
+   the identical 100k validation rows incl. SVR: top four (CatBoost no_event/
+   event, v1/v2) within 0.005 RMSE — a near-tie. RMSE-best=catboost_v2/event,
+   MAE-best=catboost_v1/no_event. Predeclared choice = CatBoost no_event; v2 is
+   retrospective. SVR 3rd, XGBoost 4th, schedule last. No per-horizon selection
+   (horizon is a feature).
+2. **Units:** `traffic_dictionary.pdf` states NO unit for SPEED. Metadata top
+   values are integer km/h ×(1/1.609344) within ±0.016 mph (step 0.6214; 99.41
+   max=160 km/h). No conversion applied anywhere in pipeline. Verdict: mph
+   **supported but unconfirmed** (earlier "verified" over-read the quantization;
+   quantization proves the conversion, not the label). Rankings label-independent.
+3. **Timestamps:** local→UTC via tz_localize(ambiguous=NaT,nonexistent=NaT).
+   (time−issue)==horizon verified on ALL 8,362,927 examples and all 831 marathon
+   rows. Only the meaning of `data_as_of` (receipt time) is uncertain, not the
+   arithmetic.
+4. **Bootstrap fixed:** session-12 clustered on eid (1,864); re-ran clustering
+   on connected-component **event groups** (191 total, 83 in event-test), which
+   collapses overlapping windows. Signs unchanged: event hurts at 30/60 (CIs
+   above 0); CatBoost 120-min CI spans 0. Also documented overall-Δ vs
+   event-stratum-Δ are DIFFERENT populations (overall 120=−0.009 vs event
+   +0.014). Residual spatial dependence noted.
+5. **Interpretation:** "120-min flip is noise" -> "no clear improvement
+   established"; CI spanning 0 is not proof of no effect; one marathon != 
+   generalization; kept closure/coverage/retrospective/test-inspection caveats.
+
+NOTE: task referenced outputs/model_comparison/ — does NOT exist; comparison
+lives in per-experiment results/ + TREE_MODELS_REPORT.md.
+
+---
+
+## SESSION 12 UPDATE — FINAL consistency audit + definitive tree results
+
+New folder `outputs/final_results_audit/` (scripts + results + FINAL_RESULTS.md).
+All originals preserved; nothing deleted; not committed/pushed. No new model
+families, no retuning, no retraining — saved models reproduce recorded
+predictions exactly (max |diff| = 0.0).
+
+### What was verified / produced
+- **Timing (UTC target−issue==horizon):** general corpus 8,362,927 rows, 0
+  defects. Marathon inference file had 8 DST-crossing rows (issue 00:45 EDT →
+  target 02:45 EST, true gap 180 min, labeled 120). 2026 fall-back is
+  02:00 local on 2026-11-01. Found independently; matches the 831-row set.
+  Excluded → 831 clean rows (300/284/247). Defect isolated to the marathon
+  script; no trained model affected.
+- **Feature audit:** confirmed the in_window year-1900 bug + wrong sentinel
+  (''/9e9 vs 'none'/2000) + duration-in-hours (9.0 vs 540 min). `no_event`
+  variants never read event cols, so their marathon preds were always valid;
+  only `event` preds were corrupted. Regenerated event preds with corrected
+  inputs (631/831 rows fall in the real window).
+- **General test (identical 2,063,819 rows):** CatBoost `no_event` best at all
+  horizons (MAE 4.73/5.49/6.38), XGBoost `no_event` second; cbma/schedule ≈
+  normal. Validation picked CatBoost depth 6, XGBoost depth 4 (one model each,
+  horizon is a feature). Event features do NOT help: event-cluster bootstrap
+  (clustered on eid) gives positive event−no_event deltas with CIs excluding 0
+  in 5/6 cells; CatBoost 120-min flip (−0.0095) spans 0 → noise.
+- **Marathon corrected (831 rows, one day, exploratory):** CatBoost v1 `event`
+  now modestly beats no_event (−0.11/−0.37/−0.37); v2 (corrected-route
+  training) is WORSE than v1 (v2−v1 event +0.43/+0.63/+0.64) and hurts vs
+  no_event. Confirms earlier finding: v2 gains were inference repair, not
+  training. No CBMA for marathon (unavailable 2026-11-01). Single-day 8-road
+  cluster bootstrap is weak; no significance/generalization claimed.
+- Supersede banners added (not deletions) to MARATHON_MODEL_RESULTS.md,
+  event_forecasting_v2_corrected/REPORT.md, MARATHON_CASE_STUDY.md; cross-ref
+  banner on CONTROLLED_MARATHON_COMPARISON.md.
+
+Artifacts: provenance_table.csv, general_test_metrics.csv,
+general_event_vs_noevent.csv, general_event_bootstrap.csv,
+validation_selection.csv, marathon_corrected_predictions.parquet,
+marathon_corrected_metrics.csv, marathon_event_vs_noevent.csv,
+marathon_event_bootstrap.csv, marathon_v1_vs_v2_controlled.csv,
+marathon_corrected_provenance.json, marathon_excluded_examples.csv.
+
+---
+
+## SESSION 11 UPDATE — controlled audit of the v1-vs-v2 marathon comparison
+
+New folder `outputs/controlled_marathon_audit/`. Originals (v1, v2, CBMA, data)
+preserved. EXPLORATORY/retrospective. Not committed. Report:
+outputs/controlled_marathon_audit/CONTROLLED_MARATHON_COMPARISON.md.
+Script: scripts/controlled_marathon_audit.py.
+
+### Root cause of the in_window bug (CONFIRMED)
+tree_marathon_case.py built the target time via datetime.strptime('HH:MM') -> a
+YEAR-1900 naive datetime, then compared .replace(tzinfo=NY) to 2026 EVT_START.
+1900 << 2026 => window always False; `relative` was ~-66,000,000 min garbage. So
+the saved marathon 'in_window' was entirely False and v1's marathon EVENT inputs
+were INVALID (every row got sentinel category='', distance=9e9). Also v1 used
+sentinel ''/9e9 while train.py/v2 use 'none'/2000 -> a second inference mismatch.
+
+### The original v1-vs-v2 marathon comparison was CONFOUNDED
+v1 was scored with invalid event inputs while v2 used corrected inputs -> training
+and inference changed together. Controlled 2x2 fixes this.
+
+### Controlled 2x2 (speed MAE, identical obs, 631/839 event-matched)
+cell                         h30    h60    h120
+v1_event orig-inputs        5.560  6.327  7.568
+v1_event fixed-inputs       5.170  5.746  6.938   <- best cell
+v2_event orig-inputs        5.545  6.361  7.495
+v2_event fixed-inputs       5.358  6.129  7.251
+no_event                    5.284  6.112  7.288
+normal                      9.504  9.716  9.789
+
+Attribution (MAE mph; neg=better):
+- Inference repair (fixed-orig), model fixed: v1 -0.39/-0.58/-0.63; v2 -0.19/-0.23/-0.24  <= LARGE effect
+- Training effect (v2-v1), inputs FIXED: +0.19/+0.38/+0.31  <= corrected training slightly WORSE
+- Training effect (v2-v1), inputs orig: -0.02/+0.03/-0.07   (~neutral)
+- v2_event(fixed) - no_event: +0.08/+0.02/-0.04  (event ~ no benefit)
+
+### Split validity after adding 2025 marathon
+PASS, no rebuild: corrected rows are 2025-11-02 (+/-2h), ALL in train, far from
+train_end 2026-05-01/embargo; region was already an event window (14 Special-Event
+eids); nearest-venue rule applied (race supersedes farther staging; provenance
+kept). 2026 marathon is after data end -> never in train/val/test.
+
+### no_event model check
+v1 and v2 no_event .cbm differ only in embedded metadata (hash differs) but give
+IDENTICAL predictions (max|diff|=0) -> correction touches only event features. Good.
+
+### ANSWERS
+- Does corrected TRAINING geometry help when inference held identical? NO -
+  slightly worse on marathon (+0.19..+0.38 mph), ~neutral on general test.
+- Does repaired INFERENCE alone explain the improvement? YES - the gain is from
+  fixing the window/sentinel inputs (-0.19..-0.63 mph), applied to either model.
+- Confounded comparison? The original session-10 v1-vs-v2 marathon table.
+- Event vs no-event (clean): ~wash; event features don't clearly help.
+- Split reconstruction needed? No (train-only, no boundary crossing).
+
+### Correction to session-10 conclusion
+Session 10 reported v2 event beat v1 event on the marathon; that was the
+inference-repair effect, not corrected training. Under a fair held-inference
+comparison, corrected training does not help the marathon. No impossible speeds.
+
+### Artifacts
+outputs/controlled_marathon_audit/results/{controlled_metrics.csv, attribution.csv,
+per_road_deviation.csv, controlled_predictions.parquet, audit_summary.json} +
+CONTROLLED_MARATHON_COMPARISON.md.
+
+---
+
+## SESSION 10 UPDATE — CatBoost v2: corrected 2025-marathon route in training
+
+New versioned experiment `outputs/event_forecasting_v2_corrected/`. Original
+`event_forecasting/` (frozen v1), CBMA, analogue, raw data all UNCHANGED (verified
+git-clean). EXPLORATORY (test + 2026 marathon already inspected). Not committed.
+Report: outputs/event_forecasting_v2_corrected/REPORT.md.
+
+### Scripts
+catboost_v2_corrected.py (build+train), catboost_v2_evaluate.py, catboost_v2_plot.py.
+
+### Commands
+```sh
+python3 scripts/catboost_v2_corrected.py
+python3 scripts/catboost_v2_evaluate.py
+python3 scripts/catboost_v2_plot.py
+```
+
+### Why v1 omitted the 2025 marathon (verified)
+train.py admits an event only if cemsid -> exactly ONE permit-area polygon
+(len(areas[x])==1). Race eid 823664 has a MULTI-area cemsid ('3566, 0, 4990,...'
+along the route) -> matched no single area -> dropped. Its single-venue 'Viewing
+Area'/staging permits (Special Event) matched (11/47) and are what v1 saw.
+mapped_events/examples/splits/*.cbm were never rebuilt with the corrected route.
+
+### Correction (geometry-only, 1.5 km rule per config.json)
+Reused frozen examples.parquet; for 2025-marathon-window rows (08:00-18:00 ET
++/-2h) on roads <=1.5 km of the corrected route_2025.geojson, set event exposure
+to the race where it is the NEAREST venue (0-5.4 m for core roads), provenance of
+superseded permit kept. 3,155 window rows -> 2,320 set to race across 17 roads,
+all in TRAIN. 2026 marathon stays outside train/val (after 2026-09-30).
+Retrained matched no_event+event, same seed/features/sample-rows/budget.
+
+### Results (EXPLORATORY)
+- General test: v2_no_event == v1_no_event EXACTLY (max diff 0.0; correction only
+  touches event model). v2_event ~ v1_event (<=0.01 mph; 2025 marathon is a tiny
+  slice of 5.2M train rows). Event still ~>= no_event.
+- Marathon 2026 (631/839 event-matched, speed MAE): v2_event beat v1_event at all
+  horizons (30: 5.335 vs 5.560; 60: 6.086 vs 6.327; 120: 7.207 vs 7.568) and now
+  matches/slightly beats no_event at 60/120. Correction removed most of the
+  event-feature penalty on the marathon; small, not decisive. Recent-traffic
+  models still dominate normal(9.5-9.8)/analogue(8.2-8.4).
+- Per-road: most monitored highways FASTER than normal in window; v2 predicted
+  deviations move toward actual vs v1 but under-shoot. Associations, not causal.
+
+### ANSWERS
+- Absent because of single-CEMS-area matching rule vs the race's multi-area cems.
+- Now included: 2,320 train examples, 17 roads (Bklyn/Man GOW/BQE/FDR + approaches).
+- Corrected event info: general ~no change; marathon slightly improved (event
+  penalty removed, marginal gain at 60/120). Did NOT force a favorable result.
+- Uncertain: one event (no generalization); 0.5km Bronx manual splice; closure
+  status unknown; mph/tz inherited; 2026 window morning-only; event-wide (not
+  local-passage) timing.
+
+### Untouched-evaluation proposal
+Propose a later, not-yet-examined period (e.g. Nov-2027 marathon, or post-
+2026-09-30 traffic once collected), fully held out from train/tune/inspection.
+NOT validated here — only proposed.
+
+### Artifacts
+outputs/event_forecasting_v2_corrected/{config.json, REPORT.md,
+results/*.cbm, tuning.csv, predictions.parquet, *_importance.csv,
+correction_provenance.csv, general_comparison.csv, marathon_comparison.csv,
+marathon_road_deviations.csv, marathon_predictions_v2.parquet,
+v2_vs_v1_comparison.png}.
+
+---
+
 ## SESSION 9 UPDATE — XGBoost (new) + CatBoost (reused) + marathon case
 
 Separate experiment `outputs/tree_models_xgb/`; reuses `outputs/event_forecasting/`
