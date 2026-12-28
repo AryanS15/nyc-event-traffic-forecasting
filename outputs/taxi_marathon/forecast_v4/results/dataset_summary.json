@@ -1,0 +1,51 @@
+{
+  "n_rows": 107327,
+  "by_split": {
+    "eval": 12095,
+    "train": 82333,
+    "val": 12899
+  },
+  "by_split_daytype": {
+    "eval|marathon": 2508,
+    "eval|ordinary_october": 9587,
+    "train|marathon": 15584,
+    "train|ordinary_october": 66749,
+    "val|marathon": 2448,
+    "val|ordinary_october": 10451
+  },
+  "marathon_rows_by_split": {
+    "eval": 2508,
+    "train": 15584,
+    "val": 2448
+  },
+  "n_pairs": 2184,
+  "ref_hist_src_counts": {
+    "pair": 106982,
+    "boro": 345
+  },
+  "years": {
+    "train": [
+      2009,
+      2010,
+      2011,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017
+    ],
+    "val": [
+      2018,
+      2019
+    ],
+    "eval": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "target": "day-level median trip duration (minutes)",
+  "note": "rows include ordinary-October Sundays (is_marathon=0) + Marathon Sunday (=1)."
+}

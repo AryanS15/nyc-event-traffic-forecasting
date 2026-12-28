@@ -1,0 +1,8 @@
+road,n_bins_window_h30,mean_actual_mph,mean_normal_ref_mph,mean_catboost_noevent_pred_mph,mean_catboost_event_pred_mph,actual_dev_from_normal_mph,catboost_noevent_pred_dev_mph,direction
+4616226,3,3.1,46.7,7.17,8.63,-43.6,-39.53,slower_than_normal
+4616329,28,25.7,29.2,27.2,26.74,-3.49,-2.0,slower_than_normal
+4616220,7,48.51,47.01,45.18,44.94,1.49,-1.83,faster_than_normal
+4616332,28,44.68,38.16,41.26,40.65,6.52,3.09,faster_than_normal
+4616257,28,38.13,30.83,34.59,34.17,7.3,3.76,faster_than_normal
+4616318,28,49.74,36.49,44.99,43.63,13.25,8.5,faster_than_normal
+4616271,28,38.57,23.34,33.38,32.65,15.23,10.04,faster_than_normal

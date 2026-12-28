@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#172233">
+<text x="30" y="36" font-size="23">Raw traffic observations by month</text>
+<text x="30" y="62" font-size="14">Gray: all observations; orange: zero-speed readings (quality meaning unresolved)</text>
+<text x="30" y="108" font-size="14">2025-10</text>
+<rect x="120" y="92" width="622.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="92" width="119.8" height="23" fill="#dc8b36"/>
+<text x="780" y="108" font-size="13">1,078,806 / 207,698 zero</text>
+<text x="30" y="146" font-size="14">2025-11</text>
+<rect x="120" y="130" width="611.9" height="23" fill="#d5dee7"/>
+<rect x="120" y="130" width="150.3" height="23" fill="#dc8b36"/>
+<text x="780" y="146" font-size="13">1,061,273 / 260,708 zero</text>
+<text x="30" y="184" font-size="14">2025-12</text>
+<rect x="120" y="168" width="631.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="168" width="161.5" height="23" fill="#dc8b36"/>
+<text x="780" y="184" font-size="13">1,094,401 / 280,024 zero</text>
+<text x="30" y="222" font-size="14">2026-01</text>
+<rect x="120" y="206" width="636.4" height="23" fill="#d5dee7"/>
+<rect x="120" y="206" width="135.6" height="23" fill="#dc8b36"/>
+<text x="780" y="222" font-size="13">1,103,720 / 235,154 zero</text>
+<text x="30" y="260" font-size="14">2026-02</text>
+<rect x="120" y="244" width="567.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="244" width="139.4" height="23" fill="#dc8b36"/>
+<text x="780" y="260" font-size="13">983,321 / 241,792 zero</text>
+<text x="30" y="298" font-size="14">2026-03</text>
+<rect x="120" y="282" width="566.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="282" width="165.6" height="23" fill="#dc8b36"/>
+<text x="780" y="298" font-size="13">981,630 / 287,188 zero</text>
+<text x="30" y="336" font-size="14">2026-04</text>
+<rect x="120" y="320" width="407.9" height="23" fill="#d5dee7"/>
+<rect x="120" y="320" width="94.8" height="23" fill="#dc8b36"/>
+<text x="780" y="336" font-size="13">707,415 / 164,504 zero</text>
+<text x="30" y="374" font-size="14">2026-05</text>
+<rect x="120" y="358" width="540.1" height="23" fill="#d5dee7"/>
+<rect x="120" y="358" width="121.8" height="23" fill="#dc8b36"/>
+<text x="780" y="374" font-size="13">936,708 / 211,238 zero</text>
+<text x="30" y="412" font-size="14">2026-06</text>
+<rect x="120" y="396" width="511.3" height="23" fill="#d5dee7"/>
+<rect x="120" y="396" width="158.9" height="23" fill="#dc8b36"/>
+<text x="780" y="412" font-size="13">886,849 / 275,602 zero</text>
+<text x="30" y="450" font-size="14">2026-07</text>
+<rect x="120" y="434" width="594.5" height="23" fill="#d5dee7"/>
+<rect x="120" y="434" width="177.3" height="23" fill="#dc8b36"/>
+<text x="780" y="450" font-size="13">1,031,143 / 307,572 zero</text>
+<text x="30" y="488" font-size="14">2026-08</text>
+<rect x="120" y="472" width="640.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="472" width="187.4" height="23" fill="#dc8b36"/>
+<text x="780" y="488" font-size="13">1,110,016 / 324,975 zero</text>
+<text x="30" y="526" font-size="14">2026-09</text>
+<rect x="120" y="510" width="609.0" height="23" fill="#d5dee7"/>
+<rect x="120" y="510" width="232.6" height="23" fill="#dc8b36"/>
+<text x="780" y="526" font-size="13">1,056,287 / 403,417 zero</text>
+<text x="30" y="585" font-size="13">Independent raw-data audit; descriptive counts only. No CBMA model has been fitted.</text>
+</g></svg>

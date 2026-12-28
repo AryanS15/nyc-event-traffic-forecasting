@@ -1,0 +1,62 @@
+{
+  "pair": "Lenox Hill West (141) -> Lenox Hill East (140)",
+  "year": 2023,
+  "direction": "West->East (crosstown)",
+  "window": "race_window 07:00-16:59",
+  "marathon_day": [
+    {
+      "pickup_date": "2023-11-05",
+      "n": 113,
+      "dur_med": 14.88,
+      "dur_mean": 15.15,
+      "dist_med": 1.7
+    }
+  ],
+  "october_controls": [
+    {
+      "pickup_date": "2023-10-08",
+      "n": 40,
+      "dur_med": 4.92,
+      "dur_mean": 5.56,
+      "dist_med": 0.75
+    },
+    {
+      "pickup_date": "2023-10-15",
+      "n": 41,
+      "dur_med": 4.3,
+      "dur_mean": 5.46,
+      "dist_med": 0.72
+    },
+    {
+      "pickup_date": "2023-10-22",
+      "n": 29,
+      "dur_med": 4.53,
+      "dur_mean": 5.05,
+      "dist_med": 0.77
+    },
+    {
+      "pickup_date": "2023-10-29",
+      "n": 73,
+      "dur_med": 4.58,
+      "dur_mean": 5.25,
+      "dist_med": 0.66
+    }
+  ],
+  "marathon_dur_min": 14.88,
+  "october_baseline_min": 4.55,
+  "abs_diff_min": 10.33,
+  "pct_diff": 226.7,
+  "october_control_spread_min": [
+    4.3,
+    4.92
+  ],
+  "marathon_dist_mi": 1.7,
+  "october_dist_mi": 0.73,
+  "audit_v2_postrace_result": {
+    "note": "SEPARATE retrospective diagnostic; outcome-selected (max-% course pair).",
+    "marathon_dur_min": 14.88,
+    "postrace_nov_baseline_min": 4.66,
+    "pct_diff": 219.0,
+    "control_days": "2023-11-12/19/26 (ALL post-race)"
+  }
+}

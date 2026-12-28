@@ -1,0 +1,14 @@
+{
+  "cohort": "advance-identifiable on-course pairs (min_course_rank==0)",
+  "n_cells": 534,
+  "n_pairs": 122,
+  "eval_races": 5,
+  "mae_A_min": 1.789,
+  "mae_C_min": 1.691,
+  "C_minus_A_min": -0.098,
+  "C_minus_A_sec": -5.9,
+  "C_minus_A_ci95_min": [
+    -0.1751,
+    -0.0042
+  ]
+}

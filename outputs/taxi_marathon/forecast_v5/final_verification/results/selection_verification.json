@@ -1,0 +1,30 @@
+{
+  "selection_metric": "validation MAE (minutes)",
+  "selected": {
+    "cat_A_noevent": {
+      "depth": 6,
+      "val_mae": 1.4899
+    },
+    "xgb_A_noevent": {
+      "depth": 4,
+      "val_mae": 1.7819
+    },
+    "cat_B_flag": {
+      "depth": 6,
+      "val_mae": 1.4869
+    },
+    "xgb_B_flag": {
+      "depth": 4,
+      "val_mae": 1.7819
+    },
+    "cat_C_flag_course": {
+      "depth": 6,
+      "val_mae": 1.479
+    },
+    "xgb_C_flag_course": {
+      "depth": 4,
+      "val_mae": 1.7998
+    }
+  },
+  "note": "lowest val MAE depth kept per config; eval never used for selection."
+}

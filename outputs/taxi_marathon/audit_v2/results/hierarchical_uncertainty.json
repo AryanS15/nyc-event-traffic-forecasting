@@ -1,0 +1,13 @@
+{
+  "statistic": "course-exposed race-window duration diff %, 2025 uses pre-race Oct",
+  "design": "two-stage bootstrap: resample YEARS, then resample pairs within year",
+  "n_year_clusters": 15,
+  "pooled_median": -5.88,
+  "equal_year_mean_of_medians": -6.15,
+  "ci95_two_stage": [
+    -7.32,
+    -4.26
+  ],
+  "captures": "between-year variation + within-year pair resampling",
+  "does_not_capture": "only ONE marathon day per year (no within-race-day replication); unmeasured day-level confounders (weather, holidays); pair dependence via shared zones."
+}

@@ -1,0 +1,89 @@
+{
+  "event_id": "890485",
+  "event_name": "The 52nd Annual New Yorks Village Halloween Parade",
+  "event_type": "Parade",
+  "event_borough": "Manhattan",
+  "dataset_occurrence_date": "2025-10-31",
+  "case_study_traffic_date": "2026-10-31",
+  "occurrence_date_mismatch": true,
+  "parade_geocoded_in_pipeline": false,
+  "route_source": "MANUAL corridor from permit text (6th Ave, Spring St -> ~W 18 St); NOT a pipeline-geocoded polygon",
+  "matching_rule": "min distance event-geometry -> road polyline, EPSG:2263 metres",
+  "selected_radius_m": 150,
+  "nearest_roads": [
+    {
+      "link_id": "4616325",
+      "link_name": "11th ave s ganservoort - west st @ spring st",
+      "borough": "Manhattan",
+      "distance_m": 607.0,
+      "is_dead_sensor": true
+    },
+    {
+      "link_id": "4616337",
+      "link_name": "11th ave n ganservoort - 12th ave @ 40th st",
+      "borough": "Manhattan",
+      "distance_m": 1062.4,
+      "is_dead_sensor": true
+    },
+    {
+      "link_id": "4616324",
+      "link_name": "12th ave @ 45th - 11 ave ganservoort st",
+      "borough": "Manhattan",
+      "distance_m": 1067.9,
+      "is_dead_sensor": true
+    },
+    {
+      "link_id": "4329507",
+      "link_name": "LINCOLN TUNNEL W NORTH TUBE NY - NJ",
+      "borough": "Manhattan",
+      "distance_m": 1197.2,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4329508",
+      "link_name": "LINCOLN TUNNEL W CENTER TUBE NY - NJ",
+      "borough": "Manhattan",
+      "distance_m": 1237.2,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4329473",
+      "link_name": "LINCOLN TUNNEL E CENTER TUBE NJ - NY",
+      "borough": "Manhattan",
+      "distance_m": 1251.5,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4616340",
+      "link_name": "BQE N Atlantic Ave - MAN Bridge Manhattan Side",
+      "borough": "Manhattan",
+      "distance_m": 1306.8,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4329472",
+      "link_name": "LINCOLN TUNNEL E SOUTH TUBE - NJ - NY",
+      "borough": "Manhattan",
+      "distance_m": 1320.8,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4616332",
+      "link_name": "FDR S 63rd - 25th St",
+      "borough": "Manhattan",
+      "distance_m": 1461.8,
+      "is_dead_sensor": false
+    },
+    {
+      "link_id": "4456510",
+      "link_name": "QMT W Toll Plaza - Manhattan Side",
+      "borough": "Queens",
+      "distance_m": 1461.9,
+      "is_dead_sensor": false
+    }
+  ],
+  "roads_within_radius": [],
+  "roads_within_radius_with_valid_sensor": [],
+  "coverage_verdict": "NO monitored road within the established 150 m radius; nearest road is ~607 m and is a dead (all-zero) sensor. Monitored network does not cover the parade area. Radius NOT widened.",
+  "road_event_adjustment": {}
+}

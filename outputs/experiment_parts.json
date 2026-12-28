@@ -1,0 +1,22 @@
+[
+  {
+    "file": "event_forecasting/results/examples.parquet",
+    "parts": [
+      "event_forecasting/results/examples.parquet.part000",
+      "event_forecasting/results/examples.parquet.part001",
+      "event_forecasting/results/examples.parquet.part002"
+    ],
+    "sha256": "03d0f29cb5109ed9d5f22809b0b61ac950814adcdb777a433ad24c3e9e1f6f62",
+    "bytes": 121487691
+  },
+  {
+    "file": "linear_svr_experiment/results/predictions.parquet",
+    "parts": [
+      "linear_svr_experiment/results/predictions.parquet.part000",
+      "linear_svr_experiment/results/predictions.parquet.part001",
+      "linear_svr_experiment/results/predictions.parquet.part002"
+    ],
+    "sha256": "f033fbca484ad99f06c2324285bd991b9b68acfff479f34253365eb65179fde3",
+    "bytes": 108386915
+  }
+]

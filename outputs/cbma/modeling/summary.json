@@ -1,0 +1,61 @@
+{
+  "status": "forecast_examples_and_chronological_splits_built; event_window_grouping_pending",
+  "road_time_source": "outputs/cbma/raw_preparation/road_time_provisional.csv.gz",
+  "quality_policy": "positive_only",
+  "bin_minutes": 15,
+  "horizons_minutes": [
+    30,
+    60,
+    120
+  ],
+  "history_bins_required": 4,
+  "split_fractions_train_val_test": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "split_boundaries": {
+    "boundary_1_utc": "2026-06-13T15:49:30+00:00",
+    "boundary_2_utc": "2026-08-07T09:47:15+00:00",
+    "purge_minutes": 120
+  },
+  "roads": 110,
+  "observed_bins": 2999713,
+  "utc_range": [
+    "2025-10-01T04:00:00+00:00",
+    "2026-10-01T03:45:00+00:00"
+  ],
+  "examples_total": 8630205,
+  "examples_by_split": {
+    "train": 6204383,
+    "validation": 1174138,
+    "test": 1251684
+  },
+  "examples_by_split_horizon": {
+    "train_30": 2075787,
+    "train_60": 2069343,
+    "train_120": 2059253,
+    "validation_30": 394453,
+    "validation_60": 391994,
+    "validation_120": 387691,
+    "test_30": 418886,
+    "test_60": 417537,
+    "test_120": 415261
+  },
+  "purged_examples": 11816,
+  "dropped_no_training_normal": 0,
+  "normal_speed_profile_cells": 73695,
+  "leakage_controls": [
+    "inputs strictly <= issue time; target strictly > issue time",
+    "normal speed from training bins only, applied to all splits",
+    "chronological split with 120-minute purge on each boundary",
+    "event_window_group is provisional (chronological day); must be replaced by connected event windows before any event-conditioned result"
+  ],
+  "assumptions_inherited": [
+    "speed units provisional (mph unconfirmed)",
+    "timestamps provisional NYC-local -> UTC; DST ambiguous bins already excluded upstream",
+    "zero-speed sensor semantics unresolved; positive_only excludes them"
+  ],
+  "models_fitted": 0,
+  "test_metrics": null
+}

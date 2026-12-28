@@ -1,0 +1,8 @@
+{
+  "canonical_non_exposed_pct_slower": 13.75,
+  "canonical_non_exposed_n_pairs": 2887,
+  "original_exposure_contrast_csv": 13.78,
+  "original_sensitivity_csv_min30": 13.7,
+  "explanation": "Both figures estimate the SAME quantity (non-exposed race-window pairs slower on marathon day). They differ (~0.1 pp) only because the two original scripts built the eligible pair set with slightly different join/eligibility handling of the 2025 October comparison cells and comp_days>=2 filter, yielding 2909 vs 2901 pairs. Neither is wrong; the canonical recipe fixes one rule. The headline \"~13% vs ~37%\" is unaffected.",
+  "summarizes": "PAIR-YEAR observations (directed zone pair x year), not trips or years."
+}

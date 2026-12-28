@@ -1,0 +1,140 @@
+{
+  "description": "Input manifest for the taxi-marathon analysis (separate study).",
+  "sources": {
+    "trips": "NYC TLC yellow-taxi trip records (parquet), per-month files.",
+    "zones": "NYC TLC taxi zone lookup + taxi_zones shapefile (EPSG:2263).",
+    "course": "outputs/cbma/marathon_analogue/route_2026_verified.geojson (official NYRR My-Maps KML, official_v3, 42.37 km).",
+    "tlc_data_dictionary": "TLC Yellow Trip data dictionary defines trip_distance as \"elapsed trip distance in MILES reported by the taximeter\"; miles corroborated empirically (median implied speed 9-11 mph)."
+  },
+  "files": [
+    {
+      "role": "november_2009",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2009-11.parquet",
+      "bytes": 478304085,
+      "sha256": "5bbc1b1e2edb0ecf4955257d1390e287ae7e9f83d127445d373a184a6c07fdb4"
+    },
+    {
+      "role": "november_2010",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2010-11.parquet",
+      "bytes": 448400565,
+      "sha256": "958269ff19a50cce2170689ee535a04702344030a51ee98ca3d09d2e03c946f8"
+    },
+    {
+      "role": "november_2011",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2011-11.parquet",
+      "bytes": 181862379,
+      "sha256": "7ce036984f8139ae0afe5f987680aac384294ee5b8745796271a64cffcadee06"
+    },
+    {
+      "role": "november_2012",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2012-11.parquet",
+      "bytes": 172489795,
+      "sha256": "1c329221f123a2aa19b716ba3d3d309b7506fb239a636d8e591d970c41c55253"
+    },
+    {
+      "role": "november_2013",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2013-11.parquet",
+      "bytes": 179235590,
+      "sha256": "099ebf346c7a22a782ea70f6cbf4cd53a9a90697b5f3f6066422d1cfdd25edab"
+    },
+    {
+      "role": "november_2014",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2014-11.parquet",
+      "bytes": 181091341,
+      "sha256": "ccc492478bae44880ad83a3311531a2f71bc74c9f42933c5870f5df9073d11f8"
+    },
+    {
+      "role": "november_2015",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2015-11.parquet",
+      "bytes": 157669006,
+      "sha256": "677681c0c1d41571a548a9f4da01f9919973e55d77ef68120bc0163990f981b2"
+    },
+    {
+      "role": "november_2016",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2016-11.parquet",
+      "bytes": 141148933,
+      "sha256": "d905d4cf5825ac30cbb8fef199cf212ae1807f11fb0112ae49e9c82eb9289e86"
+    },
+    {
+      "role": "november_2017",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2017-11.parquet",
+      "bytes": 131062706,
+      "sha256": "f48bafec63e05b725eb97e462e20e4a46a37ca8be1c612869f2cd26c4e90e074"
+    },
+    {
+      "role": "november_2018",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2018-11.parquet",
+      "bytes": 117170616,
+      "sha256": "a543ce64f529e8d95e7f30fb93ab95600ff6325e4498d8d4fcb2f0858b92edd5"
+    },
+    {
+      "role": "november_2019",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2019-11.parquet",
+      "bytes": 100872983,
+      "sha256": "2187309e5b5f73aad224facf1e1f97b3120039a3cffceaf569b49b81ae30b004"
+    },
+    {
+      "role": "november_2020",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2020-11.parquet",
+      "bytes": 23583368,
+      "sha256": "478716ac6420213ab45d9a1107fe5a1ba8c59de0e4bc27588b6f3b2079ad7210"
+    },
+    {
+      "role": "november_2021",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2021-11.parquet",
+      "bytes": 53100722,
+      "sha256": "dd13379e66178db0b872d7bcc418df40f1ca00ac1b3dafb02deb681e9be385b3"
+    },
+    {
+      "role": "november_2022",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2022-11.parquet",
+      "bytes": 50106631,
+      "sha256": "bf9fc6cd403320f2d00c2672fe1d4d58594c56ed7f64ab9bc7021d4c12bb543c"
+    },
+    {
+      "role": "november_2023",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2023-11.parquet",
+      "bytes": 56094653,
+      "sha256": "af203de0e73a92d640121f02a34326f25037d62380fc406237c87c2a4231ae58"
+    },
+    {
+      "role": "november_2024",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2024-11.parquet",
+      "bytes": 60658709,
+      "sha256": "5ef321876de5007a7c147a347389133fc94fd7ac28f82eb1d57d8f2cf05cfd3b"
+    },
+    {
+      "role": "november_2025",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2025-11.parquet",
+      "bytes": 71134255,
+      "sha256": "2cf2f3127f96d4d5dea30f8afe05119cf8e4ba57bd9e60b789d3f296fc8459ab"
+    },
+    {
+      "role": "extra_2025-10",
+      "path": "/Users/aryansharma/Downloads/yellow_tripdata_2025-10.parquet",
+      "bytes": 75267589,
+      "sha256": "e1f63caf331bc6230d9c6f757cb88e55fdc2bddde185fb414d2c947abdc773c3"
+    },
+    {
+      "role": "taxi_zone_lookup",
+      "path": "/Users/aryansharma/Downloads/taxi_zone_lookup.csv",
+      "bytes": 12331,
+      "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+    },
+    {
+      "role": "taxi_zones_shapefile_zip",
+      "path": "/Users/aryansharma/Downloads/taxi_zones.zip",
+      "bytes": 1022574,
+      "sha256": "f6d711917bb4340f8f644d5366c51665489eb2d426dd1a4a55677721ae5adf17"
+    },
+    {
+      "role": "marathon_course_official_geojson",
+      "path": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/cbma/marathon_analogue/route_2026_verified.geojson",
+      "bytes": 5432,
+      "sha256": "48efd704f99d79435dd324d8fc77e6352731fce4c89bf4da90d7c92419a62c00"
+    }
+  ],
+  "excluded": {
+    "yellow_tripdata_2026_08": "August 2026 \u2014 outside the marathon analysis per instructions."
+  }
+}

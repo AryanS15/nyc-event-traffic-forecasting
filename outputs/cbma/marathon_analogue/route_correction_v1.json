@@ -1,0 +1,22 @@
+{
+  "route_2025_length_km": 42.358,
+  "route_2026_length_km": 42.372,
+  "official_distance_km": 42.195,
+  "route_2025_within_2pct": true,
+  "bronx_vertices_replaced_2026_span": [
+    99,
+    119
+  ],
+  "shared_sections_identical_to_official_2026": true,
+  "bronx_segment_differs_from_2026": true,
+  "bronx_2025_routing": "Willis Ave Bridge -> E135 St -> Alexander Ave -> E138 St -> Madison Ave Bridge (OLD; NO 2026 E141/Third Ave detour)",
+  "candidate_roads_in_bronx": false,
+  "candidate_roads_note": "All 8 analogue candidate roads are Brooklyn/Manhattan (GOW/BQE/FDR); none are in the Bronx, so the Bronx micro-difference does not change road matching. Documented, not assumed.",
+  "original_staging_match_preserved": "event_location_matches geocode (permit_area:B088-EVENTAREA-8) is unchanged on disk; this route is an ADDITIONAL corrected geometry.",
+  "provenance": {
+    "2026": "NYRR My Maps KML Course (BLUE), re-fetched byte-identical",
+    "2025": "NYC DOT permit street-text in event 823664 (full turn-by-turn)"
+  },
+  "residual_uncertainty": "The 2025 Bronx splice is a manual reconstruction from permit text (~0.5 km); shared 98%+ is the validated official line. No surveyed lane centerline. Conclusions limited to road-proximity.",
+  "ceremonies_vs_race": "Race = eid 823664 (Athletic Race / Tour). Ceremony/viewing/staging permits (Special/Street/Production) are excluded."
+}

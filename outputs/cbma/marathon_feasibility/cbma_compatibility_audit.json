@@ -1,0 +1,345 @@
+{
+  "frozen_radius_m": 150,
+  "category_label": "Athletic Race / Tour",
+  "category_in_training_profiles": true,
+  "type_only_cell_exists": true,
+  "type_only_cell_supported": false,
+  "type_only_cell_detail": {
+    "mean_residual_mph": -0.252593,
+    "meets_min_support": false,
+    "n_distinct_event_groups": 4
+  },
+  "spatial_matches_within_150m": 20,
+  "matched_links": [
+    {
+      "link_id": "4456476",
+      "link_name": "TBB N QUEENS ANCHORAGE - MANHATTAN LIFT SPAN",
+      "borough": "Queens",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4456479",
+      "link_name": "BE S TBB EXIT RAMP - MANHATTAN LIFT SPAN",
+      "borough": "Queens",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4456481",
+      "link_name": "TBB S MANHATTAN LIFT SPAN - QUEENS ANCHORAGE",
+      "borough": "Queens",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616255",
+      "link_name": "MDE N RFK Bridge - 142nd St",
+      "borough": "Bronx",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616257",
+      "link_name": "BQE N ATLANTIC AVENUE - LEONARD STREET",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616271",
+      "link_name": "BQE S LEONARD STREET - ATLANTIC AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616318",
+      "link_name": "GOW N 7TH AVENUE - 9TH STREET",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616319",
+      "link_name": "GOW S 9TH STREET - 7TH AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616329",
+      "link_name": "FDR N 25th - 63rd St",
+      "borough": "Manhattan",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616332",
+      "link_name": "FDR S 63rd - 25th St",
+      "borough": "Manhattan",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4763649",
+      "link_name": "VNB W BROOKLYN GANTRY UPPER LEVEL - SI GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4763655",
+      "link_name": "GOW S VNB W 92ND STREET - BKLYN GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4763657",
+      "link_name": "GOW S VNB W 92ND STREET - BKLYN GANTRY LOWER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0
+    },
+    {
+      "link_id": "4616226",
+      "link_name": "GOW S 7TH AVENUE - 92ND STREET",
+      "borough": "Brooklyn",
+      "distance_m": 2.6
+    },
+    {
+      "link_id": "4763650",
+      "link_name": "SIE E VNB E FINGERBOARD ROAD - SI GANTRY LOWER LEVEL",
+      "borough": "Staten Island",
+      "distance_m": 3.7
+    },
+    {
+      "link_id": "4616220",
+      "link_name": "GOW N 92ND STREET - 7TH AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 5.4
+    },
+    {
+      "link_id": "4763652",
+      "link_name": "VNB E SI GANTRY UPPER LEVEL - BROOKLYN GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 8.2
+    },
+    {
+      "link_id": "4456452",
+      "link_name": "TBB W - FDR S MANHATTAN TRUSS - E116TH STREET",
+      "borough": "Manhattan",
+      "distance_m": 17.7
+    },
+    {
+      "link_id": "4456450",
+      "link_name": "FDR N - TBB E 116TH STREET - MANHATTAN TRUSS",
+      "borough": "Manhattan",
+      "distance_m": 24.9
+    },
+    {
+      "link_id": "4456511",
+      "link_name": "QMT E Manhattan Side - Toll Plaza",
+      "borough": "Manhattan",
+      "distance_m": 148.5
+    }
+  ],
+  "adjustment_trace": [
+    {
+      "link_id": "4456476",
+      "link_name": "TBB N QUEENS ANCHORAGE - MANHATTAN LIFT SPAN",
+      "borough": "Queens",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4456479",
+      "link_name": "BE S TBB EXIT RAMP - MANHATTAN LIFT SPAN",
+      "borough": "Queens",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4456481",
+      "link_name": "TBB S MANHATTAN LIFT SPAN - QUEENS ANCHORAGE",
+      "borough": "Queens",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616255",
+      "link_name": "MDE N RFK Bridge - 142nd St",
+      "borough": "Bronx",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616257",
+      "link_name": "BQE N ATLANTIC AVENUE - LEONARD STREET",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616271",
+      "link_name": "BQE S LEONARD STREET - ATLANTIC AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616318",
+      "link_name": "GOW N 7TH AVENUE - 9TH STREET",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616319",
+      "link_name": "GOW S 9TH STREET - 7TH AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616329",
+      "link_name": "FDR N 25th - 63rd St",
+      "borough": "Manhattan",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616332",
+      "link_name": "FDR S 63rd - 25th St",
+      "borough": "Manhattan",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4763649",
+      "link_name": "VNB W BROOKLYN GANTRY UPPER LEVEL - SI GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4763655",
+      "link_name": "GOW S VNB W 92ND STREET - BKLYN GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4763657",
+      "link_name": "GOW S VNB W 92ND STREET - BKLYN GANTRY LOWER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 0.0,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616226",
+      "link_name": "GOW S 7TH AVENUE - 92ND STREET",
+      "borough": "Brooklyn",
+      "distance_m": 2.6,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4763650",
+      "link_name": "SIE E VNB E FINGERBOARD ROAD - SI GANTRY LOWER LEVEL",
+      "borough": "Staten Island",
+      "distance_m": 3.7,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4616220",
+      "link_name": "GOW N 92ND STREET - 7TH AVENUE",
+      "borough": "Brooklyn",
+      "distance_m": 5.4,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4763652",
+      "link_name": "VNB E SI GANTRY UPPER LEVEL - BROOKLYN GANTRY UPPER LEVEL",
+      "borough": "Brooklyn",
+      "distance_m": 8.2,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4456452",
+      "link_name": "TBB W - FDR S MANHATTAN TRUSS - E116TH STREET",
+      "borough": "Manhattan",
+      "distance_m": 17.7,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4456450",
+      "link_name": "FDR N - TBB E 116TH STREET - MANHATTAN TRUSS",
+      "borough": "Manhattan",
+      "distance_m": 24.9,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    },
+    {
+      "link_id": "4456511",
+      "link_name": "QMT E Manhattan Side - Toll Plaza",
+      "borough": "Manhattan",
+      "distance_m": 148.5,
+      "event_type": "Athletic Race / Tour",
+      "adjustment_mph": 0.0,
+      "fallback_level": "zero_fallback",
+      "zero_reason": "R3_no_supported_learned_adjustment (match exists but min_support fallback -> 0)"
+    }
+  ],
+  "roads_unmatched_count_R2": 98,
+  "no_adjustment_reason_definitions": {
+    "R1_no_historical_event_record": "the supplied category label does not appear in any training event example, so no profile cell exists.",
+    "R2_no_spatial_road_match": "the event geometry is not within the frozen 150 m of a monitored link, so it never becomes a road-time feature.",
+    "R3_no_supported_learned_adjustment": "a profile cell exists but fails min_support (>=5 distinct training event groups), so the frozen fallback yields 0."
+  },
+  "window_support_note": "The established feature uses event-window MEMBERSHIP only (a target bin lies inside a connected event window [start-60min, end+120min]); it does NOT encode scheduled duration or separate early setup/arrival windows. We therefore use runner-on-course hours (08:00-17:00) as the window and do NOT invent setup/closure sub-windows to change results.",
+  "training_untouched": true
+}

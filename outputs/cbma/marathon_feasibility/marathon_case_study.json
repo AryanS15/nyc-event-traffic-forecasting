@@ -1,0 +1,101 @@
+{
+  "status": "marathon_case_study_restricted_window",
+  "decision": "GO (restricted): nearby OPEN-highway speeds, morning-early-afternoon only",
+  "candidates_used": [
+    "4616220",
+    "4616226",
+    "4616229",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "candidate_count": 9,
+  "selection_basis": "geography + coverage quality only (not forecast results)",
+  "frozen_training_boundary_utc": "2026-06-13T15:49:30+00:00",
+  "training_predates_nov1": true,
+  "event_match": "NONE (no 2026-11-01 marathon geometry in frozen event data; 150 m rule unchanged) -> CBMA adjustment 0 -> CBMA == normal",
+  "window_local": [
+    "2026-11-01T00:00",
+    "2026-11-01T14:45"
+  ],
+  "window_caveat": "Data ends ~14:56 local; afternoon/evening race traffic UNCOVERED. Missing period for full-day analysis: ~2026-11-01 15:00 -> 2026-11-02 00:00 local.",
+  "min_raceday_positive_bins_required": 20,
+  "forecast_rows": 964,
+  "overall": [
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "scope": "all",
+      "mae_mph": 10.419,
+      "rmse_mph": 13.7631,
+      "n": 964
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "scope": "all",
+      "mae_mph": 10.419,
+      "rmse_mph": 13.7631,
+      "n": 964
+    }
+  ],
+  "by_horizon": [
+    {
+      "model": "cbma",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 10.9322,
+      "rmse_mph": 14.1029,
+      "n": 288
+    },
+    {
+      "model": "cbma",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 10.0694,
+      "rmse_mph": 13.4893,
+      "n": 347
+    },
+    {
+      "model": "cbma",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 10.3384,
+      "rmse_mph": 13.748,
+      "n": 329
+    },
+    {
+      "model": "normal",
+      "horizon": "120",
+      "scope": "all",
+      "mae_mph": 10.9322,
+      "rmse_mph": 14.1029,
+      "n": 288
+    },
+    {
+      "model": "normal",
+      "horizon": "30",
+      "scope": "all",
+      "mae_mph": 10.0694,
+      "rmse_mph": 13.4893,
+      "n": 347
+    },
+    {
+      "model": "normal",
+      "horizon": "60",
+      "scope": "all",
+      "mae_mph": 10.3384,
+      "rmse_mph": 13.748,
+      "n": 329
+    }
+  ],
+  "caveats": [
+    "CBMA identical to normal here (no event match); do not credit/blame CBMA.",
+    "Nearby OPEN highways, NOT the closed race deck; associations, not causation.",
+    "Do not attribute deviations to the marathon; one partial day, no baseline of normal race-day pattern.",
+    "Missing readings are absent data, not zero speed."
+  ]
+}

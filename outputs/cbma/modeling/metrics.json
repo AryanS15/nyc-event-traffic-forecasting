@@ -1,0 +1,228 @@
+{
+  "status": "baselines_evaluated",
+  "selected_min_support_event_groups": 5,
+  "validation_event_mae_by_min_support": {
+    "3": 8.1953,
+    "5": 8.1772,
+    "10": 8.2161,
+    "20": 8.2395
+  },
+  "test_predictions": 1251684,
+  "fallback_level_counts_test": {
+    "none": 1088225,
+    "road_type": 142771,
+    "type": 20688
+  },
+  "micro_metrics": [
+    {
+      "cohort": "all",
+      "horizon": "120",
+      "model": "cbma",
+      "mae_mph": 7.4263,
+      "rmse_mph": 11.4855,
+      "n": 415261
+    },
+    {
+      "cohort": "all",
+      "horizon": "120",
+      "model": "normal",
+      "mae_mph": 7.4378,
+      "rmse_mph": 11.5064,
+      "n": 415261
+    },
+    {
+      "cohort": "all",
+      "horizon": "30",
+      "model": "cbma",
+      "mae_mph": 7.4263,
+      "rmse_mph": 11.5081,
+      "n": 418886
+    },
+    {
+      "cohort": "all",
+      "horizon": "30",
+      "model": "normal",
+      "mae_mph": 7.4376,
+      "rmse_mph": 11.5279,
+      "n": 418886
+    },
+    {
+      "cohort": "all",
+      "horizon": "60",
+      "model": "cbma",
+      "mae_mph": 7.4259,
+      "rmse_mph": 11.4976,
+      "n": 417537
+    },
+    {
+      "cohort": "all",
+      "horizon": "60",
+      "model": "normal",
+      "mae_mph": 7.4373,
+      "rmse_mph": 11.5177,
+      "n": 417537
+    },
+    {
+      "cohort": "all",
+      "horizon": "all",
+      "model": "cbma",
+      "mae_mph": 7.4262,
+      "rmse_mph": 11.4971,
+      "n": 1251684
+    },
+    {
+      "cohort": "all",
+      "horizon": "all",
+      "model": "normal",
+      "mae_mph": 7.4376,
+      "rmse_mph": 11.5174,
+      "n": 1251684
+    },
+    {
+      "cohort": "event",
+      "horizon": "120",
+      "model": "cbma",
+      "mae_mph": 7.5056,
+      "rmse_mph": 11.7393,
+      "n": 54246
+    },
+    {
+      "cohort": "event",
+      "horizon": "120",
+      "model": "normal",
+      "mae_mph": 7.5941,
+      "rmse_mph": 11.8951,
+      "n": 54246
+    },
+    {
+      "cohort": "event",
+      "horizon": "30",
+      "model": "cbma",
+      "mae_mph": 7.5217,
+      "rmse_mph": 11.7886,
+      "n": 54667
+    },
+    {
+      "cohort": "event",
+      "horizon": "30",
+      "model": "normal",
+      "mae_mph": 7.6083,
+      "rmse_mph": 11.9359,
+      "n": 54667
+    },
+    {
+      "cohort": "event",
+      "horizon": "60",
+      "model": "cbma",
+      "mae_mph": 7.5212,
+      "rmse_mph": 11.7779,
+      "n": 54546
+    },
+    {
+      "cohort": "event",
+      "horizon": "60",
+      "model": "normal",
+      "mae_mph": 7.6082,
+      "rmse_mph": 11.9274,
+      "n": 54546
+    },
+    {
+      "cohort": "event",
+      "horizon": "all",
+      "model": "cbma",
+      "mae_mph": 7.5162,
+      "rmse_mph": 11.7687,
+      "n": 163459
+    },
+    {
+      "cohort": "event",
+      "horizon": "all",
+      "model": "normal",
+      "mae_mph": 7.6036,
+      "rmse_mph": 11.9195,
+      "n": 163459
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "120",
+      "model": "cbma",
+      "mae_mph": 7.4144,
+      "rmse_mph": 11.4469,
+      "n": 361015
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "120",
+      "model": "normal",
+      "mae_mph": 7.4144,
+      "rmse_mph": 11.4469,
+      "n": 361015
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "30",
+      "model": "cbma",
+      "mae_mph": 7.412,
+      "rmse_mph": 11.4654,
+      "n": 364219
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "30",
+      "model": "normal",
+      "mae_mph": 7.412,
+      "rmse_mph": 11.4654,
+      "n": 364219
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "60",
+      "model": "cbma",
+      "mae_mph": 7.4116,
+      "rmse_mph": 11.4548,
+      "n": 362991
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "60",
+      "model": "normal",
+      "mae_mph": 7.4116,
+      "rmse_mph": 11.4548,
+      "n": 362991
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "all",
+      "model": "cbma",
+      "mae_mph": 7.4126,
+      "rmse_mph": 11.4558,
+      "n": 1088225
+    },
+    {
+      "cohort": "ordinary",
+      "horizon": "all",
+      "model": "normal",
+      "mae_mph": 7.4126,
+      "rmse_mph": 11.4558,
+      "n": 1088225
+    }
+  ],
+  "event_group_macro": {
+    "normal": {
+      "event_group_macro_mae_mph": 7.9311,
+      "distinct_event_groups": 1237
+    },
+    "cbma": {
+      "event_group_macro_mae_mph": 7.8119,
+      "distinct_event_groups": 1237
+    }
+  },
+  "notes": [
+    "Both baselines use identical test observations.",
+    "Ordinary examples get 0 adjustment under both; differences are on event examples.",
+    "Event adjustment is a TRAINING-only residual mean with road_type->type->0 fallback.",
+    "Overlapping events handled as a combined event_types label, not summed.",
+    "Associations only; not causal event effects. Events with no slowdown are included.",
+    "Retrospective availability assumption (metadata known >=60 min before issue) is ASSUMED, not verified."
+  ]
+}

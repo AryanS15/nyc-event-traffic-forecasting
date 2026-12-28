@@ -1,0 +1,119 @@
+link_id,link_name,borough,distance_m,relationship,closure_confidence,geometry_status,hist_valid_fraction,coverage_class,nov1_bins,nov1_positive_bins
+4456476,TBB N QUEENS ANCHORAGE - MANHATTAN LIFT SPAN,Queens,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.6322,usable_ge50pct,56,0
+4456479,BE S TBB EXIT RAMP - MANHATTAN LIFT SPAN,Queens,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.6178,usable_ge50pct,56,0
+4456481,TBB S MANHATTAN LIFT SPAN - QUEENS ANCHORAGE,Queens,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.6319,usable_ge50pct,56,0
+4616255,MDE N RFK Bridge - 142nd St,Bronx,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.0,dead_all_zero,56,0
+4616257,BQE N ATLANTIC AVENUE - LEONARD STREET,Brooklyn,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9968,usable_ge50pct,56,56
+4616271,BQE S LEONARD STREET - ATLANTIC AVENUE,Brooklyn,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9964,usable_ge50pct,56,56
+4616318,GOW N 7TH AVENUE - 9TH STREET,Brooklyn,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9979,usable_ge50pct,56,56
+4616319,GOW S 9TH STREET - 7TH AVENUE,Brooklyn,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9974,usable_ge50pct,56,42
+4616329,FDR N 25th - 63rd St,Manhattan,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.99,usable_ge50pct,56,56
+4616332,FDR S 63rd - 25th St,Manhattan,0.0,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9839,usable_ge50pct,56,56
+4763649,VNB W BROOKLYN GANTRY UPPER LEVEL - SI GANTRY UPPER LEVEL,Brooklyn,0.0,race_infrastructure,on_course_likely_closed,recovered,0.0,dead_all_zero,56,0
+4763655,GOW S VNB W 92ND STREET - BKLYN GANTRY UPPER LEVEL,Brooklyn,0.0,race_infrastructure,on_course_likely_closed,recovered,0.0,dead_all_zero,56,0
+4763657,GOW S VNB W 92ND STREET - BKLYN GANTRY LOWER LEVEL,Brooklyn,0.0,race_infrastructure,on_course_likely_closed,recovered,0.0,dead_all_zero,56,0
+4616226,GOW S 7TH AVENUE - 92ND STREET,Brooklyn,2.6,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9956,usable_ge50pct,56,44
+4763650,SIE E VNB E FINGERBOARD ROAD - SI GANTRY LOWER LEVEL,Staten Island,3.7,race_infrastructure,on_course_likely_closed,recovered,0.0,dead_all_zero,56,0
+4616220,GOW N 92ND STREET - 7TH AVENUE,Brooklyn,5.4,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.9972,usable_ge50pct,56,42
+4763652,VNB E SI GANTRY UPPER LEVEL - BROOKLYN GANTRY UPPER LEVEL,Brooklyn,8.2,race_infrastructure,on_course_likely_closed,recovered,0.0,dead_all_zero,56,0
+4456452,TBB W - FDR S MANHATTAN TRUSS - E116TH STREET,Manhattan,17.7,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.6165,usable_ge50pct,56,0
+4456450,FDR N - TBB E 116TH STREET - MANHATTAN TRUSS,Manhattan,24.9,adjacent_highway_status_UNKNOWN,unknown_no_official_schedule,recovered,0.5614,usable_ge50pct,56,0
+4456511,QMT E Manhattan Side - Toll Plaza,Manhattan,148.5,nearby_<=150m,unknown_no_official_schedule,recovered,0.8725,usable_ge50pct,56,11
+4456510,QMT W Toll Plaza - Manhattan Side,Queens,176.0,nearby_<=500m,unknown_no_official_schedule,recovered,0.8474,usable_ge50pct,56,5
+4616206,SIE W FINGERBOARD ROAD - CLOVE ROAD,Staten Island,653.6,nearby_<=1000m,unknown_no_official_schedule,recovered,0.9701,usable_ge50pct,56,35
+4616192,SIE E CLOVE ROAD - FINGERBOARD ROAD,Staten Island,654.9,nearby_<=1000m,unknown_no_official_schedule,recovered,0.85,usable_ge50pct,56,18
+4456477,MDE S TBB EXIT RAMP - QUEENS ANCHORAGE,Queens,823.8,nearby_<=1000m,unknown_no_official_schedule,recovered,0.631,usable_ge50pct,56,0
+4456478,BE S TBB EXIT RAMP - QUEENS ANCHORAGE,Queens,828.6,nearby_<=1000m,unknown_no_official_schedule,recovered,0.6307,usable_ge50pct,56,0
+4616225,TBB N QUEENS ANCHORAGE - BE N,Queens,851.7,nearby_<=1000m,unknown_no_official_schedule,recovered,0.631,usable_ge50pct,56,0
+4620343,Westside Hwy N 57th St - GWB,Manhattan,1137.0,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616346,Westside Hwy S GWB - 57th St,Manhattan,1152.4,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616323,12th Ave S 57th St - 45th St,Manhattan,1157.4,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616333,FDR S 25th St - Catherine Slip,Manhattan,1178.4,far_>1000m,far_not_relevant,recovered,0.9252,usable_ge50pct,56,55
+4616229,BQE S - GOW S ALTANTIC AVENUE - 9TH STREET,Brooklyn,1218.6,far_>1000m,far_not_relevant,recovered,0.9973,usable_ge50pct,56,56
+4616340,BQE N Atlantic Ave - MAN Bridge Manhattan Side,Manhattan,1430.9,far_>1000m,far_not_relevant,recovered,0.9096,usable_ge50pct,56,56
+4616324,12th ave @ 45th - 11 ave ganservoort st,Manhattan,1584.6,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4456502,BBT E Manhattan Portal - Toll Plaza,Manhattan,1666.9,far_>1000m,far_not_relevant,recovered,0.8534,usable_ge50pct,56,5
+4456501,BBT W Toll Plaza - Manhattan Portal,Manhattan,1718.1,far_>1000m,far_not_relevant,recovered,0.8077,usable_ge50pct,56,4
+4329473,LINCOLN TUNNEL E CENTER TUBE NJ - NY,Manhattan,1727.0,far_>1000m,far_not_relevant,recovered,0.096,intermittent_lt50pct,56,0
+4616339,BQE N Atlantic Ave - BKN Bridge Manhattan Side,Manhattan,1735.9,far_>1000m,far_not_relevant,recovered,0.9896,usable_ge50pct,56,54
+4329472,LINCOLN TUNNEL E SOUTH TUBE - NJ - NY,Manhattan,1741.3,far_>1000m,far_not_relevant,recovered,0.1494,intermittent_lt50pct,56,0
+4329508,LINCOLN TUNNEL W CENTER TUBE NY - NJ,Manhattan,1742.3,far_>1000m,far_not_relevant,recovered,0.0529,intermittent_lt50pct,56,0
+4329507,LINCOLN TUNNEL W NORTH TUBE NY - NJ,Manhattan,1800.1,far_>1000m,far_not_relevant,recovered,0.9537,usable_ge50pct,56,56
+4616337,11th ave n ganservoort - 12th ave @ 40th st,Manhattan,1931.8,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616341,FDR S Catherine Slip - BKN Bridge Manhattan Side,Manhattan,2665.8,far_>1000m,far_not_relevant,recovered,0.8312,usable_ge50pct,56,0
+4616342,BKN Bridge Manhattan Side - FDR N Catherine Slip,Manhattan,2669.6,far_>1000m,far_not_relevant,recovered,0.9421,usable_ge50pct,56,54
+4616193,SIE E BRADLEY AVENUE - CLOVE ROAD,Staten Island,3174.7,far_>1000m,far_not_relevant,recovered,0.557,usable_ge50pct,56,34
+4620330,MDE S HARLEM RIVER PARK - GWB W AMSTERDAM AVENUE LOWER LEVEL,Bronx,3330.3,far_>1000m,far_not_relevant,recovered,0.9339,usable_ge50pct,56,56
+4620314,MDE S HARLEM RIVER PARK - GWB W AMSTERDAM AVENUE UPPER LEVEL,Bronx,3387.8,far_>1000m,far_not_relevant,recovered,0.9329,usable_ge50pct,56,56
+4616309,CBE E AMSTERDAM AVE(U/LVL) - MORRIS AVE,Bronx,3450.5,far_>1000m,far_not_relevant,recovered,0.9037,usable_ge50pct,56,27
+4620331,CBE W MORRIS AVE - GWB W AMSTERDAM AVE (U/LVL),Bronx,3462.7,far_>1000m,far_not_relevant,recovered,0.9292,usable_ge50pct,56,56
+4620332,CBE W MORRIS AVE - GWB W AMSTERDAM AVE (L/LVL),Bronx,3467.8,far_>1000m,far_not_relevant,recovered,0.9309,usable_ge50pct,56,56
+4620298,GWB E LOWER LEVEL PLAZA - CBE E LOWER LEVEL AMSTERDAM AVE,Manhattan,3516.9,far_>1000m,far_not_relevant,recovered,0.972,usable_ge50pct,56,56
+4620310,CBE W U/LEV AMSTERDAM AVE - I95 S EXP LNS,Bronx,3548.9,far_>1000m,far_not_relevant,recovered,0.476,intermittent_lt50pct,56,0
+4620315,CBE W L/LE V AMSTERDAM AVE - I 95 S LOC LNS,Bronx,3565.6,far_>1000m,far_not_relevant,recovered,0.3981,intermittent_lt50pct,56,0
+4616325,11th ave s ganservoort - west st @ spring st,Manhattan,3997.4,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616260,BE S CASTLE HILL AVENUE - STRATFORD AVENUE,Bronx,4392.7,far_>1000m,far_not_relevant,recovered,0.998,usable_ge50pct,56,56
+4616246,BE N STRATFORD AVENUE - CASTLE HILL AVE,Bronx,4393.1,far_>1000m,far_not_relevant,recovered,0.9929,usable_ge50pct,56,56
+4616266,BRP S FORDHAM ROAD - WATSON AVENUE,Bronx,4607.8,far_>1000m,far_not_relevant,recovered,0.5475,usable_ge50pct,56,56
+4616252,BRP N WATSON AVENUE - FORDHAM ROAD,Bronx,4626.7,far_>1000m,far_not_relevant,recovered,0.9936,usable_ge50pct,56,56
+4616267,CBE W CASTLE HILL AVENUE - TAYLOR AVENUE,Bronx,5490.3,far_>1000m,far_not_relevant,recovered,0.9971,usable_ge50pct,56,56
+4616364,LIE W 108TH ST - 84TH ST,Queens,5775.5,far_>1000m,far_not_relevant,recovered,0.9543,usable_ge50pct,56,56
+4362342,LIE E 84TH ST - 108TH ST,Queens,5796.7,far_>1000m,far_not_relevant,recovered,0.8438,usable_ge50pct,56,56
+4616194,SIE E WOOLEY AVENUE - BRADLEY AVENUE,Staten Island,5979.4,far_>1000m,far_not_relevant,recovered,0.4567,intermittent_lt50pct,56,56
+4616208,SIE W BRADLEY AVENUE - WOOLEY AVENUE,Staten Island,5981.5,far_>1000m,far_not_relevant,recovered,0.9957,usable_ge50pct,56,56
+4616247,BE N Castle Hill Avenue - Griswold Ave,Bronx,6463.3,far_>1000m,far_not_relevant,recovered,0.9892,usable_ge50pct,56,56
+4616297,CBE E CASTLE HILL AVE - BE N WATERBURY AVE,Bronx,6502.3,far_>1000m,far_not_relevant,recovered,0.9879,usable_ge50pct,56,56
+4616261,BE S Griswold - Castle Hill Avenue,Bronx,6509.1,far_>1000m,far_not_relevant,recovered,0.9973,usable_ge50pct,56,56
+4616195,SIE E RICHMOND AVENUE - WOOLEY AVENUE,Staten Island,6714.1,far_>1000m,far_not_relevant,recovered,0.9782,usable_ge50pct,56,56
+4616209,SIE W WOOLEY AVENUE - RICHMOND AVENUE,Staten Island,6717.2,far_>1000m,far_not_relevant,recovered,0.995,usable_ge50pct,56,56
+4456496,BWB S Toll Plaza - Queens Anchorage,Bronx,7363.8,far_>1000m,far_not_relevant,recovered,0.9461,usable_ge50pct,56,56
+4456498,HRP S Lafayette Ave - BWB S Toll Plaza,Bronx,7364.0,far_>1000m,far_not_relevant,recovered,0.5216,usable_ge50pct,56,56
+4456497,BWB N Queens Anchorage - Toll Plaza,Queens,7393.5,far_>1000m,far_not_relevant,recovered,0.9676,usable_ge50pct,56,56
+4616305,BWB N Toll Plaza - HRP N Lafayatte Ave,Bronx,7396.8,far_>1000m,far_not_relevant,recovered,0.6242,usable_ge50pct,56,56
+4616196,MLK S - SIE E WALKER STREET - WOOLEY AVENUE,Staten Island,7460.9,far_>1000m,far_not_relevant,recovered,0.8853,usable_ge50pct,56,56
+4616217,SIE W - MLK N WOOLEY AVENUE - WLAKER STREET,Staten Island,7511.9,far_>1000m,far_not_relevant,recovered,0.7833,usable_ge50pct,56,48
+4616250,HRP N LAFAYETTE AVENUE - E TREMONT AVENUE,Bronx,7535.3,far_>1000m,far_not_relevant,recovered,0.8554,usable_ge50pct,56,56
+4616216,SIE E-MLK N RICHMOND AVENUE - WALKER STREET,Staten Island,7566.3,far_>1000m,far_not_relevant,recovered,0.6252,usable_ge50pct,56,56
+4616210,MLK S - SIE W WALKER STREET - RICHMOND AVENUE,Staten Island,7582.6,far_>1000m,far_not_relevant,recovered,0.7063,usable_ge50pct,56,56
+4329499,MLK N WALKER STREET - NJ ROUTE 169,Staten Island,7760.5,far_>1000m,far_not_relevant,recovered,0.1297,intermittent_lt50pct,56,0
+4616282,ROUTE 169 S - MLK WALKER STREET,Staten Island,7772.5,far_>1000m,far_not_relevant,recovered,0.1297,intermittent_lt50pct,56,0
+4616312,BWB S Queens Anchorage - WSE S Exit 14 (Linden Pl),Queens,8155.9,far_>1000m,far_not_relevant,recovered,0.7797,usable_ge50pct,56,56
+4456500,Whitestone Expwy N Exit 14 (Linden Pl) - BWB N Queens Anchorage,Queens,8169.5,far_>1000m,far_not_relevant,recovered,0.8884,usable_ge50pct,56,56
+4616211,SIE W RICHMOND AVENUE - SOUTH AVENUE,Staten Island,8212.0,far_>1000m,far_not_relevant,recovered,0.9939,usable_ge50pct,56,56
+4616197,SIE E SOUTH AVENUE - RICHMOND AVENUE,Staten Island,8215.8,far_>1000m,far_not_relevant,recovered,0.9942,usable_ge50pct,56,56
+4616239,Whitestone Expwy S Exit 14 (Linden Pl) - VWE S MP8.65 (Exit 13 Northern Blvd),Queens,8487.7,far_>1000m,far_not_relevant,recovered,0.9956,usable_ge50pct,56,56
+4616228,I-87 NYST S Exit 1 - MDE S Van Cortlandt Park,Bronx,8507.2,far_>1000m,far_not_relevant,recovered,0.9097,usable_ge50pct,56,56
+4616300,VWE N MP8.64 (Exit 13 Northern Blvd) - Whitestone Expwy Exit 14 (Linden Pl),Queens,8511.0,far_>1000m,far_not_relevant,recovered,0.9989,usable_ge50pct,56,56
+4575278,MDE N VAN CORTLAND PARK - NYST N EXIT 1 (MP.48),Bronx,8513.5,far_>1000m,far_not_relevant,recovered,0.9283,usable_ge50pct,56,56
+4616241,VWE S MP8.65 (Exit 13 Northern Blvd) - MP6.39 (Exit 11 Jewel Ave),Queens,8626.7,far_>1000m,far_not_relevant,recovered,0.9939,usable_ge50pct,56,56
+4616320,CIP N TNB - Whitestone Expwy S Exit 14 (Linden Pl),Queens,8640.1,far_>1000m,far_not_relevant,recovered,0.9108,usable_ge50pct,56,44
+4616299,VWE N MP6.39 (Exit 11 Jewel Ave) - MP8.65 (Exit 13 Northern Blvd),Queens,8642.9,far_>1000m,far_not_relevant,recovered,0.9971,usable_ge50pct,56,56
+4616199,SIE W - WSE S SOUTH AVENUE - SOUTH AVENUE,Staten Island,9290.8,far_>1000m,far_not_relevant,recovered,0.9921,usable_ge50pct,56,56
+4616198,WSE N-SIE E SOUTH AVENUE - SOUTH AVENUE,Staten Island,9295.5,far_>1000m,far_not_relevant,recovered,0.9935,usable_ge50pct,56,56
+4616259,VWE S MP6.39 (Exit 11 Jewel Ave) - MP4.63 (Exit 6 Jamaica Ave),Queens,9434.4,far_>1000m,far_not_relevant,recovered,0.9347,usable_ge50pct,56,53
+4616298,VWE N MP4.63 (Exit 6 - Jamaica Ave) - MP6.39 (Exit 11 Jewel Ave),Queens,9453.5,far_>1000m,far_not_relevant,recovered,0.8959,usable_ge50pct,56,56
+4456506,TNB S Toll Plaza - Queens Anchorage,Queens,10165.8,far_>1000m,far_not_relevant,recovered,0.9437,usable_ge50pct,56,56
+4456505,TNB N Queens Anchorage - Toll Plaza,Queens,10174.9,far_>1000m,far_not_relevant,recovered,0.6515,usable_ge50pct,56,0
+4616212,WSE N VICTORY BLVD - SOUTH AVENUE,Staten Island,10646.2,far_>1000m,far_not_relevant,recovered,0.9626,usable_ge50pct,56,56
+4616200,WSE S SOUTH AVENUE - VICTORY BOULEVARD,Staten Island,10669.9,far_>1000m,far_not_relevant,recovered,0.9533,usable_ge50pct,56,56
+4362314,TNB S Qns Anchorage - CIP S @ TNB,Queens,11099.0,far_>1000m,far_not_relevant,recovered,0.7552,usable_ge50pct,56,56
+4456483,CIP N ramp to TNB - TNB Queens Anchorage,Queens,11115.2,far_>1000m,far_not_relevant,recovered,0.7854,usable_ge50pct,56,0
+4616213,WSE N ARDEN AVENUE - VICTORY BLVD,Staten Island,11183.2,far_>1000m,far_not_relevant,recovered,0.7632,usable_ge50pct,56,56
+4616201,WSE S VICTORY BOULEVARD - ARDEN AVENUE,Staten Island,11210.0,far_>1000m,far_not_relevant,recovered,0.762,usable_ge50pct,56,56
+4362250,CVE NB GCP - WILLETS PT BLVD,Queens,11520.2,far_>1000m,far_not_relevant,recovered,0.9228,usable_ge50pct,56,53
+4616272,VWE S MP4.63 (Exit 6 Jamaica Ave) - MP2.66 (Exit 2 Roackaway Blvd),Queens,11603.3,far_>1000m,far_not_relevant,recovered,0.956,usable_ge50pct,56,53
+4616357,Belt Pkwy W JFK Expressway - VWE N Jamaica Ave,Queens,11611.5,far_>1000m,far_not_relevant,recovered,0.989,usable_ge50pct,56,56
+4616214,WSE N BLOOMUINGDALE ROAD - ARDEN AVENUE,Staten Island,12518.3,far_>1000m,far_not_relevant,recovered,0.7294,usable_ge50pct,56,56
+4616202,WSE S ARDEN AVENUE - BLOOMINGDALE ROAD,Staten Island,12526.7,far_>1000m,far_not_relevant,recovered,0.7297,usable_ge50pct,56,56
+4616276,VWE S MP2.66 (Exit 2 Rockaway Blvd) - Belt Pkwy E 182nd St,Queens,13073.4,far_>1000m,far_not_relevant,recovered,0.9562,usable_ge50pct,56,53
+4362249,LIE WB LITTLE NECK PKWY - NB CIP,Queens,14288.0,far_>1000m,far_not_relevant,recovered,0.9793,usable_ge50pct,56,56
+4616356,Belt Pkwy W 182nd St - JFK Expressway,Queens,14486.1,far_>1000m,far_not_relevant,recovered,0.9468,usable_ge50pct,56,56
+4616203,WSE S BLLOMINGDALE ROAD - TYRELLAN AVENUE,Staten Island,14687.0,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616215,WSE N TYRELLAN AVENUE - BLOOMINGDALE ROAD,Staten Island,14695.1,far_>1000m,far_not_relevant,recovered,0.0,dead_all_zero,56,0
+4616351,CIP N Hempstead Tpk - LIE,Queens,15765.4,far_>1000m,far_not_relevant,recovered,0.9486,usable_ge50pct,56,54
+4362251,LIE WB LITTLE NECK PKWY - NB CVE,Queens,16306.3,far_>1000m,far_not_relevant,recovered,0.9931,usable_ge50pct,56,56
+4616355,Belt Pkwy E 182nd St - Laurelton Pkwy N @ SSP,Queens,16492.8,far_>1000m,far_not_relevant,recovered,0.9736,usable_ge50pct,56,55
+4616354,Laurelton Pkwy S @ SSP - Belt Pkwy W 182nd St,Queens,16493.1,far_>1000m,far_not_relevant,recovered,0.9696,usable_ge50pct,56,56
+4616350,CIP S LIE - Hempstead Tpk,Queens,16939.2,far_>1000m,far_not_relevant,recovered,0.9896,usable_ge50pct,56,56
+4616352,CIP S Hempstead Tpk - Laurelton Pkwy @ SSP,Queens,18305.1,far_>1000m,far_not_relevant,recovered,0.9709,usable_ge50pct,56,56
+4616353,Laurelton Pkwy N @ SSP - CIP N Hempstead Tpk,Queens,18442.6,far_>1000m,far_not_relevant,recovered,0.9856,usable_ge50pct,56,55

@@ -1,0 +1,12 @@
+{
+  "n_common_pairs": 13083,
+  "n_october_pairs": 13692,
+  "n_v2_pairs": 13330,
+  "jaccard": 0.939,
+  "common_median_oct": -7.97,
+  "common_median_v2": -7.54,
+  "common_median_delta_oct_minus_v2": -0.27,
+  "exposed_common_median_oct": -6.5,
+  "exposed_common_median_v2": -5.85,
+  "interpretation": "On the COMMON pairs, october_minus_v2 isolates the BASELINE effect (Oct pre-race vs Nov post-race). Differences in the full-sample medians also reflect which pairs are eligible."
+}

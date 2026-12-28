@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "C": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "epsilon": [
+    0.0,
+    0.5,
+    2.0
+  ],
+  "max_iter": 20000,
+  "tol": 0.0001,
+  "training_cap": 250000,
+  "validation_cap": 100000,
+  "selection": "validation MAE",
+  "units": "mph assumption inherited; not independently confirmed",
+  "timezone": "America/New_York assumption inherited",
+  "scope": "same full held-out observations as boosted trees",
+  "sampling": "Reuse existing tree sample and add one training row for every uncovered primary event."
+}

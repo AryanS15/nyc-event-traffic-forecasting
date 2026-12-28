@@ -1,0 +1,21 @@
+{
+  "n_common_pairs": 13083,
+  "aggregate_median_oct": -7.968,
+  "aggregate_median_nov": -7.544,
+  "difference_of_aggregate_medians_pp": -0.424,
+  "median_of_paired_differences_pp": -0.273,
+  "explanation": "The reported -0.27 pp is the DIFFERENCE OF AGGREGATE MEDIANS (median of Oct diffs minus median of Nov diffs). It is NOT the median of paired per-pair differences, which is reported separately here.",
+  "paired_diff_quantiles_pp": {
+    "0.05": -15.11,
+    "0.25": -5.69,
+    "0.5": -0.27,
+    "0.75": 3.9,
+    "0.95": 12.7
+  },
+  "paired_abs_mean_pp": 6.44,
+  "paired_abs_median_pp": 4.8,
+  "frac_abs_change_gt_5pp": 0.484,
+  "frac_abs_change_gt_10pp": 0.207,
+  "frac_direction_flips": 0.079,
+  "hides_large_individual_changes": true
+}

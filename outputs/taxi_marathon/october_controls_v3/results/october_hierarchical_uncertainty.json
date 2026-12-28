@@ -1,0 +1,12 @@
+{
+  "statistic": "course-exposed race-window duration diff %, equal-year, PRE-RACE Oct controls",
+  "design": "resample YEARS then CONTROL DAYS within year; rebuild baselines",
+  "n_years": 15,
+  "point_equal_year": -7.13,
+  "ci95": [
+    -9.05,
+    -5.24
+  ],
+  "captures": "between-year + control-day sampling",
+  "cannot_capture": "one marathon day/yr; weather/other confounders; zone-sharing dependence"
+}

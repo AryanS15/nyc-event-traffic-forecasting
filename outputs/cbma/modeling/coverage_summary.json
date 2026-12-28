@@ -1,0 +1,50 @@
+{
+  "measured_roads_total": 110,
+  "roads_event_associated": 81,
+  "roads_with_attached_occurrence_150m": 83,
+  "usable_roads_ge_50pct_coverage": 98,
+  "intermittent_roads_lt_50pct_coverage": 12,
+  "intermittent_road_ids": [
+    "4329472",
+    "4329473",
+    "4329499",
+    "4329508",
+    "4456450",
+    "4456498",
+    "4616193",
+    "4616194",
+    "4616282",
+    "4616305",
+    "4620310",
+    "4620315"
+  ],
+  "distinct_matched_events": 8254,
+  "distinct_matched_occurrences": 36378,
+  "distinct_matched_venues_geometries": 83,
+  "event_type_match_counts": {
+    "Sport - Youth": 144530,
+    "Sport - Adult": 37232,
+    "Special Event": 8327,
+    "Athletic Race / Tour": 14,
+    "Parade": 4,
+    "Religious Event": 2
+  },
+  "geocoding_confidence_counts": {
+    "medium_structured_match": 61659,
+    "high_identifier_match": 34649,
+    "approximate_property_only": 67192
+  },
+  "distinct_venue_geometries_coordinated": 3087,
+  "unresolved_or_partial_location_rows": 155645,
+  "before_during_after_test_bin_counts": {
+    "before": 42282,
+    "during": 89955,
+    "after": 42952
+  },
+  "occurrence_windows_with_test_bins": 5418,
+  "coverage_caveats": [
+    "Monitored network is sparse (110 measured roads) vs city-wide events; only events near a monitored road can be assessed.",
+    "Intermittent roads kept (not zero-filled); missing readings are absent bins, not zero speed. Legitimate slowdowns retained (positive speeds kept).",
+    "Proximity is association, not confirmed impact."
+  ]
+}

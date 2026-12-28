@@ -1,0 +1,19 @@
+{
+  "unique_forecast_keys": true,
+  "exact_horizons": true,
+  "disjoint_targets": true,
+  "disjoint_primary_events": true,
+  "identical_model_test_examples": true,
+  "examples_by_split": {
+    "test": 2063819,
+    "train": 5185979,
+    "validation": 1113129
+  },
+  "event_examples_by_split": {
+    "test": 409775,
+    "train": 969634,
+    "validation": 245400
+  },
+  "test_roads": 93,
+  "test_primary_events": 1864
+}

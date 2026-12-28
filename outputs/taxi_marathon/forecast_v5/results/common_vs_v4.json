@@ -1,0 +1,8 @@
+{
+  "n_common": 2508,
+  "v4_cat_noevent_mae": 1.422,
+  "v4_cat_event_mae": 1.467,
+  "v5_A_noevent_mae": 1.478,
+  "v5_C_flag_course_mae": 1.432,
+  "note": "v4 ref=operational(all-October, leaky for ordinary rows but safe for marathon eval); v5 ref=rolling(strict prior). Same marathon eval keys."
+}

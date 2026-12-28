@@ -1,0 +1,56 @@
+{
+  "pair": "Lenox Hill West(141)->East(140)",
+  "year": 2023,
+  "window": "race_window 07:00-16:59",
+  "direction": "West->East crosstown",
+  "marathon_n": 113,
+  "marathon_dur_min": 14.88,
+  "marathon_dist_mi": 1.7,
+  "october_controls_all": [
+    {
+      "pickup_date": "2023-10-08",
+      "n": 40,
+      "dur_med": 4.92,
+      "dist_med": 0.75
+    },
+    {
+      "pickup_date": "2023-10-15",
+      "n": 41,
+      "dur_med": 4.3,
+      "dist_med": 0.72
+    },
+    {
+      "pickup_date": "2023-10-22",
+      "n": 29,
+      "dur_med": 4.53,
+      "dist_med": 0.77
+    },
+    {
+      "pickup_date": "2023-10-29",
+      "n": 73,
+      "dur_med": 4.58,
+      "dist_med": 0.66
+    }
+  ],
+  "eligible_control_dates": [
+    "2023-10-08",
+    "2023-10-15",
+    "2023-10-29"
+  ],
+  "excluded_control_dates": [
+    "2023-10-22"
+  ],
+  "PRIMARY_eligible_only": {
+    "n_control_days": 3,
+    "baseline_dur_min": 4.58,
+    "baseline_dist_mi": 0.72,
+    "abs_diff_min": 10.3,
+    "pct_diff": 224.7
+  },
+  "SENSITIVITY_all_days": {
+    "n_control_days": 4,
+    "baseline_dur_min": 4.56,
+    "abs_diff_min": 10.32,
+    "pct_diff": 226.5
+  }
+}

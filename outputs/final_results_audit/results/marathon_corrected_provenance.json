@@ -1,0 +1,34 @@
+{
+  "source_file": "/Users/aryansharma/Desktop/Academic NYU/Subjects/Predictive Analytics/Project/PA_Project/outputs/tree_models_xgb/marathon/marathon_predictions.parquet",
+  "rows_in_source": 839,
+  "rows_excluded_dst": 8,
+  "rows_retained_clean": 831,
+  "retained_by_horizon": {
+    "30": 300,
+    "60": 284,
+    "120": 247
+  },
+  "roads_retained": [
+    "4616220",
+    "4616226",
+    "4616257",
+    "4616271",
+    "4616318",
+    "4616319",
+    "4616329",
+    "4616332"
+  ],
+  "in_window_corrected_rows": 631,
+  "in_window_by_horizon": {
+    "30": 212,
+    "60": 212,
+    "120": 207
+  },
+  "defects_fixed": [
+    "in_window year-1900 datetime bug (marathon never encoded)",
+    "sentinel category ''->'none', venue ''->'none', distance 9e9->2000",
+    "duration 9.0 hours -> 540.0 minutes",
+    "8 DST-crossing examples excluded (true UTC gap 180 min labeled horizon=120)"
+  ],
+  "event_duration_min": 540.0
+}

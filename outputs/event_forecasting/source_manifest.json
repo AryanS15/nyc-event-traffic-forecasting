@@ -1,0 +1,26 @@
+[
+  {
+    "file": "permit_areas.json",
+    "url": "https://data.cityofnewyork.us/resource/c5vm-g2dk.json?$limit=50000",
+    "bytes": 21677119,
+    "sha256": "8865ed134d836940108bcafac46179b61bbf5a95bbb349f76f29835e14dce4db"
+  },
+  {
+    "file": "road_geometry.json",
+    "url": "https://data.cityofnewyork.us/resource/i4gi-tjb9.json?$select=link_id,encoded_poly_line,link_name,borough&$limit=500",
+    "bytes": 100957,
+    "sha256": "b1a043de8340877c8b679c76cc642ad41230dcb1e6df2d75b3e749436b49639d"
+  },
+  {
+    "file": "traffic_metadata.json",
+    "url": "https://data.cityofnewyork.us/api/views/i4gi-tjb9.json",
+    "bytes": 31507,
+    "sha256": "d57cb96b32e9ecd6f74ba0525e562e94dbac133e869e65b080b9aa128dec9259"
+  },
+  {
+    "file": "parks.json",
+    "url": "https://data.cityofnewyork.us/resource/enfh-gkve.json?$limit=5000",
+    "bytes": 7864200,
+    "sha256": "7bb6f363e8ee3a6d3e3206f2fe588458dc53419f08a510ce60df512f775ebc8b"
+  }
+]

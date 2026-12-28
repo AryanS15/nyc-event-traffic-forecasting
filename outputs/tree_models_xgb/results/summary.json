@@ -1,0 +1,36 @@
+{
+  "experiment": "matched XGBoost (no_event/event/schedule), reused CatBoost examples+splits+sample rows",
+  "reused_from": "outputs/event_forecasting/results (examples, splits, train/val rows, CBMA def)",
+  "test_examples": 2063819,
+  "test_roads": 93,
+  "test_primary_events": 1865,
+  "all_period_mae": {
+    "30": {
+      "pred_cbma": 8.1126,
+      "pred_event": 6.0984,
+      "pred_no_event": 5.7232,
+      "pred_normal": 8.1081,
+      "pred_schedule": 8.1702
+    },
+    "60": {
+      "pred_cbma": 8.099,
+      "pred_event": 6.4745,
+      "pred_no_event": 6.2803,
+      "pred_normal": 8.0942,
+      "pred_schedule": 8.1562
+    },
+    "120": {
+      "pred_cbma": 8.0978,
+      "pred_event": 7.0522,
+      "pred_no_event": 7.0361,
+      "pred_normal": 8.093,
+      "pred_schedule": 8.1533
+    }
+  },
+  "event_features_helped_all": {
+    "30": false,
+    "60": false,
+    "120": false
+  },
+  "library_diff_note": "XGBoost native categorical vs CatBoost internal ordered target encoding; same features/examples/splits/budget otherwise."
+}

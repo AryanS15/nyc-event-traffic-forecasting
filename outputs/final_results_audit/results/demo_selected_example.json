@@ -1,0 +1,43 @@
+{
+  "road": "4616271",
+  "link_name": "BQE S LEONARD STREET - ATLANTIC AVENUE",
+  "borough": "Brooklyn",
+  "direction": "southbound",
+  "endpoints": "BQE S LEONARD STREET - ATLANTIC AVENUE",
+  "issue_local": "05:45",
+  "target_local": "06:45",
+  "issue_utc": "2026-11-01 10:45:00+00:00",
+  "target_utc": "2026-11-01 11:45:00+00:00",
+  "horizon_min": 60,
+  "true_gap_min": 60.0,
+  "marathon_features": {
+    "category": "Athletic Race / Tour",
+    "venue": "MARATHON_2026",
+    "distance_m": 0.0,
+    "relative_min_from_start": -75.0,
+    "duration_min": 540.0,
+    "event_count": 1
+  },
+  "recent_mph": 33.55,
+  "past30_mph": 33.96,
+  "normal_mph": 44.42,
+  "actual_mph": 36.86,
+  "pred_no_event_mph": 36.26,
+  "pred_event_mph": 36.77,
+  "abs_err_no_event_mph": 0.6,
+  "abs_err_event_mph": 0.098,
+  "link_length_mi": 4.2377,
+  "link_length_note": "mph: supported but UNCONFIRMED (source dictionary states no unit; value quantization is integer km/h converted to mph). Length: geometry-derived in EPSG:2263 (NY State Plane ft), approximate; no authoritative link-length field exists in source metadata.",
+  "traversal_min": {
+    "no_event": 7.01,
+    "event": 6.92,
+    "observed_derived": 6.9,
+    "normal_reference": 5.72
+  },
+  "traversal_comparisons_min": {
+    "A_event_minus_no_event": -0.1,
+    "B_event_minus_normal": 1.19,
+    "C_observed_minus_normal": 1.17
+  },
+  "selection_note": "Retrospective, illustrative covered-road section. Chosen as event-closer + genuine slowdown + neighbor-supported + lowest local volatility. NOT representative of overall performance."
+}

@@ -1,0 +1,210 @@
+{
+  "note": "EXPLORATORY, retrospective; 2026 marathon already inspected. No refit; no tuning on test/marathon. No local passage/closure timing invented.",
+  "in_window_bug_root_cause": "target time built via datetime.strptime(\"HH:MM\") -> year-1900 naive datetime; compared to 2026 EVT_START -> window always False; relative garbage. Saved in_window entirely False; original marathon event inputs INVALID (diagnostic only).",
+  "no_event_model_file_hash_identical": false,
+  "no_event_model_predictions_identical": true,
+  "no_event_note": "The two no_event .cbm files differ only in embedded metadata (hash differs) but produce identical predictions (max |diff| = 0). Correct: the geometry correction touches only event features.",
+  "rows": 839,
+  "event_matched_rows_fixed": 631,
+  "metrics_2x2": [
+    {
+      "horizon": 30,
+      "cell": "normal",
+      "n": 300,
+      "roads": 8,
+      "mae": 9.5037,
+      "rmse": 13.0045,
+      "pct_vs_normal": 0.0
+    },
+    {
+      "horizon": 30,
+      "cell": "no_event",
+      "n": 300,
+      "roads": 8,
+      "mae": 5.2835,
+      "rmse": 7.4037,
+      "pct_vs_normal": 44.41
+    },
+    {
+      "horizon": 30,
+      "cell": "v1_event__orig_inputs",
+      "n": 300,
+      "roads": 8,
+      "mae": 5.5601,
+      "rmse": 7.5996,
+      "pct_vs_normal": 41.5
+    },
+    {
+      "horizon": 30,
+      "cell": "v1_event__fixed_inputs",
+      "n": 300,
+      "roads": 8,
+      "mae": 5.1702,
+      "rmse": 7.49,
+      "pct_vs_normal": 45.6
+    },
+    {
+      "horizon": 30,
+      "cell": "v2_event__orig_inputs",
+      "n": 300,
+      "roads": 8,
+      "mae": 5.545,
+      "rmse": 7.6173,
+      "pct_vs_normal": 41.65
+    },
+    {
+      "horizon": 30,
+      "cell": "v2_event__fixed_inputs",
+      "n": 300,
+      "roads": 8,
+      "mae": 5.3585,
+      "rmse": 7.5596,
+      "pct_vs_normal": 43.62
+    },
+    {
+      "horizon": 60,
+      "cell": "normal",
+      "n": 284,
+      "roads": 8,
+      "mae": 9.7164,
+      "rmse": 13.2047,
+      "pct_vs_normal": 0.0
+    },
+    {
+      "horizon": 60,
+      "cell": "no_event",
+      "n": 284,
+      "roads": 8,
+      "mae": 6.1116,
+      "rmse": 8.2913,
+      "pct_vs_normal": 37.1
+    },
+    {
+      "horizon": 60,
+      "cell": "v1_event__orig_inputs",
+      "n": 284,
+      "roads": 8,
+      "mae": 6.3274,
+      "rmse": 8.4568,
+      "pct_vs_normal": 34.88
+    },
+    {
+      "horizon": 60,
+      "cell": "v1_event__fixed_inputs",
+      "n": 284,
+      "roads": 8,
+      "mae": 5.7464,
+      "rmse": 8.2028,
+      "pct_vs_normal": 40.86
+    },
+    {
+      "horizon": 60,
+      "cell": "v2_event__orig_inputs",
+      "n": 284,
+      "roads": 8,
+      "mae": 6.3608,
+      "rmse": 8.5184,
+      "pct_vs_normal": 34.54
+    },
+    {
+      "horizon": 60,
+      "cell": "v2_event__fixed_inputs",
+      "n": 284,
+      "roads": 8,
+      "mae": 6.1286,
+      "rmse": 8.3978,
+      "pct_vs_normal": 36.93
+    },
+    {
+      "horizon": 120,
+      "cell": "normal",
+      "n": 255,
+      "roads": 8,
+      "mae": 9.789,
+      "rmse": 12.9636,
+      "pct_vs_normal": 0.0
+    },
+    {
+      "horizon": 120,
+      "cell": "no_event",
+      "n": 255,
+      "roads": 8,
+      "mae": 7.2882,
+      "rmse": 9.5825,
+      "pct_vs_normal": 25.55
+    },
+    {
+      "horizon": 120,
+      "cell": "v1_event__orig_inputs",
+      "n": 255,
+      "roads": 8,
+      "mae": 7.5676,
+      "rmse": 9.816,
+      "pct_vs_normal": 22.69
+    },
+    {
+      "horizon": 120,
+      "cell": "v1_event__fixed_inputs",
+      "n": 255,
+      "roads": 8,
+      "mae": 6.9378,
+      "rmse": 9.5063,
+      "pct_vs_normal": 29.13
+    },
+    {
+      "horizon": 120,
+      "cell": "v2_event__orig_inputs",
+      "n": 255,
+      "roads": 8,
+      "mae": 7.4951,
+      "rmse": 9.7327,
+      "pct_vs_normal": 23.43
+    },
+    {
+      "horizon": 120,
+      "cell": "v2_event__fixed_inputs",
+      "n": 255,
+      "roads": 8,
+      "mae": 7.2507,
+      "rmse": 9.5854,
+      "pct_vs_normal": 25.93
+    }
+  ],
+  "attribution": [
+    {
+      "horizon": 30,
+      "inference_effect_v1(mae fixed-orig)": -0.3899,
+      "inference_effect_v2(mae fixed-orig)": -0.1865,
+      "training_effect_fixed(mae v2-v1)": 0.1883,
+      "training_effect_orig(mae v2-v1)": -0.0151,
+      "v2event_fixed_minus_noevent": 0.075
+    },
+    {
+      "horizon": 60,
+      "inference_effect_v1(mae fixed-orig)": -0.581,
+      "inference_effect_v2(mae fixed-orig)": -0.2322,
+      "training_effect_fixed(mae v2-v1)": 0.3822,
+      "training_effect_orig(mae v2-v1)": 0.0334,
+      "v2event_fixed_minus_noevent": 0.017
+    },
+    {
+      "horizon": 120,
+      "inference_effect_v1(mae fixed-orig)": -0.6298,
+      "inference_effect_v2(mae fixed-orig)": -0.2444,
+      "training_effect_fixed(mae v2-v1)": 0.3129,
+      "training_effect_orig(mae v2-v1)": -0.0725,
+      "v2event_fixed_minus_noevent": -0.0375
+    }
+  ],
+  "impossible_negative_speed_predictions": {
+    "1_event__orig": 0,
+    "1_event__fixed": 0,
+    "2_event__orig": 0,
+    "2_event__fixed": 0,
+    "o_event": 0
+  },
+  "confounds_in_original_v1v2_comparison": [
+    "v1 marathon eval used INVALID event inputs (in_window always False; distance=9e9; category=\"\") while v2 eval used corrected inputs -> training vs inference were changed together.",
+    "v1 used no-event sentinel category=\"\" distance=9e9; train.py/v2 use \"none\"/2000 -> out-of-distribution inputs to v1 event model in the original case."
+  ]
+}

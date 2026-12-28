@@ -1,0 +1,16 @@
+link_id,link_name,borough,total_observations,zero_zero_observations,zero_zero_percentage,longest_all_zero_streak_days,streak_start,streak_end,action
+4616203,WSE S BLLOMINGDALE ROAD - TYRELLAN AVENUE,Staten Island,99649,99649,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616215,WSE N TYRELLAN AVENUE - BLOOMINGDALE ROAD,Staten Island,99649,99649,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616255,MDE N RFK Bridge - 142nd St,Bronx,99651,99651,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616323,12th Ave S 57th St - 45th St,Manhattan,99663,99663,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616324,12th ave @ 45th - 11 ave ganservoort st,Manhattan,99655,99655,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616325,11th ave s ganservoort - west st @ spring st,Manhattan,99659,99659,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616337,11th ave n ganservoort - 12th ave @ 40th st,Manhattan,99662,99662,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616338,12th Ave N 40th - 57th St,Manhattan,99653,99653,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4616346,Westside Hwy S GWB - 57th St,Manhattan,99649,99649,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4620343,Westside Hwy N 57th St - GWB,Manhattan,99233,99233,100.0,199,2025-10-01,2026-04-17,quarantine_pending_sensor_status_and_source_review
+4763649,VNB W BROOKLYN GANTRY UPPER LEVEL - SI GANTRY UPPER LEVEL,Brooklyn,85401,85401,100.0,161,2025-10-01,2026-03-10,quarantine_pending_sensor_status_and_source_review
+4763652,VNB E SI GANTRY UPPER LEVEL - BROOKLYN GANTRY UPPER LEVEL,Brooklyn,85401,85401,100.0,161,2025-10-01,2026-03-10,quarantine_pending_sensor_status_and_source_review
+4763655,GOW S VNB W 92ND STREET - BKLYN GANTRY UPPER LEVEL,Brooklyn,85404,85404,100.0,161,2025-10-01,2026-03-10,quarantine_pending_sensor_status_and_source_review
+4763657,GOW S VNB W 92ND STREET - BKLYN GANTRY LOWER LEVEL,Brooklyn,85404,85404,100.0,161,2025-10-01,2026-03-10,quarantine_pending_sensor_status_and_source_review
+4763650,SIE E VNB E FINGERBOARD ROAD - SI GANTRY LOWER LEVEL,Staten Island,33266,33266,100.0,107,2026-06-16,2026-09-30,quarantine_pending_sensor_status_and_source_review

@@ -1,0 +1,15 @@
+model,horizon,phase,mae_mph,rmse_mph,n
+cbma,120,all,8.4719,13.7618,2704
+cbma,30,all,8.4877,13.5438,3238
+cbma,60,all,8.4591,13.5929,3058
+cbma,all,after,8.6605,14.0212,1865
+cbma,all,all,8.4733,13.6263,9000
+cbma,all,before,8.9809,13.3571,2492
+cbma,all,during,8.1256,13.6084,4643
+normal,120,all,8.4719,13.7618,2704
+normal,30,all,8.4877,13.5438,3238
+normal,60,all,8.4591,13.5929,3058
+normal,all,after,8.6605,14.0212,1865
+normal,all,all,8.4733,13.6263,9000
+normal,all,before,8.9809,13.3571,2492
+normal,all,during,8.1256,13.6084,4643

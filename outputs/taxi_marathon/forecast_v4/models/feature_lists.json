@@ -1,0 +1,32 @@
+{
+  "common": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "is_marathon",
+    "ref_dur",
+    "ref_hist_n"
+  ],
+  "event": [
+    "pu_exp",
+    "do_exp",
+    "pu_on_course",
+    "do_on_course",
+    "course_pair",
+    "min_course_rank",
+    "min_dist_course_m"
+  ],
+  "cat": [
+    "pu_zone",
+    "do_zone",
+    "pu_boro",
+    "do_boro",
+    "window",
+    "pu_exp",
+    "do_exp"
+  ],
+  "seed": 42,
+  "note": "event-aware adds EVENT (course exposure) features only."
+}

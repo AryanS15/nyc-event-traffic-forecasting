@@ -1,0 +1,9 @@
+{
+  "min_trips_rule": "n>=30 on the TARGET DAY (own completed trips)",
+  "rule_type": "RETROSPECTIVE scoring support (not knowable at issue time)",
+  "saved_eval_marathon_cells": 2508,
+  "all_saved_cells_are_scorable": true,
+  "note": "Saved eval cells already passed the >=30 TARGET-day filter, so they are the RETROSPECTIVELY-SUPPORTED cohort. The count of advance-eligible-but-unscorable pairs cannot be reconstructed from saved artifacts alone (it needs the full pair universe x issue-time reference availability); conclusions are limited to the scorable cohort.",
+  "eval_cells_rolling_prior_reference": 2149,
+  "eval_cells_rolling_fallback_frozen": 359
+}

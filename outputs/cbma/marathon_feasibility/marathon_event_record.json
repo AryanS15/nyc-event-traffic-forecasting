@@ -1,0 +1,13 @@
+{
+  "event_id": "MARATHON_2026_TCS",
+  "event_name": "2026 TCS New York City Marathon",
+  "event_type": "Athletic Race / Tour",
+  "event_borough": "Manhattan",
+  "runners_on_course_start_local": "2026-11-01T08:00:00",
+  "runners_on_course_end_local": "2026-11-01T17:00:00",
+  "official_finish_cutoff_local": "2026-11-01T22:00:00",
+  "street_closure_note": "NYPD closures begin pre-dawn and lift per-segment after the last runner passes; closure times are segment-specific and are NOT the same as runner-on-course hours. No official closure schedule obtained, so closure windows are not encoded.",
+  "schedule_source": "https://prod.nyrr.org/tcsnycmarathon/the-course",
+  "geometry_source": "official NYRR KML (Course BLUE), outputs/.../marathon_route_official.geojson",
+  "provenance": "prediction-time record authored this session; NOT from the historical snapshot and NOT added to training data."
+}

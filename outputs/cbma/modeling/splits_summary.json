@@ -1,0 +1,43 @@
+{
+  "status": "splits_finalized_with_connected_event_windows",
+  "selected_radius_m": 150,
+  "radius_candidates_m": [
+    150,
+    200,
+    300,
+    500
+  ],
+  "radius_selection": "tightest radius with >=30000 train+val attached occurrences (favor precision; coverage rises monotonically); test never used",
+  "train_val_occurrence_coverage_by_radius": {
+    "150": 32729,
+    "200": 36069,
+    "300": 39015,
+    "500": 46094
+  },
+  "info_buffer_minutes": 60,
+  "horizon_max_minutes": 120,
+  "measured_roads": 110,
+  "usable_occurrences_considered": 172245,
+  "occurrences_attached_to_measured_road": 36378,
+  "occurrence_road_match_rows": 190109,
+  "connected_event_window_groups": 15198,
+  "groups_by_split": {
+    "train": 11521,
+    "validation": 1932,
+    "test": 1670,
+    "boundary": 75
+  },
+  "boundary_excluded_groups": 75,
+  "labeled_example_counts": {
+    "train_ordinary": 5047897,
+    "total": 8630205,
+    "validation_ordinary": 1036517,
+    "test_ordinary": 1088225,
+    "train_event": 1156486,
+    "validation_event": 137621,
+    "test_event": 163459
+  },
+  "leakage_note": "split boundaries and 120-min purge identical to upstream; event labeling never moves an example across a split boundary; boundary-spanning groups are excluded from event cohorts.",
+  "availability_assumption": "retrospective snapshot; event metadata assumed known >= 60 min before issue, NOT verified.",
+  "proximity_caveat": "association, not confirmed impact."
+}

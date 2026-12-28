@@ -1,0 +1,32 @@
+{
+  "status": "official_map_geocoding_complete_with_flagged_unresolved_locations",
+  "counts": {
+    "source_records": 184136,
+    "records_with_any_coordinates": 154663,
+    "records_all_cems_ids_resolved": 28491,
+    "records_with_specific_area_match": 87822,
+    "records_with_park_wide_approximation": 67192,
+    "record_geometry_associations": 163500,
+    "distinct_location_strings_with_coordinates": 5099,
+    "distinct_mapped_geometry_features": 3087,
+    "road_links_recovered": 118,
+    "road_links_total": 125,
+    "rejected_map_features": 0
+  },
+  "sources": {
+    "permit_area": "https://data.cityofnewyork.us/d/c5vm-g2dk",
+    "park_property": "https://data.cityofnewyork.us/d/enfh-gkve",
+    "athletic_facility": "https://data.cityofnewyork.us/d/qnem-b8re"
+  },
+  "road_source": "https://data.cityofnewyork.us/d/i4gi-tjb9",
+  "assumptions": [
+    "Coordinates are representative interior points of official polygons, not measured event entrance coordinates.",
+    "Use full polygons for spatial distances; park-wide representatives are not precise sub-venue locations.",
+    "CEMS IDs are matched with borough checks. Athletic matches require a unique park/sport/field-number combination.",
+    "Multiple matched polygons remain separate associations; do not duplicate road-time training targets.",
+    "All CEMS IDs resolved is stronger than any-coordinate coverage. Partial matches retain unresolved IDs.",
+    "Current official park geometry is a reference snapshot; it does not certify historical boundaries or schedule publication.",
+    "No name-only street centroids, fuzzy matches or inferred parade routes were inserted."
+  ],
+  "unresolved_map_features": []
+}

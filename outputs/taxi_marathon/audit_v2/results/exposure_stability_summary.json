@@ -1,0 +1,14 @@
+{
+  "routes": {
+    "r2026": "route_2026_verified.geojson (official NYRR KML, 42.37km)",
+    "r2025": "route_2025.geojson (2026 KML + 2025 Bronx permit routing, 42.36km)"
+  },
+  "exposure_definition": "course-exposed = pickup OR dropoff zone within {on_course, <=400m, <=800m, <=1600m} of the course centerline (EPSG:2263). Endpoints only; NOT proof of crossing a closure or using the course.",
+  "n_zones": 263,
+  "n_course_2026": 87,
+  "n_course_2025": 87,
+  "n_class_changed": 2,
+  "n_course_flag_changed": 0,
+  "course_flag_changed_zones": [],
+  "bronx_note": "Bronx reroute between 2025 and 2026 is the main geometry difference; zones whose course flag flips are listed above."
+}

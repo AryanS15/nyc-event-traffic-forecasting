@@ -1,0 +1,7 @@
+{
+  "design": "identical retained training rows; CatBoost C; only the reference FEATURE differs",
+  "n_train_rows": 141566,
+  "mae_v6ref": 1.5072,
+  "mae_v5ref": 1.4519,
+  "v6ref_minus_v5ref_min": 0.0553
+}

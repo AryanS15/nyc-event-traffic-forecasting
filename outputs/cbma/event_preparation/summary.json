@@ -1,0 +1,138 @@
+{
+  "status": "events_normalized; spatial_matching_and_as_of_validation_blocked",
+  "source_file": "data_set/NYC_Permitted_Events_Historical_2026-11-12/nyc_permitted_events_historical_2025-10-01_to_2026-10-01.csv",
+  "source_sha256": "20aa9c73822282342e85385f92ee32d6c21b6280d0d576d8ac46124d213e91f5",
+  "collection_completed_at_utc": "2026-11-12T16:56:09.166573+00:00",
+  "columns": [
+    "event_id",
+    "event_name",
+    "start_date_time",
+    "end_date_time",
+    "event_agency",
+    "event_type",
+    "event_borough",
+    "event_location",
+    "event_street_side",
+    "street_closure_type",
+    "community_board",
+    "police_precinct",
+    "cemsid"
+  ],
+  "counts": {
+    "source_rows": 184136,
+    "valid_provisional": 172807,
+    "windows_over_7_days": 562,
+    "rows_overlapping_traffic_calendar": 172807,
+    "zero_duration": 2660,
+    "nonpositive_duration": 11328,
+    "end_before_start": 8668,
+    "unusable:assumed_nyc_local/unresolved_dst": 1
+  },
+  "missing_by_column": {
+    "event_id": 0,
+    "event_name": 13,
+    "start_date_time": 0,
+    "end_date_time": 0,
+    "event_agency": 0,
+    "event_type": 0,
+    "event_borough": 2,
+    "event_location": 1,
+    "event_street_side": 177466,
+    "street_closure_type": 0,
+    "community_board": 0,
+    "police_precinct": 0,
+    "cemsid": 5580
+  },
+  "source_start_range": [
+    "2024-06-30T08:00:00.000",
+    "2026-09-30T18:00:00.000"
+  ],
+  "source_end_range": [
+    "2025-10-01T02:00:00.000",
+    "2026-12-31T23:00:00.000"
+  ],
+  "distinct_event_ids": 43463,
+  "distinct_occurrences": 184136,
+  "distinct_borough_location_strings": 9110,
+  "event_ids_with_multiple_categories": 0,
+  "event_ids_spanning_over_30_days": 5875,
+  "event_types": {
+    "Special Event": 31857,
+    "Sport - Adult": 29607,
+    "Sport - Youth": 115524,
+    "Theater Load in and Load Outs": 136,
+    "Shooting Permit": 3,
+    "Parade": 450,
+    "Plaza Event": 316,
+    "Farmers Market": 586,
+    "Open Street Partner Event": 374,
+    "Street Festival": 132,
+    "Plaza Partner Event": 396,
+    "Street Event": 1836,
+    "Single Block Festival": 165,
+    "Production Event": 1069,
+    "Athletic Race / Tour": 70,
+    "Sidewalk Sale": 176,
+    "Religious Event": 602,
+    "Stickball": 8,
+    "Health Fair": 67,
+    "Block Party": 690,
+    "Miscellaneous": 14,
+    "Bike the Block": 2,
+    "Open Culture": 20,
+    "Clean-Up": 16,
+    "Stationary Demonstration": 15,
+    "Press Conference": 4,
+    "Scouting Permit": 1
+  },
+  "boroughs": {
+    "Manhattan": 72879,
+    "Staten Island": 6420,
+    "Brooklyn": 42372,
+    "Queens": 37752,
+    "Bronx": 24711,
+    "": 2
+  },
+  "closure_types": {
+    "N/A": 177130,
+    "Full Street Closure": 3153,
+    "Pedestrian Plaza": 723,
+    "Sidewalk and Curb Lane Closure": 925,
+    "Partial Sidewalk Closure": 543,
+    "Curb Lane Only": 1549,
+    "Full Sidewalk Closure": 52,
+    "Sidewalk and Street Closure": 61
+  },
+  "coordinate_columns_present": false,
+  "event_publication_columns_present": false,
+  "global_temporal_components_with_2h_padding_diagnostic_only": [
+    [
+      "2025-10-01T04:00:00+00:00",
+      "2026-10-01T04:00:00+00:00"
+    ]
+  ],
+  "source_column_descriptions": {
+    "event_id": "This is the event ID",
+    "event_name": "This is the event name\n",
+    "start_date_time": "This is the start date/time of this event. For most events this will be the setup time (I.e. the date/time where the applicant has permission to begin closing the street or erecting components of the event)\n",
+    "end_date_time": "This is the end date of this event. For most events this will be the breakdown time (I.e. the date/time where the applicant can still close the street or is dismantaling/cleaning components of the event)\n",
+    "event_agency": "This is the NYC agency that is considered the primary permitting agency for this event.\n",
+    "event_type": "This is the type of event\n",
+    "event_borough": "This is the borough that the event will be held in\n",
+    "event_location": "This is the location of the event\n",
+    "event_street_side": "This is the side of the street that the event will be held on if the location is a street\n",
+    "street_closure_type": "This is the type of street closure if the location is on a street\n",
+    "community_board": "This is the Community Board where the event is located\n",
+    "police_precinct": "This is the police precinct where the event is located\n",
+    "cemsid": ""
+  },
+  "blockers": [
+    "Event locations are text only; verified point/line/polygon geocodes are required for road-distance matching.",
+    "46 of 125 traffic geometry variants fail coordinate checks; complete authoritative road polylines are required.",
+    "Snapshot was collected after historical outcomes. Original schedule/category publication times are not supplied, so strict prediction-time availability cannot be verified.",
+    "Naive timestamps and traffic speed units require source confirmation.",
+    "Repeated permits and long-running windows require a documented occurrence/grouping policy before chronological splits."
+  ],
+  "models_fitted": 0,
+  "test_metrics": null
+}

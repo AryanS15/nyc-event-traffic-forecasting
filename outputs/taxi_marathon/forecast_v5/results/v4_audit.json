@@ -1,0 +1,50 @@
+{
+  "feature_audit": {
+    "v4_no_event_features": [
+      "pu_zone",
+      "do_zone",
+      "pu_boro",
+      "do_boro",
+      "window",
+      "is_marathon",
+      "ref_dur",
+      "ref_hist_n"
+    ],
+    "v4_no_event_includes_is_marathon": true,
+    "v4_event_adds": [
+      "pu_exp",
+      "do_exp",
+      "pu_on_course",
+      "do_on_course",
+      "course_pair",
+      "min_course_rank",
+      "min_dist_course_m"
+    ],
+    "what_v4_noevent_vs_event_tests": "ADDED VALUE OF COURSE GEOGRAPHY beyond an is_marathon flag + historical reference \u2014 NOT event-vs-no-event. Both v4 variants already know it is a Marathon Sunday.",
+    "historical_reference_contains_marathon_adjustment": false,
+    "note": "v4 frozen ref = TRAIN ordinary-October medians (no marathon adj). v4 analogue IS event-aware (separate baseline)."
+  },
+  "reference_leakage": {
+    "marathon_eval_rows_checked": 15,
+    "marathon_eval_rows_leaking": 0,
+    "marathon_conclusion": "v4 November Marathon eval targets use ONLY October Sundays that precede the Saturday issue time -> PREDICTION-TIME SAFE for the eval cohort.",
+    "ordinary_october_rowtypes_checked": 60,
+    "ordinary_october_rowtypes_leaking": 60,
+    "ordinary_conclusion": "v4 gave EVERY October row the all-October median, so each ordinary-October training/val row sees its OWN day + later October Sundays -> LEAKAGE in the training signal (not in eval targets).",
+    "example_ordinary_leak": {
+      "year": 2009,
+      "target_date": "2009-10-11",
+      "issue_time": "2009-10-10",
+      "dates_after_issue": [
+        "2009-10-11",
+        "2009-10-18",
+        "2009-10-25"
+      ]
+    }
+  },
+  "longer_stratum": {
+    "concern": "Better MAE on retrospectively-\"longer\" journeys does not establish advance benefit.",
+    "verification": "v4 defined change_sign = sign(y_dur - ref), i.e. using the OBSERVED target y_dur. Membership is NOT knowable at issue time, so \"event helps on longer pairs\" is a DIAGNOSTIC, not a deployable cohort.",
+    "status": "concern valid"
+  }
+}

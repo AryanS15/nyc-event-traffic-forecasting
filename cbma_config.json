@@ -1,0 +1,28 @@
+{
+  "status": "map_geocoding_available_with_precision_flags; model_preparation_pending",
+  "forecast_horizons_minutes": [
+    30,
+    60,
+    120
+  ],
+  "timezone_candidate_requires_confirmation": "America/New_York",
+  "aggregation_minutes": null,
+  "aggregation_candidate_minutes": 15,
+  "speed_units_require_confirmation": "mph",
+  "target": "observed_speed_mph - training_normal_speed_mph",
+  "zero_speed_policy": "unresolved; quarantine zero-speed/zero-travel-time rows pending source review",
+  "ambiguous_or_nonexistent_local_time_policy": "reject unless source offset or other reliable disambiguation is provided",
+  "spatial_matching_radius_meters": null,
+  "event_window_minutes": null,
+  "minimum_independent_events_per_profile": null,
+  "split_boundaries": null,
+  "slowdown_threshold_mph": null,
+  "selection_policy": "training statistics only; profile and matching hyperparameters selected on validation; test untouched",
+  "raw_traffic_directory": "data_set/raw_data",
+  "provisional_road_time_output": "outputs/cbma/raw_preparation/road_time_provisional.csv.gz",
+  "historical_events_file": "data_set/NYC_Permitted_Events_Historical_2026-11-12/nyc_permitted_events_historical_2025-10-01_to_2026-10-01.csv",
+  "geocoding_summary": "outputs/cbma/geocoding/summary.json",
+  "event_location_matches": "outputs/cbma/geocoding/event_location_matches.csv.gz",
+  "event_geometries": "outputs/cbma/geocoding/event_area_geometries.geojson",
+  "road_geometries": "outputs/cbma/geocoding/road_links_recovered.geojson"
+}

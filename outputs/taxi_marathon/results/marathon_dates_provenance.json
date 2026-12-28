@@ -1,0 +1,148 @@
+{
+  "rule": "NYC Marathon = first Sunday of November (TCS/NYRR convention).",
+  "verification": "Every supplied non-cancelled date equals first-Sunday-of-Nov and is a Sunday.",
+  "authoritative_sources": [
+    "https://en.wikipedia.org/wiki/New_York_City_Marathon (race history; fetch returned minimal content in this environment)",
+    "Rule-based cross-check against first-Sunday-of-November convention (deterministic)."
+  ],
+  "cancellations": {
+    "y2012": "Hurricane Sandy",
+    "y2020": "COVID-19 pandemic"
+  },
+  "rows": [
+    {
+      "year": 2009,
+      "supplied": "2009-11-01",
+      "first_sunday_nov": "2009-11-01",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2010,
+      "supplied": "2010-11-07",
+      "first_sunday_nov": "2010-11-07",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2011,
+      "supplied": "2011-11-06",
+      "first_sunday_nov": "2011-11-06",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2012,
+      "supplied": "CANCELLED",
+      "first_sunday_nov": "2012-11-04",
+      "status": "cancelled",
+      "note": "Sandy 2012 / COVID 2020"
+    },
+    {
+      "year": 2013,
+      "supplied": "2013-11-03",
+      "first_sunday_nov": "2013-11-03",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2014,
+      "supplied": "2014-11-02",
+      "first_sunday_nov": "2014-11-02",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2015,
+      "supplied": "2015-11-01",
+      "first_sunday_nov": "2015-11-01",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2016,
+      "supplied": "2016-11-06",
+      "first_sunday_nov": "2016-11-06",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2017,
+      "supplied": "2017-11-05",
+      "first_sunday_nov": "2017-11-05",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2018,
+      "supplied": "2018-11-04",
+      "first_sunday_nov": "2018-11-04",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2019,
+      "supplied": "2019-11-03",
+      "first_sunday_nov": "2019-11-03",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2020,
+      "supplied": "CANCELLED",
+      "first_sunday_nov": "2020-11-01",
+      "status": "cancelled",
+      "note": "Sandy 2012 / COVID 2020"
+    },
+    {
+      "year": 2021,
+      "supplied": "2021-11-07",
+      "first_sunday_nov": "2021-11-07",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2022,
+      "supplied": "2022-11-06",
+      "first_sunday_nov": "2022-11-06",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2023,
+      "supplied": "2023-11-05",
+      "first_sunday_nov": "2023-11-05",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2024,
+      "supplied": "2024-11-03",
+      "first_sunday_nov": "2024-11-03",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    },
+    {
+      "year": 2025,
+      "supplied": "2025-11-02",
+      "first_sunday_nov": "2025-11-02",
+      "matches_first_sunday": true,
+      "weekday": "Sunday",
+      "status": "ok"
+    }
+  ]
+}

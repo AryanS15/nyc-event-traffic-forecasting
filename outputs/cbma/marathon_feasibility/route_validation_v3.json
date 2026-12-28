@@ -1,0 +1,22 @@
+{
+  "placemark": "Course (BLUE)",
+  "n_vertices": 210,
+  "total_length_km": 42.372,
+  "official_distance_km": 42.195,
+  "length_error_km": 0.177,
+  "length_within_2pct_of_official": true,
+  "max_segment_m": 4663.9,
+  "mean_segment_m": 202.7,
+  "median_segment_m": 34.6,
+  "segments_over_1km": 11,
+  "segments_over_500m": 19,
+  "lon_range": [
+    -74.06192,
+    -73.92388
+  ],
+  "lat_range": [
+    40.60181,
+    40.81472
+  ],
+  "note": "Official NYRR course polyline (42.37 km matches 42.195 km official). Dense 210 vertices follow actual streets/bridges, so segment-level shortcuts are not a concern. Residual uncertainty: the KML is the public My Maps rendering, not a surveyed centerline; exact lane alignment on bridges may differ by a few meters."
+}

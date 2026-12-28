@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "examples_checked": 8630205,
+  "bad_horizon": 0,
+  "bad_order": 0,
+  "deviation_mismatch": 0,
+  "nonfinite": 0,
+  "boundary_straddles": 0,
+  "split_target_envelopes": {
+    "train": [
+      "2025-10-01T05:15:00+00:00",
+      "2026-06-13T13:45:00+00:00"
+    ],
+    "validation": [
+      "2026-06-13T19:30:00+00:00",
+      "2026-08-07T07:45:00+00:00"
+    ],
+    "test": [
+      "2026-08-07T13:30:00+00:00",
+      "2026-10-01T03:45:00+00:00"
+    ]
+  },
+  "profile_cells": 73695,
+  "checks": [
+    "horizon/order",
+    "deviation arithmetic",
+    "finiteness",
+    "no boundary straddle",
+    "chronological split order",
+    "count reconciliation",
+    "training-only profiles"
+  ],
+  "failures": []
+}

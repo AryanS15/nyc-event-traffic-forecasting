@@ -1,0 +1,138 @@
+{
+  "status": "halloween_case_study_forecasts_evaluated",
+  "window_ny": [
+    "2026-10-31T15:00:00-04:00",
+    "2026-11-01T02:00:00-05:00"
+  ],
+  "frozen_training_boundary_utc": "2026-06-13T15:49:30+00:00",
+  "training_predates_case_study": true,
+  "roads_with_valid_forecasts": 92,
+  "forecast_rows": 9000,
+  "event_roads_matched": 0,
+  "cbma_equals_normal_for_this_event": true,
+  "overall_metrics": [
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "phase": "all",
+      "mae_mph": 8.4733,
+      "rmse_mph": 13.6263,
+      "n": 9000
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "phase": "all",
+      "mae_mph": 8.4733,
+      "rmse_mph": 13.6263,
+      "n": 9000
+    }
+  ],
+  "by_horizon": [
+    {
+      "model": "cbma",
+      "horizon": "120",
+      "phase": "all",
+      "mae_mph": 8.4719,
+      "rmse_mph": 13.7618,
+      "n": 2704
+    },
+    {
+      "model": "cbma",
+      "horizon": "30",
+      "phase": "all",
+      "mae_mph": 8.4877,
+      "rmse_mph": 13.5438,
+      "n": 3238
+    },
+    {
+      "model": "cbma",
+      "horizon": "60",
+      "phase": "all",
+      "mae_mph": 8.4591,
+      "rmse_mph": 13.5929,
+      "n": 3058
+    },
+    {
+      "model": "normal",
+      "horizon": "120",
+      "phase": "all",
+      "mae_mph": 8.4719,
+      "rmse_mph": 13.7618,
+      "n": 2704
+    },
+    {
+      "model": "normal",
+      "horizon": "30",
+      "phase": "all",
+      "mae_mph": 8.4877,
+      "rmse_mph": 13.5438,
+      "n": 3238
+    },
+    {
+      "model": "normal",
+      "horizon": "60",
+      "phase": "all",
+      "mae_mph": 8.4591,
+      "rmse_mph": 13.5929,
+      "n": 3058
+    }
+  ],
+  "by_phase": [
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "phase": "after",
+      "mae_mph": 8.6605,
+      "rmse_mph": 14.0212,
+      "n": 1865
+    },
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "phase": "before",
+      "mae_mph": 8.9809,
+      "rmse_mph": 13.3571,
+      "n": 2492
+    },
+    {
+      "model": "cbma",
+      "horizon": "all",
+      "phase": "during",
+      "mae_mph": 8.1256,
+      "rmse_mph": 13.6084,
+      "n": 4643
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "phase": "after",
+      "mae_mph": 8.6605,
+      "rmse_mph": 14.0212,
+      "n": 1865
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "phase": "before",
+      "mae_mph": 8.9809,
+      "rmse_mph": 13.3571,
+      "n": 2492
+    },
+    {
+      "model": "normal",
+      "horizon": "all",
+      "phase": "during",
+      "mae_mph": 8.1256,
+      "rmse_mph": 13.6084,
+      "n": 4643
+    }
+  ],
+  "assumptions": [
+    "Model frozen on training (<=2026-06-13); case-study dates strictly later.",
+    "Event schedule/geometry assumed known at prediction time (retrospective; NOT verified as issued live before the parade).",
+    "Speeds mph provisional; DST ambiguous Nov-1 01:00-01:59 bins excluded upstream.",
+    "No parade road match => CBMA adjustment 0 => CBMA == normal here. Reported, not hidden.",
+    "Single case study; not proof of performance on unseen events. Other Halloween activity may also affect traffic."
+  ]
+}

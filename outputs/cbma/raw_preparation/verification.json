@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "unique_bins_verified": 4025486,
+  "positive_speed_bins_verified": 2999713,
+  "retained_raw_readings_reconciled": 12029101,
+  "checks": [
+    "unique road/UTC bins",
+    "mean bounds",
+    "zero-inclusive arithmetic",
+    "raw count reconciliation",
+    "no wrong source dates"
+  ]
+}

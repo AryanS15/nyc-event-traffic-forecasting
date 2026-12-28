@@ -1,0 +1,26 @@
+{
+  "cat_A_noevent": {
+    "depth": 6,
+    "val_mae": 1.8371
+  },
+  "xgb_A_noevent": {
+    "depth": 4,
+    "val_mae": 1.9115
+  },
+  "cat_B_flag": {
+    "depth": 6,
+    "val_mae": 1.8262
+  },
+  "xgb_B_flag": {
+    "depth": 4,
+    "val_mae": 1.9115
+  },
+  "cat_C_flag_course": {
+    "depth": 6,
+    "val_mae": 1.8237
+  },
+  "xgb_C_flag_course": {
+    "depth": 4,
+    "val_mae": 1.9086
+  }
+}

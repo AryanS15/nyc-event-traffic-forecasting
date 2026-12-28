@@ -1,0 +1,21 @@
+{
+  "rolling": {
+    "rows_checked": 185823,
+    "rolling_self_contribution_violations": 0,
+    "rolling_future_contribution_violations": 0,
+    "rolling_fallback_to_frozen_rows": 30135,
+    "examples": []
+  },
+  "frozen": {
+    "frozen_source": "TRAIN years & is_marathon==0 (ordinary Sundays), pair->boro->window",
+    "train_ordinary_rows": 128033,
+    "train_ordinary_rows_self_in_frozen_profile": 128033,
+    "disclosure": "Frozen profile pools ALL train ordinary Sundays. For TRAIN ordinary rows this includes their own day and other train Sundays dated after them -> in-training self/future contribution. For VAL/EVAL rows the frozen profile is TRAINING-ONLY (no self, no future) and is a valid pre-issue profile. Training uses the reference as a FEATURE, not a target; disclosed, not a scoring leak.",
+    "eval_rows_use_training_only_frozen": true
+  },
+  "analogue": {
+    "source": "train rows with is_marathon==1 only (permissible historical races)",
+    "applied_to": "eval rows via ref * median(marathon_y/ref) by course-exposure rank",
+    "uses_future_or_eval_races": false
+  }
+}

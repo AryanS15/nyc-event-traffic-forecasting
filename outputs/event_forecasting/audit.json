@@ -1,0 +1,99 @@
+{
+  "event_schema": [
+    "event_id",
+    "event_name",
+    "start_date_time",
+    "end_date_time",
+    "event_agency",
+    "event_type",
+    "event_borough",
+    "event_location",
+    "event_street_side",
+    "street_closure_type",
+    "community_board",
+    "police_precinct",
+    "cemsid"
+  ],
+  "event_rows": 184136,
+  "unique_event_ids": 43463,
+  "repeated_event_ids": 16390,
+  "event_categories": {
+    "Special Event": 31857,
+    "Sport - Adult": 29607,
+    "Sport - Youth": 115524,
+    "Theater Load in and Load Outs": 136,
+    "Shooting Permit": 3,
+    "Parade": 450,
+    "Plaza Event": 316,
+    "Farmers Market": 586,
+    "Open Street Partner Event": 374,
+    "Street Festival": 132,
+    "Plaza Partner Event": 396,
+    "Street Event": 1836,
+    "Single Block Festival": 165,
+    "Production Event": 1069,
+    "Athletic Race / Tour": 70,
+    "Sidewalk Sale": 176,
+    "Religious Event": 602,
+    "Stickball": 8,
+    "Health Fair": 67,
+    "Block Party": 690,
+    "Miscellaneous": 14,
+    "Bike the Block": 2,
+    "Open Culture": 20,
+    "Clean-Up": 16,
+    "Stationary Demonstration": 15,
+    "Press Conference": 4,
+    "Scouting Permit": 1
+  },
+  "unique_text_locations": 9109,
+  "missing_text_locations": 1,
+  "invalid_event_intervals": 8668,
+  "event_start_min": "2024-06-30 08:00:00",
+  "event_end_max": "2026-12-31 23:00:00",
+  "event_ambiguous_local_endpoints": 0,
+  "event_nonexistent_local_endpoints": 1,
+  "traffic_files": 365,
+  "traffic_bytes": 3704923409,
+  "traffic_date_min": "traffic_2025-10-01",
+  "traffic_date_max": "traffic_2026-09-30",
+  "traffic_schemas": [
+    {
+      "columns": [
+        "speed",
+        "travel_time",
+        "data_as_of",
+        "link_id",
+        "link_points",
+        "borough",
+        "link_name"
+      ],
+      "files": 365
+    }
+  ],
+  "traffic_sample": {
+    "sample_rows": 71000,
+    "zero_speed_zero_travel_time": 20036,
+    "negative_speed": 0,
+    "speed_over_100_in_source_units": 40,
+    "traffic_normal": 71000,
+    "timestamps_without_offset": 71000,
+    "rows_with_invalid_or_truncated_geometry": 25867
+  },
+  "sampled_unique_roads": 125,
+  "installed_packages": {
+    "pandas": false,
+    "numpy": false,
+    "sklearn": false,
+    "xgboost": false,
+    "catboost": false,
+    "shap": false
+  },
+  "blockers": [
+    "No verified venue coordinates or event-to-road mapping",
+    "No source metadata establishing speed units and naive timestamp semantics",
+    "No historical schedule publication/version timestamps to establish issue-time availability",
+    "No CBMA forecasts, preparation outputs, or evaluation splits found"
+  ],
+  "sampling": "First 200 records per daily traffic file; all event records. DST checks assume America/New_York provisionally."
+}

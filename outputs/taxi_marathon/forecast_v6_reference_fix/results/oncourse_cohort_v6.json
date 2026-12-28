@@ -1,0 +1,14 @@
+{
+  "cohort": "advance-identifiable on-course (min_course_rank==0), scorable only",
+  "cells": 534,
+  "pairs": 122,
+  "races": 5,
+  "mae_A": 1.841,
+  "mae_C": 1.67,
+  "C_minus_A_min": -0.171,
+  "C_minus_A_sec": -10.3,
+  "ci95_min": [
+    -0.2592,
+    -0.0563
+  ]
+}
